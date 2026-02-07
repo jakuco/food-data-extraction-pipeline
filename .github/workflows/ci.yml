@@ -1,0 +1,71 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar ruff
+        run: pip install ruff
+
+      - name: Comprobar sintaxis de todos los scripts
+        run: |
+          find . -name "*.py" -not -path "./.venv/*" -print0 \
+            | xargs -0 -n1 python -m py_compile
+
+      - name: ruff
+        run: ruff check --select=E9,F63,F7,F82 --ignore=F401 .
+
+  secrets:
+    name: Secret scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Buscar secretos en el árbol y en el historial
+        run: |
+          set -e
+          PATTERN='gsk_[A-Za-z0-9]{20,}|sk-[0-9a-f]{32}|ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|AIza[0-9A-Za-z_-]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY'
+          if git grep -I -E "$PATTERN" -- . ; then
+            echo "::error::Se ha encontrado un posible secreto en el árbol de trabajo"
+            exit 1
+          fi
+          if git log --all -p -G "$PATTERN" -- . | grep -E "$PATTERN" ; then
+            echo "::error::Se ha encontrado un posible secreto en el historial"
+            exit 1
+          fi
+          echo "Sin secretos detectados"
+
+  sources:
+    name: Estructura de sources
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Comprobar que la estructura de sources/ está documentada
+        run: |
+          for d in 01-alimentos 02-densidades 03-guias 04-recetas 05-cookbooks; do
+            if [ ! -d "sources/$d" ]; then
+              echo "::error::Falta la carpeta sources/$d"
+              exit 1
+            fi
+          done
+          if [ ! -f sources/README.md ]; then
+            echo "::error::Falta sources/README.md"
+            exit 1
+          fi
+          echo "Estructura de sources/ correcta"

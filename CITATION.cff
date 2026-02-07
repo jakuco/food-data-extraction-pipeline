@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Food Data Extraction and Homologation Pipeline"
+message: "If you use this software or the data it produces, please cite it as below."
+type: software
+authors:
+  - given-names: "Jorge Antonio"
+    family-names: "Buelvas Cornejo"
+    email: "jorge.buelvas@ucuenca.edu.ec"
+    affiliation: "Universidad de Cuenca, Facultad de Ingeniería"
+repository-code: "https://github.com/jakuco/food-data-extraction-pipeline"
+url: "https://github.com/jakuco/food-data-extraction-pipeline"
+abstract: >-
+  Pipeline de extracción de datos alimentarios desde tablas de composición
+  nutricional, tablas de densidades y recetarios, con homologación de
+  ingredientes contra la base de alimentos mediante RapidFuzz y validación
+  del cálculo de macronutrientes. Forma parte del trabajo de titulación
+  "Sistema de recomendación nutricional personalizado basado en grafos de
+  conocimiento y técnicas de Graph-RAG".
+keywords:
+  - food composition tables
+  - data extraction
+  - ingredient matching
+  - nutrition
+  - data pipeline
+license: MIT
