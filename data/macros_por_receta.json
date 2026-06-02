@@ -1,0 +1,3554 @@
+{
+  "summary": {
+    "total_recipes": 25,
+    "validation": {
+      "total_homologated_foods": 64,
+      "missing_foods_count": 4,
+      "missing_foods": [
+        "Agua potable",
+        "Canela, en polvo",
+        "Clavo de olor, entero",
+        "Comino, en polvo"
+      ]
+    },
+    "aggregated_metrics": {
+      "energy_kcal": {
+        "mean_percent_error": 63.52,
+        "std_percent_error": 74.71,
+        "min_percent_error": 6.37,
+        "max_percent_error": 390.98
+      },
+      "protein_g": {
+        "mean_percent_error": 72.2,
+        "std_percent_error": 98.61,
+        "min_percent_error": 1.57,
+        "max_percent_error": 497.78
+      },
+      "fat_g": {
+        "mean_percent_error": 69.26,
+        "std_percent_error": 69.03,
+        "min_percent_error": 0.42,
+        "max_percent_error": 266.85
+      },
+      "cho_g": {
+        "mean_percent_error": 73.74,
+        "std_percent_error": 117.7,
+        "min_percent_error": 1.27,
+        "max_percent_error": 624.45
+      },
+      "na_mg": {
+        "mean_percent_error": 543.61,
+        "std_percent_error": 1729.37,
+        "min_percent_error": 5.69,
+        "max_percent_error": 8750.33
+      }
+    }
+  },
+  "recipes": [
+    {
+      "recipe_id": 1,
+      "title": "Sango",
+      "portions": 3,
+      "predicted_nutrition": {
+        "energy_kcal": 468.9,
+        "protein_g": 22.01,
+        "fat_g": 17.42,
+        "cho_g": 56.02,
+        "na_mg": 1260.9
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 375.12,
+        "protein_g": 17.6,
+        "fat_g": 13.94,
+        "cho_g": 44.82,
+        "na_mg": 1260.9
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 556.74,
+        "cho_g": 43.0,
+        "protein_g": 20.63,
+        "fat_g": 33.58,
+        "na_mg": 646.0
+      },
+      "errors": {
+        "energy_kcal": 15.776828800996276,
+        "protein_g": 6.667474551623844,
+        "fat_g": 48.119267421083975,
+        "cho_g": 30.283798449612387,
+        "na_mg": 95.18550051599587
+      },
+      "errors_cocido": {
+        "energy_kcal": 32.62,
+        "protein_g": 14.69,
+        "fat_g": 58.49,
+        "cho_g": 4.23,
+        "na_mg": 95.19
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Ajo, fresco, crudo",
+          "amount": 1.0,
+          "unit": "diente",
+          "grams": 3.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 4.87,
+            "protein_g": 0.19,
+            "fat_g": 0.01,
+            "cho_g": 0.99,
+            "na_mg": 0.51
+          }
+        },
+        {
+          "ingredient": "Cebolla, roja, paiteña, cruda",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 50.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 13.85,
+            "protein_g": 0.4,
+            "fat_g": 0.05,
+            "cho_g": 2.95,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Pimiento, verde, fresco, crudo",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 59.5,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 14.0,
+            "protein_g": 0.51,
+            "fat_g": 0.1,
+            "cho_g": 2.76,
+            "na_mg": 1.78
+          }
+        },
+        {
+          "ingredient": "Plátano, verde, crudo",
+          "amount": 1.5,
+          "unit": "unidad",
+          "grams": 400.5,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 588.33,
+            "protein_g": 4.81,
+            "fat_g": 0.4,
+            "cho_g": 141.38,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Perejil, fresco, crudo",
+          "amount": 3.0,
+          "unit": "ramita",
+          "grams": 15.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 6.65,
+            "protein_g": 0.45,
+            "fat_g": 0.12,
+            "cho_g": 0.95,
+            "na_mg": 8.4
+          }
+        },
+        {
+          "ingredient": "Dorado, fresco, crudo",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 300.0,
+          "density_used": null,
+          "conversion_fuente": "csv_unidades",
+          "nutrition_crudo": {
+            "energy_kcal": 240.9,
+            "protein_g": 55.5,
+            "fat_g": 2.1,
+            "cho_g": 0.0,
+            "na_mg": 264.0
+          }
+        },
+        {
+          "ingredient": "Sal de mesa",
+          "amount": 0.5,
+          "unit": "cucharada",
+          "grams": 9.0,
+          "density_used": 1.2,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0,
+            "cho_g": 0.0,
+            "na_mg": 3483.0
+          }
+        },
+        {
+          "ingredient": "Coco, maduro, pulpa",
+          "amount": 0.25,
+          "unit": "unidad",
+          "grams": 125.0,
+          "density_used": null,
+          "conversion_fuente": "csv_unidades",
+          "nutrition_crudo": {
+            "energy_kcal": 469.56,
+            "protein_g": 4.16,
+            "fat_g": 41.86,
+            "cho_g": 19.04,
+            "na_mg": 25.0
+          }
+        },
+        {
+          "ingredient": "Achiote, aceite, Alesol",
+          "amount": 0.5,
+          "unit": "cucharada",
+          "grams": 7.62,
+          "density_used": 1.0156,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 68.55,
+            "protein_g": 0.0,
+            "fat_g": 7.62,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 9,
+        "unmatched": 0,
+        "total": 9
+      }
+    },
+    {
+      "recipe_id": 2,
+      "title": "Panga-Encocao De Pescado",
+      "portions": 5,
+      "predicted_nutrition": {
+        "energy_kcal": 843.46,
+        "protein_g": 17.41,
+        "fat_g": 49.37,
+        "cho_g": 82.38,
+        "na_mg": 348.76
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 674.77,
+        "protein_g": 13.93,
+        "fat_g": 39.49,
+        "cho_g": 65.9,
+        "na_mg": 348.76
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 632.0,
+        "cho_g": 71.56,
+        "protein_g": 17.14,
+        "fat_g": 30.8,
+        "na_mg": 330.0
+      },
+      "errors": {
+        "energy_kcal": 33.45848417721512,
+        "protein_g": 1.5695449241540114,
+        "fat_g": 60.28162337662339,
+        "cho_g": 15.120486305198403,
+        "na_mg": 5.686060606060609
+      },
+      "errors_cocido": {
+        "energy_kcal": 6.77,
+        "protein_g": 18.73,
+        "fat_g": 28.21,
+        "cho_g": 7.91,
+        "na_mg": 5.68
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Atún, blanco, albacora, crudo",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 150.0,
+          "density_used": null,
+          "conversion_fuente": "csv_unidades",
+          "nutrition_crudo": {
+            "energy_kcal": 174.1,
+            "protein_g": 35.19,
+            "fat_g": 3.71,
+            "cho_g": 0.0,
+            "na_mg": 388.5
+          }
+        },
+        {
+          "ingredient": "Ajo, fresco, crudo",
+          "amount": 7.0,
+          "unit": "diente",
+          "grams": 21.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 34.06,
+            "protein_g": 1.34,
+            "fat_g": 0.1,
+            "cho_g": 6.94,
+            "na_mg": 3.57
+          }
+        },
+        {
+          "ingredient": "Cebolla, roja, paiteña, cruda",
+          "amount": 1.0,
+          "unit": "unidad",
+          "grams": 100.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 27.7,
+            "protein_g": 0.8,
+            "fat_g": 0.1,
+            "cho_g": 5.9,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Coco, maduro, pulpa",
+          "amount": 1.0,
+          "unit": "unidad",
+          "grams": 500.0,
+          "density_used": null,
+          "conversion_fuente": "csv_unidades",
+          "nutrition_crudo": {
+            "energy_kcal": 1878.25,
+            "protein_g": 16.65,
+            "fat_g": 167.45,
+            "cho_g": 76.15,
+            "na_mg": 100.0
+          }
+        },
+        {
+          "ingredient": "Achiote, aceite, Alesol",
+          "amount": 2.0,
+          "unit": "cucharada",
+          "grams": 30.47,
+          "density_used": 1.0156,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 274.21,
+            "protein_g": 0.0,
+            "fat_g": 30.47,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Arroz blanco, grano largo crudo",
+          "amount": 1.5,
+          "unit": "taza",
+          "grams": 369.0,
+          "density_used": 1.025,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 1307.22,
+            "protein_g": 26.31,
+            "fat_g": 2.44,
+            "cho_g": 295.02,
+            "na_mg": 18.45
+          }
+        },
+        {
+          "ingredient": "Aceite, de palma",
+          "amount": 3.0,
+          "unit": "cucharada",
+          "grams": 41.18,
+          "density_used": 0.915,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 370.58,
+            "protein_g": 0.0,
+            "fat_g": 41.18,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Sal de mesa",
+          "amount": 0.5,
+          "unit": "cucharadita",
+          "grams": 3.0,
+          "density_used": 1.2,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0,
+            "cho_g": 0.0,
+            "na_mg": 1161.0
+          }
+        },
+        {
+          "ingredient": "Perejil, fresco, crudo",
+          "amount": 12.0,
+          "unit": "rama",
+          "grams": 120.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 53.17,
+            "protein_g": 3.56,
+            "fat_g": 0.95,
+            "cho_g": 7.6,
+            "na_mg": 67.2
+          }
+        },
+        {
+          "ingredient": "Cebolla, roja, paiteña, cruda",
+          "amount": 2.0,
+          "unit": "unidad",
+          "grams": 200.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 55.4,
+            "protein_g": 1.6,
+            "fat_g": 0.2,
+            "cho_g": 11.8,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Ajo, fresco, crudo",
+          "amount": 3.0,
+          "unit": "diente",
+          "grams": 9.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 14.6,
+            "protein_g": 0.57,
+            "fat_g": 0.04,
+            "cho_g": 2.98,
+            "na_mg": 1.53
+          }
+        },
+        {
+          "ingredient": "Pimiento, verde, fresco, crudo",
+          "amount": 1.0,
+          "unit": "unidad",
+          "grams": 119.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 28.0,
+            "protein_g": 1.02,
+            "fat_g": 0.2,
+            "cho_g": 5.52,
+            "na_mg": 3.57
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 12,
+        "unmatched": 0,
+        "total": 12
+      }
+    },
+    {
+      "recipe_id": 3,
+      "title": "Moro",
+      "portions": 3,
+      "predicted_nutrition": {
+        "energy_kcal": 838.08,
+        "protein_g": 36.42,
+        "fat_g": 17.27,
+        "cho_g": 134.24,
+        "na_mg": 1180.25
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 670.46,
+        "protein_g": 29.13,
+        "fat_g": 13.82,
+        "cho_g": 107.4,
+        "na_mg": 1180.25
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 515.31,
+        "cho_g": 85.0,
+        "protein_g": 22.7,
+        "fat_g": 9.39,
+        "na_mg": 649.0
+      },
+      "errors": {
+        "energy_kcal": 62.63561101298896,
+        "protein_g": 60.42734360088103,
+        "fat_g": 83.9238383596024,
+        "cho_g": 57.93397156580391,
+        "na_mg": 81.85625058089369
+      },
+      "errors_cocido": {
+        "energy_kcal": 30.11,
+        "protein_g": 28.33,
+        "fat_g": 47.18,
+        "cho_g": 26.35,
+        "na_mg": 81.86
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Arroz blanco, grano largo crudo",
+          "amount": 1.0,
+          "unit": "taza",
+          "grams": 246.0,
+          "density_used": 1.025,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 871.48,
+            "protein_g": 17.54,
+            "fat_g": 1.62,
+            "cho_g": 196.68,
+            "na_mg": 12.3
+          }
+        },
+        {
+          "ingredient": "Cebolla, roja, paiteña, cruda",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 50.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 13.85,
+            "protein_g": 0.4,
+            "fat_g": 0.05,
+            "cho_g": 2.95,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Pimiento, verde, fresco, crudo",
+          "amount": 0.333333,
+          "unit": "unidad",
+          "grams": 39.67,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 9.33,
+            "protein_g": 0.34,
+            "fat_g": 0.07,
+            "cho_g": 1.84,
+            "na_mg": 1.19
+          }
+        },
+        {
+          "ingredient": "Fréjol de árbol, gandul, grano seco, crudo",
+          "amount": 1.5,
+          "unit": "taza",
+          "grams": 316.08,
+          "density_used": 0.878,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 1097.37,
+            "protein_g": 69.1,
+            "fat_g": 3.6,
+            "cho_g": 197.14,
+            "na_mg": 44.25
+          }
+        },
+        {
+          "ingredient": "Queso, fresco, leche entera",
+          "amount": 0.25,
+          "unit": "unidad",
+          "grams": 125.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 330.12,
+            "protein_g": 21.88,
+            "fat_g": 25.12,
+            "cho_g": 4.12,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Achiote, aceite, Alesol",
+          "amount": 0.5,
+          "unit": "cucharada",
+          "grams": 7.62,
+          "density_used": 1.0156,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 68.55,
+            "protein_g": 0.0,
+            "fat_g": 7.62,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Aceite, de palma",
+          "amount": 1.0,
+          "unit": "cucharada",
+          "grams": 13.73,
+          "density_used": 0.915,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 123.53,
+            "protein_g": 0.0,
+            "fat_g": 13.73,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Sal de mesa",
+          "amount": 0.5,
+          "unit": "cucharada",
+          "grams": 9.0,
+          "density_used": 1.2,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0,
+            "cho_g": 0.0,
+            "na_mg": 3483.0
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 8,
+        "unmatched": 0,
+        "total": 8
+      }
+    },
+    {
+      "recipe_id": 4,
+      "title": "Caldo De Gallina Criolla",
+      "portions": 4,
+      "predicted_nutrition": {
+        "energy_kcal": 244.04,
+        "protein_g": 19.43,
+        "fat_g": 12.29,
+        "cho_g": 13.93,
+        "na_mg": 84.96
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 195.23,
+        "protein_g": 15.55,
+        "fat_g": 9.83,
+        "cho_g": 11.14,
+        "na_mg": 84.96
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 329.4,
+        "cho_g": 35.2,
+        "protein_g": 14.21,
+        "fat_g": 14.64,
+        "na_mg": 0.96
+      },
+      "errors": {
+        "energy_kcal": 25.91325136612021,
+        "protein_g": 36.7612156931738,
+        "fat_g": 16.057718579234994,
+        "cho_g": 60.43726917613637,
+        "na_mg": 8750.325520833334
+      },
+      "errors_cocido": {
+        "energy_kcal": 40.73,
+        "protein_g": 9.43,
+        "fat_g": 32.86,
+        "cho_g": 68.35,
+        "na_mg": 8750.0
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Ajo, fresco, crudo",
+          "amount": 3.0,
+          "unit": "diente",
+          "grams": 9.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 14.6,
+            "protein_g": 0.57,
+            "fat_g": 0.04,
+            "cho_g": 2.98,
+            "na_mg": 1.53
+          }
+        },
+        {
+          "ingredient": "Cebolla, blanca, larga, cruda",
+          "amount": 1.0,
+          "unit": "rama",
+          "grams": 10.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 3.84,
+            "protein_g": 0.18,
+            "fat_g": 0.02,
+            "cho_g": 0.73,
+            "na_mg": 1.6
+          }
+        },
+        {
+          "ingredient": "Pimiento, verde, fresco, crudo",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 59.5,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 14.0,
+            "protein_g": 0.51,
+            "fat_g": 0.1,
+            "cho_g": 2.76,
+            "na_mg": 1.78
+          }
+        },
+        {
+          "ingredient": "Pollo, pierna, con piel, cruda",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 400.0,
+          "density_used": null,
+          "conversion_fuente": "csv_unidades",
+          "nutrition_crudo": {
+            "energy_kcal": 726.72,
+            "protein_g": 72.6,
+            "fat_g": 48.48,
+            "cho_g": 0.0,
+            "na_mg": 316.0
+          }
+        },
+        {
+          "ingredient": "Yuca, mandioca, raíz",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 50.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 80.1,
+            "protein_g": 0.68,
+            "fat_g": 0.14,
+            "cho_g": 19.03,
+            "na_mg": 7.0
+          }
+        },
+        {
+          "ingredient": "Perejil, fresco, crudo",
+          "amount": 0.5,
+          "unit": "atado",
+          "grams": 15.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 6.65,
+            "protein_g": 0.45,
+            "fat_g": 0.12,
+            "cho_g": 0.95,
+            "na_mg": 8.4
+          }
+        },
+        {
+          "ingredient": "Cebolla, blanca, perla",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 50.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 21.33,
+            "protein_g": 0.55,
+            "fat_g": 0.05,
+            "cho_g": 4.67,
+            "na_mg": 2.0
+          }
+        },
+        {
+          "ingredient": "Arroz blanco, grano largo crudo",
+          "amount": 2.0,
+          "unit": "cucharada",
+          "grams": 30.75,
+          "density_used": 1.025,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 108.93,
+            "protein_g": 2.19,
+            "fat_g": 0.2,
+            "cho_g": 24.58,
+            "na_mg": 1.54
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 8,
+        "unmatched": 0,
+        "total": 8
+      }
+    },
+    {
+      "recipe_id": 5,
+      "title": "Menestrón De Queso",
+      "portions": 4,
+      "predicted_nutrition": {
+        "energy_kcal": 229.12,
+        "protein_g": 12.77,
+        "fat_g": 4.93,
+        "cho_g": 33.41,
+        "na_mg": 1772.1
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 183.29,
+        "protein_g": 10.22,
+        "fat_g": 3.95,
+        "cho_g": 26.72,
+        "na_mg": 1772.1
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 369.98,
+        "cho_g": 54.68,
+        "protein_g": 18.15,
+        "fat_g": 8.74,
+        "na_mg": 1373.2
+      },
+      "errors": {
+        "energy_kcal": 38.07349789177795,
+        "protein_g": 29.635151515151502,
+        "fat_g": 43.540760869565204,
+        "cho_g": 38.906190563277256,
+        "na_mg": 29.04872414797553
+      },
+      "errors_cocido": {
+        "energy_kcal": 50.46,
+        "protein_g": 43.69,
+        "fat_g": 54.81,
+        "cho_g": 51.13,
+        "na_mg": 29.05
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Fréjol, canario, tierno, fresco",
+          "amount": 1.0,
+          "unit": "taza",
+          "grams": 247.92,
+          "density_used": 1.033,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 403.12,
+            "protein_g": 24.05,
+            "fat_g": 1.49,
+            "cho_g": 73.38,
+            "na_mg": 7.44
+          }
+        },
+        {
+          "ingredient": "Pimiento, verde, fresco, crudo",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 59.5,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 14.0,
+            "protein_g": 0.51,
+            "fat_g": 0.1,
+            "cho_g": 2.76,
+            "na_mg": 1.78
+          }
+        },
+        {
+          "ingredient": "Ajo, fresco, crudo",
+          "amount": 3.0,
+          "unit": "diente",
+          "grams": 9.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 14.6,
+            "protein_g": 0.57,
+            "fat_g": 0.04,
+            "cho_g": 2.98,
+            "na_mg": 1.53
+          }
+        },
+        {
+          "ingredient": "Pasta, fideos promedio, Supermaxi",
+          "amount": 0.25,
+          "unit": "taza",
+          "grams": 35.4,
+          "density_used": 0.59,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 129.37,
+            "protein_g": 5.15,
+            "fat_g": 0.64,
+            "cho_g": 25.75,
+            "na_mg": 6.44
+          }
+        },
+        {
+          "ingredient": "Zanahoria, blanca, cruda",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 30.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 23.84,
+            "protein_g": 0.36,
+            "fat_g": 0.09,
+            "cho_g": 5.4,
+            "na_mg": 3.0
+          }
+        },
+        {
+          "ingredient": "Papa, con cascara, cruda",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 50.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 39.38,
+            "protein_g": 1.01,
+            "fat_g": 0.04,
+            "cho_g": 8.73,
+            "na_mg": 3.0
+          }
+        },
+        {
+          "ingredient": "Queso, tipo cuajada, fresco, tierno",
+          "amount": 2.0,
+          "unit": "rebanada",
+          "grams": 60.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 141.0,
+            "protein_g": 11.22,
+            "fat_g": 9.24,
+            "cho_g": 3.24,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Leche, de vaca, fluida, entera 3.25% grasa",
+          "amount": 1.0,
+          "unit": "taza",
+          "grams": 247.2,
+          "density_used": 1.03,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 148.84,
+            "protein_g": 7.96,
+            "fat_g": 8.03,
+            "cho_g": 11.17,
+            "na_mg": 98.88
+          }
+        },
+        {
+          "ingredient": "Sal de mesa",
+          "amount": 1.0,
+          "unit": "cucharada",
+          "grams": 18.0,
+          "density_used": 1.2,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0,
+            "cho_g": 0.0,
+            "na_mg": 6966.0
+          }
+        },
+        {
+          "ingredient": "Albahaca, fresca, cruda",
+          "amount": 8.0,
+          "unit": "hoja",
+          "grams": 8.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 2.32,
+            "protein_g": 0.25,
+            "fat_g": 0.05,
+            "cho_g": 0.21,
+            "na_mg": 0.32
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 10,
+        "unmatched": 0,
+        "total": 10
+      }
+    },
+    {
+      "recipe_id": 6,
+      "title": "Cariucho Con Huevo",
+      "portions": 3,
+      "predicted_nutrition": {
+        "energy_kcal": 427.58,
+        "protein_g": 23.83,
+        "fat_g": 9.52,
+        "cho_g": 61.65,
+        "na_mg": 206.65
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 342.07,
+        "protein_g": 19.06,
+        "fat_g": 7.62,
+        "cho_g": 49.32,
+        "na_mg": 206.65
+      },
+      "predicted_nutrition_lb": {
+        "energy_kcal": 678.05,
+        "protein_g": 35.25,
+        "fat_g": 10.57,
+        "cho_g": 110.47,
+        "na_mg": 286.71
+      },
+      "ground_truth": {
+        "energy_kcal": 234.9,
+        "cho_g": 32.5,
+        "protein_g": 12.5,
+        "fat_g": 6.1,
+        "na_mg": 453.3
+      },
+      "errors": {
+        "energy_kcal": 82.02808982545763,
+        "protein_g": 90.62353066666665,
+        "fat_g": 56.05531693989072,
+        "cho_g": 89.69065282051284,
+        "na_mg": 54.41279138171924
+      },
+      "errors_cocido": {
+        "energy_kcal": 45.62,
+        "protein_g": 52.48,
+        "fat_g": 24.92,
+        "cho_g": 51.75,
+        "na_mg": 54.41
+      },
+      "errors_lb": {
+        "energy_kcal": 188.65,
+        "protein_g": 182.0,
+        "fat_g": 73.28,
+        "cho_g": 239.91,
+        "na_mg": 36.75
+      },
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Haba, grano verde, tierna",
+          "amount": 3.0,
+          "unit": "taza",
+          "grams": 472.52,
+          "density_used": 0.6563,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 352.5,
+            "protein_g": 26.46,
+            "fat_g": 2.84,
+            "cho_g": 55.29,
+            "na_mg": 236.26
+          },
+          "alternativa_lb": {
+            "amount_alt": 2.0,
+            "unit_alt": "lb",
+            "grams_alt": 907.18,
+            "nota": "2.0 lb según PDF (3.0 taza)",
+            "nutrition_lb": {
+              "energy_kcal": 676.76,
+              "protein_g": 50.8,
+              "fat_g": 5.44,
+              "cho_g": 106.14,
+              "na_mg": 453.59
+            }
+          }
+        },
+        {
+          "ingredient": "Olluco, melloco, con cáscara",
+          "amount": 1.5,
+          "unit": "taza",
+          "grams": 250.2,
+          "density_used": 0.695,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 156.38,
+            "protein_g": 2.75,
+            "fat_g": 0.25,
+            "cho_g": 35.78,
+            "na_mg": 0
+          },
+          "alternativa_lb": {
+            "amount_alt": 1.0,
+            "unit_alt": "lb",
+            "grams_alt": 453.59,
+            "nota": "1.0 lb según PDF (1.5 taza)",
+            "nutrition_lb": {
+              "energy_kcal": 283.5,
+              "protein_g": 4.99,
+              "fat_g": 0.45,
+              "cho_g": 64.86,
+              "na_mg": 0
+            }
+          }
+        },
+        {
+          "ingredient": "Papa, con cascara, cruda",
+          "amount": 3.0,
+          "unit": "taza",
+          "grams": 526.32,
+          "density_used": 0.731,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 414.58,
+            "protein_g": 10.63,
+            "fat_g": 0.47,
+            "cho_g": 91.95,
+            "na_mg": 31.58
+          },
+          "alternativa_lb": {
+            "amount_alt": 2.0,
+            "unit_alt": "lb",
+            "grams_alt": 907.18,
+            "nota": "2.0 lb según PDF (3.0 taza)",
+            "nutrition_lb": {
+              "energy_kcal": 714.59,
+              "protein_g": 18.33,
+              "fat_g": 0.82,
+              "cho_g": 158.49,
+              "na_mg": 54.43
+            }
+          }
+        },
+        {
+          "ingredient": "Huevo de gallina, entero, crudo",
+          "amount": 5.0,
+          "unit": "unidad",
+          "grams": 251.5,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 359.29,
+            "protein_g": 31.64,
+            "fat_g": 25.0,
+            "cho_g": 1.94,
+            "na_mg": 352.1
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 4,
+        "unmatched": 0,
+        "total": 4
+      }
+    },
+    {
+      "recipe_id": 7,
+      "title": "Sopa De Cauca De Maíz Con Gallina",
+      "portions": 4,
+      "predicted_nutrition": {
+        "energy_kcal": 481.86,
+        "protein_g": 26.52,
+        "fat_g": 13.19,
+        "cho_g": 64.26,
+        "na_mg": 91.56
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 385.49,
+        "protein_g": 21.22,
+        "fat_g": 10.55,
+        "cho_g": 51.41,
+        "na_mg": 91.56
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 602.0,
+        "cho_g": 63.4,
+        "protein_g": 28.6,
+        "fat_g": 26.0,
+        "na_mg": 84.3
+      },
+      "errors": {
+        "energy_kcal": 19.95664503095741,
+        "protein_g": 7.257963763509216,
+        "fat_g": 49.26127326923077,
+        "cho_g": 1.3546872669916956,
+        "na_mg": 8.617027391351215
+      },
+      "errors_cocido": {
+        "energy_kcal": 35.97,
+        "protein_g": 25.8,
+        "fat_g": 59.42,
+        "cho_g": 18.91,
+        "na_mg": 8.61
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Pollo, pierna, con piel, cruda",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 400.0,
+          "density_used": null,
+          "conversion_fuente": "csv_unidades",
+          "nutrition_crudo": {
+            "energy_kcal": 726.72,
+            "protein_g": 72.6,
+            "fat_g": 48.48,
+            "cho_g": 0.0,
+            "na_mg": 316.0
+          }
+        },
+        {
+          "ingredient": "Harina de cauca, de maíz blanco pilado, enriquecida",
+          "amount": 1.0,
+          "unit": "taza",
+          "grams": 183.94,
+          "density_used": 0.7664,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 661.23,
+            "protein_g": 15.6,
+            "fat_g": 3.03,
+            "cho_g": 142.88,
+            "na_mg": 5.52
+          }
+        },
+        {
+          "ingredient": "Arveja, grano tierno, cruda",
+          "amount": 0.75,
+          "unit": "taza",
+          "grams": 126.36,
+          "density_used": 0.702,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 105.03,
+            "protein_g": 6.85,
+            "fat_g": 0.51,
+            "cho_g": 18.27,
+            "na_mg": 6.32
+          }
+        },
+        {
+          "ingredient": "Papa, con cascara, cruda",
+          "amount": 1.0,
+          "unit": "lb",
+          "grams": 453.59,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 357.29,
+            "protein_g": 9.16,
+            "fat_g": 0.41,
+            "cho_g": 79.24,
+            "na_mg": 27.22
+          }
+        },
+        {
+          "ingredient": "Zanahoria, blanca, cruda",
+          "amount": 1.0,
+          "unit": "unidad",
+          "grams": 60.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 47.68,
+            "protein_g": 0.72,
+            "fat_g": 0.18,
+            "cho_g": 10.79,
+            "na_mg": 6.0
+          }
+        },
+        {
+          "ingredient": "Pimiento, verde, fresco, crudo",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 59.5,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 14.0,
+            "protein_g": 0.51,
+            "fat_g": 0.1,
+            "cho_g": 2.76,
+            "na_mg": 1.78
+          }
+        },
+        {
+          "ingredient": "Cebolla, blanca, larga, cruda",
+          "amount": 1.5,
+          "unit": "rama",
+          "grams": 15.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 5.76,
+            "protein_g": 0.27,
+            "fat_g": 0.03,
+            "cho_g": 1.1,
+            "na_mg": 2.4
+          }
+        },
+        {
+          "ingredient": "Ajo, fresco, crudo",
+          "amount": 2.0,
+          "unit": "unidad",
+          "grams": 6.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 9.73,
+            "protein_g": 0.38,
+            "fat_g": 0.03,
+            "cho_g": 1.98,
+            "na_mg": 1.02
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 8,
+        "unmatched": 0,
+        "total": 8
+      }
+    },
+    {
+      "recipe_id": 8,
+      "title": "Sopa De Cauca De Choclo Con Cuy",
+      "portions": 4,
+      "predicted_nutrition": {
+        "energy_kcal": 317.19,
+        "protein_g": 25.07,
+        "fat_g": 2.53,
+        "cho_g": 48.53,
+        "na_mg": 1791.34
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 253.75,
+        "protein_g": 20.05,
+        "fat_g": 2.03,
+        "cho_g": 38.82,
+        "na_mg": 1791.34
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 523.6,
+        "cho_g": 67.0,
+        "protein_g": 44.1,
+        "fat_g": 8.8,
+        "na_mg": 224.1
+      },
+      "errors": {
+        "energy_kcal": 39.42221783326968,
+        "protein_g": 43.15996558956916,
+        "fat_g": 71.20973323863636,
+        "cho_g": 27.56807632462688,
+        "na_mg": 699.3472540160643
+      },
+      "errors_cocido": {
+        "energy_kcal": 51.54,
+        "protein_g": 54.54,
+        "fat_g": 76.93,
+        "cho_g": 42.06,
+        "na_mg": 699.35
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Choclo,elote, mazorca, blanco, fresco, crudo",
+          "amount": 3.0,
+          "unit": "unidad",
+          "grams": 429.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 488.63,
+            "protein_g": 13.3,
+            "fat_g": 3.0,
+            "cho_g": 102.1,
+            "na_mg": 64.35
+          }
+        },
+        {
+          "ingredient": "Papa, con cascara, cruda",
+          "amount": 0.5,
+          "unit": "lb",
+          "grams": 226.8,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 178.65,
+            "protein_g": 4.58,
+            "fat_g": 0.2,
+            "cho_g": 39.62,
+            "na_mg": 13.61
+          }
+        },
+        {
+          "ingredient": "Cuy, cobayo, carne, cruda",
+          "amount": 1.0,
+          "unit": "unidad",
+          "grams": 350.87,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 317.19,
+            "protein_g": 66.67,
+            "fat_g": 5.61,
+            "cho_g": 0.0,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Arveja, grano tierno, cruda",
+          "amount": 1.5,
+          "unit": "taza",
+          "grams": 252.72,
+          "density_used": 0.702,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 210.06,
+            "protein_g": 13.7,
+            "fat_g": 1.01,
+            "cho_g": 36.54,
+            "na_mg": 12.64
+          }
+        },
+        {
+          "ingredient": "Zanahoria, blanca, cruda",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 30.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 23.84,
+            "protein_g": 0.36,
+            "fat_g": 0.09,
+            "cho_g": 5.4,
+            "na_mg": 3.0
+          }
+        },
+        {
+          "ingredient": "Cebollin, fresco, crudo",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 7.5,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 2.78,
+            "protein_g": 0.25,
+            "fat_g": 0.05,
+            "cho_g": 0.33,
+            "na_mg": 0.22
+          }
+        },
+        {
+          "ingredient": "Nabo, raíz, crudo",
+          "amount": 1.0,
+          "unit": "taza",
+          "grams": 157.51,
+          "density_used": 0.6563,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 47.6,
+            "protein_g": 1.42,
+            "fat_g": 0.16,
+            "cho_g": 10.13,
+            "na_mg": 105.53
+          }
+        },
+        {
+          "ingredient": "Sal de mesa",
+          "amount": 1.0,
+          "unit": "cucharada",
+          "grams": 18.0,
+          "density_used": 1.2,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0,
+            "cho_g": 0.0,
+            "na_mg": 6966.0
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 8,
+        "unmatched": 0,
+        "total": 8
+      }
+    },
+    {
+      "recipe_id": 9,
+      "title": "Chawarmishki Con Cebada",
+      "portions": 4,
+      "predicted_nutrition": {
+        "energy_kcal": 144.39,
+        "protein_g": 3.07,
+        "fat_g": 0.48,
+        "cho_g": 37.76,
+        "na_mg": 13.75
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 115.51,
+        "protein_g": 2.46,
+        "fat_g": 0.38,
+        "cho_g": 30.21,
+        "na_mg": 13.75
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 104.3,
+        "cho_g": 22.5,
+        "protein_g": 2.9,
+        "fat_g": 0.3,
+        "na_mg": 0.6
+      },
+      "errors": {
+        "energy_kcal": 38.438528667305846,
+        "protein_g": 5.908182758620698,
+        "fat_g": 59.732249999999986,
+        "cho_g": 67.8344713333333,
+        "na_mg": 2191.83
+      },
+      "errors_cocido": {
+        "energy_kcal": 10.75,
+        "protein_g": 15.17,
+        "fat_g": 26.67,
+        "cho_g": 34.27,
+        "na_mg": 2191.67
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Aguamiel, de agave, fresca",
+          "amount": 0.75,
+          "unit": "l",
+          "grams": 766.95,
+          "density_used": 1.0226,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 285.92,
+            "protein_g": 2.3,
+            "fat_g": 0.08,
+            "cho_g": 92.26,
+            "na_mg": 45.4
+          }
+        },
+        {
+          "ingredient": "Cebada, perlada, grano entero",
+          "amount": 0.5,
+          "unit": "taza",
+          "grams": 80.0,
+          "density_used": 0.6667,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 291.65,
+            "protein_g": 9.98,
+            "fat_g": 1.84,
+            "cho_g": 58.79,
+            "na_mg": 9.6
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 2,
+        "unmatched": 0,
+        "total": 2
+      }
+    },
+    {
+      "recipe_id": 10,
+      "title": "Colada De Machica Con Cuy",
+      "portions": 4,
+      "predicted_nutrition": {
+        "energy_kcal": 739.8,
+        "protein_g": 42.92,
+        "fat_g": 7.4,
+        "cho_g": 125.39,
+        "na_mg": 29.09
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 591.84,
+        "protein_g": 34.34,
+        "fat_g": 5.92,
+        "cho_g": 100.31,
+        "na_mg": 29.09
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 303.5,
+        "cho_g": 55.0,
+        "protein_g": 15.7,
+        "fat_g": 2.3,
+        "na_mg": 111.4
+      },
+      "errors": {
+        "energy_kcal": 143.75767459637564,
+        "protein_g": 173.37108535031854,
+        "fat_g": 221.61725217391307,
+        "cho_g": 127.97851345454544,
+        "na_mg": 73.88763913824057
+      },
+      "errors_cocido": {
+        "energy_kcal": 95.0,
+        "protein_g": 118.73,
+        "fat_g": 157.39,
+        "cho_g": 82.38,
+        "na_mg": 73.89
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Cuy, cobayo, carne, cruda",
+          "amount": 1.0,
+          "unit": "unidad",
+          "grams": 350.87,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 317.19,
+            "protein_g": 66.67,
+            "fat_g": 5.61,
+            "cho_g": 0.0,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Cebollin, fresco, crudo",
+          "amount": 1.5,
+          "unit": "rama",
+          "grams": 15.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 5.56,
+            "protein_g": 0.49,
+            "fat_g": 0.11,
+            "cho_g": 0.65,
+            "na_mg": 0.45
+          }
+        },
+        {
+          "ingredient": "Haba seca, crudo",
+          "amount": 1.0,
+          "unit": "taza",
+          "grams": 240.18,
+          "density_used": 1.0008,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 844.02,
+            "protein_g": 62.74,
+            "fat_g": 3.67,
+            "cho_g": 140.0,
+            "na_mg": 31.22
+          }
+        },
+        {
+          "ingredient": "Harina de cebada, machica",
+          "amount": 3.0,
+          "unit": "taza",
+          "grams": 274.32,
+          "density_used": 0.381,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 1035.06,
+            "protein_g": 24.94,
+            "fat_g": 4.17,
+            "cho_g": 224.45,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Papa, con cascara, cruda",
+          "amount": 1.5,
+          "unit": "lb",
+          "grams": 680.39,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 535.94,
+            "protein_g": 13.74,
+            "fat_g": 0.61,
+            "cho_g": 118.86,
+            "na_mg": 40.82
+          }
+        },
+        {
+          "ingredient": "Manteca de cerdo",
+          "amount": 1.0,
+          "unit": "cucharada",
+          "grams": 15.0,
+          "density_used": 1.0,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 134.19,
+            "protein_g": 0.0,
+            "fat_g": 14.91,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Col, repollo, blanco, común, cruda",
+          "amount": 0.25,
+          "unit": "unidad",
+          "grams": 227.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 63.42,
+            "protein_g": 2.75,
+            "fat_g": 0.41,
+            "cho_g": 12.19,
+            "na_mg": 40.86
+          }
+        },
+        {
+          "ingredient": "Zanahoria, blanca, cruda",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 30.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 23.84,
+            "protein_g": 0.36,
+            "fat_g": 0.09,
+            "cho_g": 5.4,
+            "na_mg": 3.0
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 8,
+        "unmatched": 0,
+        "total": 8
+      }
+    },
+    {
+      "recipe_id": 11,
+      "title": "Cuy Asado Con Papas",
+      "portions": 4,
+      "predicted_nutrition": {
+        "energy_kcal": 237.1,
+        "protein_g": 19.08,
+        "fat_g": 8.99,
+        "cho_g": 19.97,
+        "na_mg": 6.92
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 189.68,
+        "protein_g": 15.26,
+        "fat_g": 7.19,
+        "cho_g": 15.98,
+        "na_mg": 6.92
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 214.4,
+        "cho_g": 21.5,
+        "protein_g": 19.5,
+        "fat_g": 5.6,
+        "na_mg": 2.7
+      },
+      "errors": {
+        "energy_kcal": 10.589831902985072,
+        "protein_g": 2.1559507692307767,
+        "fat_g": 60.498450000000034,
+        "cho_g": 7.098811162790695,
+        "na_mg": 156.16222222222217
+      },
+      "errors_cocido": {
+        "energy_kcal": 11.53,
+        "protein_g": 21.74,
+        "fat_g": 28.39,
+        "cho_g": 25.67,
+        "na_mg": 156.3
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Cuy, cobayo, carne, cruda",
+          "amount": 1.0,
+          "unit": "unidad",
+          "grams": 350.87,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 317.19,
+            "protein_g": 66.67,
+            "fat_g": 5.61,
+            "cho_g": 0.0,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Papa, con cascara, cruda",
+          "amount": 1.0,
+          "unit": "lb",
+          "grams": 453.59,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 357.29,
+            "protein_g": 9.16,
+            "fat_g": 0.41,
+            "cho_g": 79.24,
+            "na_mg": 27.22
+          }
+        },
+        {
+          "ingredient": "Manteca de cerdo",
+          "amount": 2.0,
+          "unit": "cucharada",
+          "grams": 30.0,
+          "density_used": 1.0,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 268.38,
+            "protein_g": 0.0,
+            "fat_g": 29.82,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Cebollin, fresco, crudo",
+          "amount": 1.0,
+          "unit": "unidad",
+          "grams": 15.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 5.56,
+            "protein_g": 0.49,
+            "fat_g": 0.11,
+            "cho_g": 0.65,
+            "na_mg": 0.45
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 4,
+        "unmatched": 0,
+        "total": 4
+      }
+    },
+    {
+      "recipe_id": 12,
+      "title": "Habas Y Mellocos Con Queso",
+      "portions": 4,
+      "predicted_nutrition": {
+        "energy_kcal": 360.75,
+        "protein_g": 21.13,
+        "fat_g": 13.63,
+        "cho_g": 38.38,
+        "na_mg": 78.75
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 288.6,
+        "protein_g": 16.91,
+        "fat_g": 10.91,
+        "cho_g": 30.7,
+        "na_mg": 78.75
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 385.3,
+        "cho_g": 37.9,
+        "protein_g": 22.2,
+        "fat_g": 16.1,
+        "na_mg": 1454.5
+      },
+      "errors": {
+        "energy_kcal": 6.37150402283934,
+        "protein_g": 4.801711711711711,
+        "fat_g": 15.325186335403734,
+        "cho_g": 1.266959102902384,
+        "na_mg": 94.58551048470264
+      },
+      "errors_cocido": {
+        "energy_kcal": 25.1,
+        "protein_g": 23.83,
+        "fat_g": 32.24,
+        "cho_g": 19.0,
+        "na_mg": 94.59
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Olluco, melloco, con cáscara",
+          "amount": 3.0,
+          "unit": "taza",
+          "grams": 500.4,
+          "density_used": 0.695,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 312.75,
+            "protein_g": 5.5,
+            "fat_g": 0.5,
+            "cho_g": 71.56,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Haba, grano verde, tierna",
+          "amount": 4.0,
+          "unit": "taza",
+          "grams": 630.03,
+          "density_used": 0.6563,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 470.0,
+            "protein_g": 35.28,
+            "fat_g": 3.78,
+            "cho_g": 73.71,
+            "na_mg": 315.02
+          }
+        },
+        {
+          "ingredient": "Queso, fresco, leche entera",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 250.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 660.25,
+            "protein_g": 43.75,
+            "fat_g": 50.25,
+            "cho_g": 8.25,
+            "na_mg": 0
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 3,
+        "unmatched": 0,
+        "total": 3
+      }
+    },
+    {
+      "recipe_id": 13,
+      "title": "Dulce De Quinua",
+      "portions": 4,
+      "predicted_nutrition": {
+        "energy_kcal": 707.53,
+        "protein_g": 24.01,
+        "fat_g": 11.61,
+        "cho_g": 126.74,
+        "na_mg": 44.08
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 566.02,
+        "protein_g": 19.21,
+        "fat_g": 9.29,
+        "cho_g": 101.39,
+        "na_mg": 44.08
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 309.7,
+        "cho_g": 55.5,
+        "protein_g": 10.0,
+        "fat_g": 5.3,
+        "na_mg": 591.1
+      },
+      "errors": {
+        "energy_kcal": 128.45622578301584,
+        "protein_g": 140.13934,
+        "fat_g": 119.122929245283,
+        "cho_g": 128.35655765765765,
+        "na_mg": 92.54259643038402
+      },
+      "errors_cocido": {
+        "energy_kcal": 82.76,
+        "protein_g": 92.1,
+        "fat_g": 75.28,
+        "cho_g": 82.68,
+        "na_mg": 92.54
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Quinua, cruda",
+          "amount": 3.0,
+          "unit": "taza",
+          "grams": 618.48,
+          "density_used": 0.859,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 2274.46,
+            "protein_g": 87.33,
+            "fat_g": 37.54,
+            "cho_g": 396.82,
+            "na_mg": 30.92
+          }
+        },
+        {
+          "ingredient": "Panela, raspadura, regular",
+          "amount": 0.25,
+          "unit": "unidad",
+          "grams": 108.72,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 400.61,
+            "protein_g": 0.43,
+            "fat_g": 0.54,
+            "cho_g": 98.5,
+            "na_mg": 42.4
+          }
+        },
+        {
+          "ingredient": "Leche, de vaca, fluida, entera 3.25% grasa",
+          "amount": 0.25,
+          "unit": "l",
+          "grams": 257.5,
+          "density_used": 1.03,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 155.04,
+            "protein_g": 8.29,
+            "fat_g": 8.37,
+            "cho_g": 11.64,
+            "na_mg": 103.0
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 3,
+        "unmatched": 0,
+        "total": 3
+      }
+    },
+    {
+      "recipe_id": 14,
+      "title": "Colada De Cauca De Maiz Con Leche",
+      "portions": 4,
+      "predicted_nutrition": {
+        "energy_kcal": 256.3,
+        "protein_g": 6.03,
+        "fat_g": 2.92,
+        "cho_g": 51.47,
+        "na_mg": 32.66
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 205.04,
+        "protein_g": 4.82,
+        "fat_g": 2.34,
+        "cho_g": 41.18,
+        "na_mg": 32.66
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 199.9,
+        "cho_g": 39.1,
+        "protein_g": 3.9,
+        "fat_g": 3.1,
+        "na_mg": 591.1
+      },
+      "errors": {
+        "energy_kcal": 28.21582506935284,
+        "protein_g": 54.59050675990675,
+        "fat_g": 5.748362903225807,
+        "cho_g": 31.64393127179724,
+        "na_mg": 94.47508474185263
+      },
+      "errors_cocido": {
+        "energy_kcal": 2.57,
+        "protein_g": 23.59,
+        "fat_g": 24.52,
+        "cho_g": 5.32,
+        "na_mg": 94.47
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Harina de cauca, de maíz blanco pilado, enriquecida",
+          "amount": 1.0,
+          "unit": "taza",
+          "grams": 183.94,
+          "density_used": 0.7664,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 661.23,
+            "protein_g": 15.6,
+            "fat_g": 3.03,
+            "cho_g": 142.88,
+            "na_mg": 5.52
+          }
+        },
+        {
+          "ingredient": "Leche, de vaca, fluida, entera 3.25% grasa",
+          "amount": 0.25,
+          "unit": "l",
+          "grams": 257.5,
+          "density_used": 1.03,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 155.04,
+            "protein_g": 8.29,
+            "fat_g": 8.37,
+            "cho_g": 11.64,
+            "na_mg": 103.0
+          }
+        },
+        {
+          "ingredient": "Panela, raspadura, regular",
+          "amount": 2.0,
+          "unit": "oz",
+          "grams": 56.7,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 208.94,
+            "protein_g": 0.23,
+            "fat_g": 0.28,
+            "cho_g": 51.37,
+            "na_mg": 22.11
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 3,
+        "unmatched": 0,
+        "total": 3
+      }
+    },
+    {
+      "recipe_id": 15,
+      "title": "Chapo",
+      "portions": 3,
+      "predicted_nutrition": {
+        "energy_kcal": 90.17,
+        "protein_g": 0.76,
+        "fat_g": 0.2,
+        "cho_g": 21.33,
+        "na_mg": 6.5
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 72.13,
+        "protein_g": 0.61,
+        "fat_g": 0.16,
+        "cho_g": 17.07,
+        "na_mg": 6.5
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 144.2,
+        "cho_g": 33.0,
+        "protein_g": 2.6,
+        "fat_g": 0.2,
+        "na_mg": 11.1
+      },
+      "errors": {
+        "energy_kcal": 37.4698677762367,
+        "protein_g": 70.79520512820513,
+        "fat_g": 0.421333333333343,
+        "cho_g": 35.349442424242426,
+        "na_mg": 41.44144144144144
+      },
+      "errors_cocido": {
+        "energy_kcal": 49.98,
+        "protein_g": 76.54,
+        "fat_g": 20.0,
+        "cho_g": 48.27,
+        "na_mg": 41.44
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Panela, raspadura, regular",
+          "amount": 0.25,
+          "unit": "barra",
+          "grams": 50.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 184.25,
+            "protein_g": 0.2,
+            "fat_g": 0.25,
+            "cho_g": 45.3,
+            "na_mg": 19.5
+          }
+        },
+        {
+          "ingredient": "Harina de cebada, machica",
+          "amount": 4.0,
+          "unit": "cucharada",
+          "grams": 22.86,
+          "density_used": 0.381,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 86.26,
+            "protein_g": 2.08,
+            "fat_g": 0.35,
+            "cho_g": 18.7,
+            "na_mg": 0.0
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 2,
+        "unmatched": 0,
+        "total": 2
+      }
+    },
+    {
+      "recipe_id": 16,
+      "title": "Dulce De Arroz De Cebada Con Naranjilla",
+      "portions": 5,
+      "predicted_nutrition": {
+        "energy_kcal": 425.28,
+        "protein_g": 11.43,
+        "fat_g": 2.2,
+        "cho_g": 89.94,
+        "na_mg": 24.25
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 340.22,
+        "protein_g": 9.14,
+        "fat_g": 1.76,
+        "cho_g": 71.95,
+        "na_mg": 24.25
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 235.8,
+        "cho_g": 53.0,
+        "protein_g": 4.6,
+        "fat_g": 0.6,
+        "na_mg": 8.4
+      },
+      "errors": {
+        "energy_kcal": 80.3551122743245,
+        "protein_g": 148.3970186335404,
+        "fat_g": 266.8514285714285,
+        "cho_g": 69.699210458221,
+        "na_mg": 188.72843537414968
+      },
+      "errors_cocido": {
+        "energy_kcal": 44.28,
+        "protein_g": 98.7,
+        "fat_g": 193.33,
+        "cho_g": 35.75,
+        "na_mg": 188.69
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Cebada, arroz de cebada, cruda",
+          "amount": 2.5,
+          "unit": "taza",
+          "grams": 454.2,
+          "density_used": 0.757,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 1655.74,
+            "protein_g": 56.68,
+            "fat_g": 10.45,
+            "cho_g": 333.75,
+            "na_mg": 54.5
+          }
+        },
+        {
+          "ingredient": "Naranjilla común, pelada, cruda",
+          "amount": 2.0,
+          "unit": "unidad",
+          "grams": 165.46,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 58.71,
+            "protein_g": 0,
+            "fat_g": 0,
+            "cho_g": 14.68,
+            "na_mg": 23.16
+          }
+        },
+        {
+          "ingredient": "Panela, raspadura, regular",
+          "amount": 0.5,
+          "unit": "taza",
+          "grams": 111.79,
+          "density_used": 0.9316,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 411.94,
+            "protein_g": 0.45,
+            "fat_g": 0.56,
+            "cho_g": 101.28,
+            "na_mg": 43.6
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 3,
+        "unmatched": 0,
+        "total": 3
+      }
+    },
+    {
+      "recipe_id": 17,
+      "title": "Colada De Arveja Con Carne De Borrego Y Berro",
+      "portions": 5,
+      "predicted_nutrition": {
+        "energy_kcal": 471.4,
+        "protein_g": 33.82,
+        "fat_g": 17.1,
+        "cho_g": 45.55,
+        "na_mg": 55.88
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 377.12,
+        "protein_g": 27.05,
+        "fat_g": 13.68,
+        "cho_g": 36.44,
+        "na_mg": 55.88
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 320.66,
+        "cho_g": 41.68,
+        "protein_g": 26.47,
+        "fat_g": 5.34,
+        "na_mg": 12.7
+      },
+      "errors": {
+        "energy_kcal": 47.009708002245375,
+        "protein_g": 27.760836569701574,
+        "fat_g": 220.25507265917602,
+        "cho_g": 9.29316698656429,
+        "na_mg": 340.02570078740166
+      },
+      "errors_cocido": {
+        "energy_kcal": 17.61,
+        "protein_g": 2.19,
+        "fat_g": 156.18,
+        "cho_g": 12.57,
+        "na_mg": 340.0
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Harina de arveja seca",
+          "amount": 1.5,
+          "unit": "taza",
+          "grams": 360.27,
+          "density_used": 1.0008,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 1298.77,
+            "protein_g": 84.3,
+            "fat_g": 7.57,
+            "cho_g": 223.37,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Borrego, pierna, sin hueso, crudo",
+          "amount": 1.0,
+          "unit": "lb",
+          "grams": 453.59,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 1021.81,
+            "protein_g": 81.24,
+            "fat_g": 77.43,
+            "cho_g": 0.0,
+            "na_mg": 254.01
+          }
+        },
+        {
+          "ingredient": "Berro, fresco, crudo",
+          "amount": 2.0,
+          "unit": "taza",
+          "grams": 124.32,
+          "density_used": 0.259,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 34.81,
+            "protein_g": 3.48,
+            "fat_g": 0.5,
+            "cho_g": 4.1,
+            "na_mg": 17.4
+          }
+        },
+        {
+          "ingredient": "Apio, tallos, crudo",
+          "amount": 1.0,
+          "unit": "rama",
+          "grams": 10.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 1.62,
+            "protein_g": 0.07,
+            "fat_g": 0.02,
+            "cho_g": 0.3,
+            "na_mg": 8.0
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 4,
+        "unmatched": 0,
+        "total": 4
+      }
+    },
+    {
+      "recipe_id": 18,
+      "title": "Cariucho Con Queso",
+      "portions": 5,
+      "predicted_nutrition": {
+        "energy_kcal": 722.18,
+        "protein_g": 47.94,
+        "fat_g": 12.51,
+        "cho_g": 104.47,
+        "na_mg": 18.73
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 577.74,
+        "protein_g": 38.35,
+        "fat_g": 10.0,
+        "cho_g": 83.57,
+        "na_mg": 18.73
+      },
+      "predicted_nutrition_lb": {
+        "energy_kcal": 893.06,
+        "protein_g": 58.45,
+        "fat_g": 13.24,
+        "cho_g": 135.03,
+        "na_mg": 23.59
+      },
+      "ground_truth": {
+        "energy_kcal": 147.09,
+        "cho_g": 14.42,
+        "protein_g": 8.02,
+        "fat_g": 6.37,
+        "na_mg": 266.65
+      },
+      "errors": {
+        "energy_kcal": 390.97616615677475,
+        "protein_g": 497.7836608478801,
+        "fat_g": 96.3116546310832,
+        "cho_g": 624.4493287101247,
+        "na_mg": 92.97429589349335
+      },
+      "errors_cocido": {
+        "energy_kcal": 292.78,
+        "protein_g": 378.18,
+        "fat_g": 56.99,
+        "cho_g": 479.54,
+        "na_mg": 92.98
+      },
+      "errors_lb": {
+        "energy_kcal": 507.15,
+        "protein_g": 628.8,
+        "fat_g": 107.85,
+        "cho_g": 836.41,
+        "na_mg": 91.15
+      },
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Olluco, melloco, con cáscara",
+          "amount": 1.5,
+          "unit": "taza",
+          "grams": 250.2,
+          "density_used": 0.695,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 156.38,
+            "protein_g": 2.75,
+            "fat_g": 0.25,
+            "cho_g": 35.78,
+            "na_mg": 0
+          },
+          "alternativa_lb": {
+            "amount_alt": 0.5,
+            "unit_alt": "lb",
+            "grams_alt": 226.8,
+            "nota": "0.5 lb según PDF (1.5 taza)",
+            "nutrition_lb": {
+              "energy_kcal": 141.75,
+              "protein_g": 2.49,
+              "fat_g": 0.23,
+              "cho_g": 32.43,
+              "na_mg": 0
+            }
+          }
+        },
+        {
+          "ingredient": "Haba seca, crudo",
+          "amount": 3.0,
+          "unit": "taza",
+          "grams": 720.54,
+          "density_used": 1.0008,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 2532.05,
+            "protein_g": 188.21,
+            "fat_g": 11.02,
+            "cho_g": 420.0,
+            "na_mg": 93.67
+          },
+          "alternativa_lb": {
+            "amount_alt": 2.0,
+            "unit_alt": "lb",
+            "grams_alt": 907.18,
+            "nota": "2.0 lb según PDF (3.0 taza)",
+            "nutrition_lb": {
+              "energy_kcal": 3187.94,
+              "protein_g": 236.96,
+              "fat_g": 13.88,
+              "cho_g": 528.8,
+              "na_mg": 117.93
+            }
+          }
+        },
+        {
+          "ingredient": "Queso, fresco, leche entera",
+          "amount": 0.5,
+          "unit": "unidad",
+          "grams": 250.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 660.25,
+            "protein_g": 43.75,
+            "fat_g": 50.25,
+            "cho_g": 8.25,
+            "na_mg": 0
+          },
+          "alternativa_lb": {
+            "amount_alt": 250.0,
+            "unit_alt": "g",
+            "grams_alt": 250.0,
+            "nota": "250.0 g según PDF (0.5 )",
+            "nutrition_lb": {
+              "energy_kcal": 660.25,
+              "protein_g": 43.75,
+              "fat_g": 50.25,
+              "cho_g": 8.25,
+              "na_mg": 0
+            }
+          }
+        },
+        {
+          "ingredient": "Papa, amarilla, tipo chaucha, sin cáscara",
+          "amount": 1.5,
+          "unit": "taza",
+          "grams": 250.2,
+          "density_used": 0.695,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 262.21,
+            "protein_g": 5.0,
+            "fat_g": 1.0,
+            "cho_g": 58.3,
+            "na_mg": 0
+          },
+          "alternativa_lb": {
+            "amount_alt": 1.0,
+            "unit_alt": "lb",
+            "grams_alt": 453.59,
+            "nota": "1.0 lb según PDF (1.5 taza)",
+            "nutrition_lb": {
+              "energy_kcal": 475.36,
+              "protein_g": 9.07,
+              "fat_g": 1.81,
+              "cho_g": 105.69,
+              "na_mg": 0
+            }
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 4,
+        "unmatched": 0,
+        "total": 4
+      }
+    },
+    {
+      "recipe_id": 19,
+      "title": "Ensalada De Melloco",
+      "portions": 5,
+      "predicted_nutrition": {
+        "energy_kcal": 185.32,
+        "protein_g": 3.52,
+        "fat_g": 3.36,
+        "cho_g": 35.26,
+        "na_mg": 5.38
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 148.26,
+        "protein_g": 2.81,
+        "fat_g": 2.69,
+        "cho_g": 28.21,
+        "na_mg": 5.38
+      },
+      "predicted_nutrition_lb": {
+        "energy_kcal": 307.87,
+        "protein_g": 5.68,
+        "fat_g": 3.55,
+        "cho_g": 63.3,
+        "na_mg": 5.38
+      },
+      "ground_truth": {
+        "energy_kcal": 115.3,
+        "cho_g": 19.16,
+        "protein_g": 1.97,
+        "fat_g": 3.42,
+        "na_mg": 1.88
+      },
+      "errors": {
+        "energy_kcal": 60.730581092801415,
+        "protein_g": 78.53807106598987,
+        "fat_g": 1.853801169590634,
+        "cho_g": 84.03465553235912,
+        "na_mg": 186.38297872340428
+      },
+      "errors_cocido": {
+        "energy_kcal": 28.59,
+        "protein_g": 42.64,
+        "fat_g": 21.35,
+        "cho_g": 47.23,
+        "na_mg": 186.17
+      },
+      "errors_lb": {
+        "energy_kcal": 167.02,
+        "protein_g": 188.32,
+        "fat_g": 3.8,
+        "cho_g": 230.38,
+        "na_mg": 186.17
+      },
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Olluco, melloco, con cáscara",
+          "amount": 5.0,
+          "unit": "taza",
+          "grams": 834.0,
+          "density_used": 0.695,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 521.25,
+            "protein_g": 9.17,
+            "fat_g": 0.83,
+            "cho_g": 119.26,
+            "na_mg": 0
+          },
+          "alternativa_lb": {
+            "amount_alt": 4.0,
+            "unit_alt": "lb",
+            "grams_alt": 1814.37,
+            "nota": "4.0 lb según PDF (5.0 taza)",
+            "nutrition_lb": {
+              "energy_kcal": 1133.98,
+              "protein_g": 19.96,
+              "fat_g": 1.81,
+              "cho_g": 259.45,
+              "na_mg": 0
+            }
+          }
+        },
+        {
+          "ingredient": "Cebolla, roja, paiteña, cruda",
+          "amount": 4.0,
+          "unit": "unidad",
+          "grams": 400.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 110.8,
+            "protein_g": 3.2,
+            "fat_g": 0.4,
+            "cho_g": 23.6,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Limón, sin cáscara, fresco",
+          "amount": 2.0,
+          "unit": "unidad",
+          "grams": 116.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 51.48,
+            "protein_g": 1.28,
+            "fat_g": 0.35,
+            "cho_g": 10.81,
+            "na_mg": 2.32
+          }
+        },
+        {
+          "ingredient": "Tomate, rojo, riñon, crudo, promedio",
+          "amount": 4.0,
+          "unit": "unidad",
+          "grams": 492.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 119.56,
+            "protein_g": 3.94,
+            "fat_g": 1.48,
+            "cho_g": 22.63,
+            "na_mg": 24.6
+          }
+        },
+        {
+          "ingredient": "Aceite, de palma",
+          "amount": 1.0,
+          "unit": "cucharada",
+          "grams": 13.73,
+          "density_used": 0.915,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 123.53,
+            "protein_g": 0.0,
+            "fat_g": 13.73,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 5,
+        "unmatched": 0,
+        "total": 5
+      }
+    },
+    {
+      "recipe_id": 20,
+      "title": "Colada De Arroz De Cebada Con Leche",
+      "portions": 5,
+      "predicted_nutrition": {
+        "energy_kcal": 260.71,
+        "protein_g": 10.12,
+        "fat_g": 4.6,
+        "cho_g": 44.71,
+        "na_mg": 47.74
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 208.56,
+        "protein_g": 8.09,
+        "fat_g": 3.68,
+        "cho_g": 35.76,
+        "na_mg": 47.74
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 203.89,
+        "cho_g": 36.7,
+        "protein_g": 6.87,
+        "fat_g": 3.29,
+        "na_mg": 40.05
+      },
+      "errors": {
+        "energy_kcal": 27.865604786894906,
+        "protein_g": 47.28819796215429,
+        "fat_g": 39.850820668693,
+        "cho_g": 21.81236839237056,
+        "na_mg": 19.20219725343323
+      },
+      "errors_cocido": {
+        "energy_kcal": 2.29,
+        "protein_g": 17.76,
+        "fat_g": 11.85,
+        "cho_g": 2.56,
+        "na_mg": 19.2
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Cebada, arroz de cebada, cruda",
+          "amount": 1.5,
+          "unit": "taza",
+          "grams": 272.52,
+          "density_used": 0.757,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 993.44,
+            "protein_g": 34.01,
+            "fat_g": 6.27,
+            "cho_g": 200.25,
+            "na_mg": 32.7
+          }
+        },
+        {
+          "ingredient": "Leche, de vaca, fluida, entera 3.25% grasa",
+          "amount": 0.5,
+          "unit": "l",
+          "grams": 515.0,
+          "density_used": 1.03,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 310.08,
+            "protein_g": 16.58,
+            "fat_g": 16.74,
+            "cho_g": 23.28,
+            "na_mg": 206.0
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 2,
+        "unmatched": 0,
+        "total": 2
+      }
+    },
+    {
+      "recipe_id": 21,
+      "title": "Jugo De Quinua",
+      "portions": 5,
+      "predicted_nutrition": {
+        "energy_kcal": 131.83,
+        "protein_g": 1.98,
+        "fat_g": 1.26,
+        "cho_g": 28.14,
+        "na_mg": 14.44
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 105.47,
+        "protein_g": 1.58,
+        "fat_g": 1.01,
+        "cho_g": 22.51,
+        "na_mg": 14.44
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 93.31,
+        "cho_g": 17.33,
+        "protein_g": 2.51,
+        "fat_g": 1.55,
+        "na_mg": 36.7
+      },
+      "errors": {
+        "energy_kcal": 41.28493928839352,
+        "protein_g": 21.266920318725106,
+        "fat_g": 18.44113225806454,
+        "cho_g": 62.36398384304679,
+        "na_mg": 60.651267029972765
+      },
+      "errors_cocido": {
+        "energy_kcal": 13.03,
+        "protein_g": 37.05,
+        "fat_g": 34.84,
+        "cho_g": 29.89,
+        "na_mg": 60.65
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Quinua, cruda",
+          "amount": 1.5,
+          "unit": "cucharada",
+          "grams": 19.33,
+          "density_used": 0.859,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 71.08,
+            "protein_g": 2.73,
+            "fat_g": 1.17,
+            "cho_g": 12.4,
+            "na_mg": 0.97
+          }
+        },
+        {
+          "ingredient": "Huevo de gallina, entero, crudo",
+          "amount": 1.0,
+          "unit": "unidad",
+          "grams": 50.3,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 71.86,
+            "protein_g": 6.33,
+            "fat_g": 5.0,
+            "cho_g": 0.39,
+            "na_mg": 70.42
+          }
+        },
+        {
+          "ingredient": "Miel de abeja, class 1, Bachita",
+          "amount": 6.0,
+          "unit": "cucharada",
+          "grams": 114.04,
+          "density_used": 1.2671,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 456.16,
+            "protein_g": 0.0,
+            "fat_g": 0.0,
+            "cho_g": 114.04,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Harina de cebada, machica",
+          "amount": 1.0,
+          "unit": "cucharada",
+          "grams": 5.71,
+          "density_used": 0.381,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 21.56,
+            "protein_g": 0.52,
+            "fat_g": 0.09,
+            "cho_g": 4.68,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Chocolate en polvo, Cocoa",
+          "amount": 1.0,
+          "unit": "cucharada",
+          "grams": 7.11,
+          "density_used": 0.474,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 25.6,
+            "protein_g": 0.0,
+            "fat_g": 0.0,
+            "cho_g": 6.4,
+            "na_mg": 0.71
+          }
+        },
+        {
+          "ingredient": "Harina de maíz, promedio, Maizabrosa",
+          "amount": 0.5,
+          "unit": "cucharada",
+          "grams": 3.58,
+          "density_used": 0.478,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 12.91,
+            "protein_g": 0.3,
+            "fat_g": 0.06,
+            "cho_g": 2.79,
+            "na_mg": 0.11
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 6,
+        "unmatched": 0,
+        "total": 6
+      }
+    },
+    {
+      "recipe_id": 22,
+      "title": "Tortillas De Quinua",
+      "portions": 5,
+      "predicted_nutrition": {
+        "energy_kcal": 440.03,
+        "protein_g": 15.25,
+        "fat_g": 10.0,
+        "cho_g": 72.27,
+        "na_mg": 19.11
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 352.02,
+        "protein_g": 12.2,
+        "fat_g": 8.0,
+        "cho_g": 57.81,
+        "na_mg": 19.11
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 303.55,
+        "cho_g": 47.85,
+        "protein_g": 9.7,
+        "fat_g": 8.15,
+        "na_mg": 291.23
+      },
+      "errors": {
+        "energy_kcal": 44.96006483281171,
+        "protein_g": 57.223459793814435,
+        "fat_g": 22.647087116564435,
+        "cho_g": 51.025044932079375,
+        "na_mg": 93.43856058785153
+      },
+      "errors_cocido": {
+        "energy_kcal": 15.97,
+        "protein_g": 25.77,
+        "fat_g": 1.84,
+        "cho_g": 20.82,
+        "na_mg": 93.44
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Huevo de gallina, entero, crudo",
+          "amount": 1.0,
+          "unit": "unidad",
+          "grams": 50.3,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 71.86,
+            "protein_g": 6.33,
+            "fat_g": 5.0,
+            "cho_g": 0.39,
+            "na_mg": 70.42
+          }
+        },
+        {
+          "ingredient": "Zanahoria, blanca, cruda",
+          "amount": 0.25,
+          "unit": "unidad",
+          "grams": 15.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 11.92,
+            "protein_g": 0.18,
+            "fat_g": 0.04,
+            "cho_g": 2.7,
+            "na_mg": 1.5
+          }
+        },
+        {
+          "ingredient": "Harina de trigo, refinada, fortificada",
+          "amount": 0.25,
+          "unit": "taza",
+          "grams": 64.38,
+          "density_used": 1.073,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 228.79,
+            "protein_g": 6.65,
+            "fat_g": 0.63,
+            "cho_g": 49.13,
+            "na_mg": 1.29
+          }
+        },
+        {
+          "ingredient": "Harina de maíz, promedio, Maizabrosa",
+          "amount": 0.5,
+          "unit": "taza",
+          "grams": 57.36,
+          "density_used": 0.478,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 206.55,
+            "protein_g": 4.88,
+            "fat_g": 0.98,
+            "cho_g": 44.57,
+            "na_mg": 1.72
+          }
+        },
+        {
+          "ingredient": "Quinua, cruda",
+          "amount": 2.0,
+          "unit": "taza",
+          "grams": 412.32,
+          "density_used": 0.859,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 1516.31,
+            "protein_g": 58.22,
+            "fat_g": 25.03,
+            "cho_g": 264.54,
+            "na_mg": 20.62
+          }
+        },
+        {
+          "ingredient": "Aceite, de palma",
+          "amount": 20.0,
+          "unit": "ml",
+          "grams": 18.3,
+          "density_used": 0.915,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 164.7,
+            "protein_g": 0.0,
+            "fat_g": 18.3,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 6,
+        "unmatched": 0,
+        "total": 6
+      }
+    },
+    {
+      "recipe_id": 23,
+      "title": "Sopa De Harina De Haba",
+      "portions": 4,
+      "predicted_nutrition": {
+        "energy_kcal": 34.78,
+        "protein_g": 1.39,
+        "fat_g": 2.55,
+        "cho_g": 1.57,
+        "na_mg": 48.62
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 27.83,
+        "protein_g": 1.11,
+        "fat_g": 2.04,
+        "cho_g": 1.26,
+        "na_mg": 48.62
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 240.08,
+        "cho_g": 22.43,
+        "protein_g": 13.83,
+        "fat_g": 10.56,
+        "na_mg": 515.72
+      },
+      "errors": {
+        "energy_kcal": 85.51228889035687,
+        "protein_g": 89.94264512156543,
+        "fat_g": 75.88115881717566,
+        "cho_g": 92.98281157698952,
+        "na_mg": 90.57169735848667
+      },
+      "errors_cocido": {
+        "energy_kcal": 88.41,
+        "protein_g": 91.97,
+        "fat_g": 80.68,
+        "cho_g": 94.38,
+        "na_mg": 90.57
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Cebolla, roja, paiteña, cruda",
+          "amount": 0.25,
+          "unit": "unidad",
+          "grams": 25.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 6.92,
+            "protein_g": 0.2,
+            "fat_g": 0.03,
+            "cho_g": 1.48,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Manteca de cerdo",
+          "amount": 1.0,
+          "unit": "cucharadita",
+          "grams": 5.0,
+          "density_used": 1.0,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 44.73,
+            "protein_g": 0.0,
+            "fat_g": 4.97,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Ajo, fresco, crudo",
+          "amount": 0.5,
+          "unit": "cucharadita",
+          "grams": 1.64,
+          "density_used": 0.6563,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 2.66,
+            "protein_g": 0.1,
+            "fat_g": 0.01,
+            "cho_g": 0.54,
+            "na_mg": 0.28
+          }
+        },
+        {
+          "ingredient": "Queso, tipo cuajada, fresco, tierno",
+          "amount": 0.25,
+          "unit": "tajada",
+          "grams": 20.0,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 47.0,
+            "protein_g": 3.74,
+            "fat_g": 3.08,
+            "cho_g": 1.08,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Harina de haba seca",
+          "amount": 1.0,
+          "unit": "cucharadita",
+          "grams": 5.5,
+          "density_used": 1.101,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 19.81,
+            "protein_g": 1.52,
+            "fat_g": 0.1,
+            "cho_g": 3.2,
+            "na_mg": 0.72
+          }
+        },
+        {
+          "ingredient": "Achiote, aceite, Alesol",
+          "amount": 2.0,
+          "unit": "gota",
+          "grams": 2.0,
+          "density_used": null,
+          "conversion_fuente": "default_gramos",
+          "nutrition_crudo": {
+            "energy_kcal": 18.0,
+            "protein_g": 0.0,
+            "fat_g": 2.0,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Sal de mesa",
+          "amount": 1.0,
+          "unit": "pizca",
+          "grams": 0.5,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0,
+            "cho_g": 0.0,
+            "na_mg": 193.5
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 7,
+        "unmatched": 0,
+        "total": 7
+      }
+    },
+    {
+      "recipe_id": 24,
+      "title": "Arroz De Cebada Seco Con Lenteja",
+      "portions": 5,
+      "predicted_nutrition": {
+        "energy_kcal": 698.55,
+        "protein_g": 30.06,
+        "fat_g": 15.13,
+        "cho_g": 110.55,
+        "na_mg": 481.0
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 558.84,
+        "protein_g": 24.04,
+        "fat_g": 12.1,
+        "cho_g": 88.44,
+        "na_mg": 481.0
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 397.54,
+        "cho_g": 64.02,
+        "protein_g": 15.61,
+        "fat_g": 8.78,
+        "na_mg": 396.21
+      },
+      "errors": {
+        "energy_kcal": 75.71819498195153,
+        "protein_g": 92.5387347053171,
+        "fat_g": 72.29208207574035,
+        "cho_g": 72.67405620313964,
+        "na_mg": 21.39915898450317
+      },
+      "errors_cocido": {
+        "energy_kcal": 40.57,
+        "protein_g": 54.0,
+        "fat_g": 37.81,
+        "cho_g": 38.14,
+        "na_mg": 21.4
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Cebada, arroz de cebada, cruda",
+          "amount": 2.5,
+          "unit": "taza",
+          "grams": 454.2,
+          "density_used": 0.757,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 1655.74,
+            "protein_g": 56.68,
+            "fat_g": 10.45,
+            "cho_g": 333.75,
+            "na_mg": 54.5
+          }
+        },
+        {
+          "ingredient": "Ajo, fresco, crudo",
+          "amount": 1.0,
+          "unit": "cucharadita",
+          "grams": 3.28,
+          "density_used": 0.6563,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 5.32,
+            "protein_g": 0.21,
+            "fat_g": 0.02,
+            "cho_g": 1.08,
+            "na_mg": 0.56
+          }
+        },
+        {
+          "ingredient": "Perejil, fresco, crudo",
+          "amount": 2.0,
+          "unit": "cucharada",
+          "grams": 11.25,
+          "density_used": 0.375,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 4.98,
+            "protein_g": 0.33,
+            "fat_g": 0.09,
+            "cho_g": 0.71,
+            "na_mg": 6.3
+          }
+        },
+        {
+          "ingredient": "Lenteja, grano seco, crudo",
+          "amount": 1.5,
+          "unit": "taza",
+          "grams": 360.27,
+          "density_used": 1.0008,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 1271.97,
+            "protein_g": 92.95,
+            "fat_g": 3.82,
+            "cho_g": 216.45,
+            "na_mg": 21.62
+          }
+        },
+        {
+          "ingredient": "Sal de mesa",
+          "amount": 1.0,
+          "unit": "cucharadita",
+          "grams": 6.0,
+          "density_used": 1.2,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0,
+            "cho_g": 0.0,
+            "na_mg": 2322.0
+          }
+        },
+        {
+          "ingredient": "Cebolla, roja, paiteña, cruda",
+          "amount": 1.0,
+          "unit": "cucharada",
+          "grams": 12.48,
+          "density_used": 0.832,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 3.46,
+            "protein_g": 0.1,
+            "fat_g": 0.01,
+            "cho_g": 0.74,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Aceite, de girasol",
+          "amount": 3.0,
+          "unit": "cucharada",
+          "grams": 41.27,
+          "density_used": 0.917,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 371.38,
+            "protein_g": 0.0,
+            "fat_g": 41.27,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Achiote, aceite, Alesol",
+          "amount": 1.0,
+          "unit": "cucharadita",
+          "grams": 5.08,
+          "density_used": 1.0156,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 45.7,
+            "protein_g": 0.0,
+            "fat_g": 5.08,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        },
+        {
+          "ingredient": "Manteca de cerdo",
+          "amount": 1.0,
+          "unit": "cucharada",
+          "grams": 15.0,
+          "density_used": 1.0,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 134.19,
+            "protein_g": 0.0,
+            "fat_g": 14.91,
+            "cho_g": 0.0,
+            "na_mg": 0.0
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 9,
+        "unmatched": 0,
+        "total": 9
+      }
+    },
+    {
+      "recipe_id": 25,
+      "title": "Morocho",
+      "portions": 5,
+      "predicted_nutrition": {
+        "energy_kcal": 281.67,
+        "protein_g": 9.88,
+        "fat_g": 7.09,
+        "cho_g": 44.58,
+        "na_mg": 87.28
+      },
+      "predicted_nutrition_cocido": {
+        "energy_kcal": 225.34,
+        "protein_g": 7.91,
+        "fat_g": 5.67,
+        "cho_g": 35.67,
+        "na_mg": 87.28
+      },
+      "predicted_nutrition_lb": null,
+      "ground_truth": {
+        "energy_kcal": 365.4,
+        "cho_g": 67.83,
+        "protein_g": 8.49,
+        "fat_g": 6.68,
+        "na_mg": 68.48
+      },
+      "errors": {
+        "energy_kcal": 22.914338130069154,
+        "protein_g": 16.415734875254294,
+        "fat_g": 6.116553620032668,
+        "cho_g": 34.269883210700556,
+        "na_mg": 27.445969626168225
+      },
+      "errors_cocido": {
+        "energy_kcal": 38.33,
+        "protein_g": 6.83,
+        "fat_g": 15.12,
+        "cho_g": 47.41,
+        "na_mg": 27.45
+      },
+      "errors_lb": null,
+      "ingredients_breakdown": [
+        {
+          "ingredient": "Maíz blanco, grano pilado o trillado, morocho, crudo",
+          "amount": 1.0,
+          "unit": "taza",
+          "grams": 183.94,
+          "density_used": 0.7664,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 557.88,
+            "protein_g": 16.0,
+            "fat_g": 1.66,
+            "cho_g": 119.74,
+            "na_mg": 0
+          }
+        },
+        {
+          "ingredient": "Leche, de vaca, fluida, entera 3.25% grasa",
+          "amount": 1.0,
+          "unit": "l",
+          "grams": 1030.0,
+          "density_used": 1.03,
+          "conversion_fuente": "densidad",
+          "nutrition_crudo": {
+            "energy_kcal": 620.16,
+            "protein_g": 33.17,
+            "fat_g": 33.48,
+            "cho_g": 46.56,
+            "na_mg": 412.0
+          }
+        },
+        {
+          "ingredient": "Panela, raspadura, regular",
+          "amount": 0.25,
+          "unit": "bloque",
+          "grams": 62.5,
+          "density_used": null,
+          "conversion_fuente": "conversion_gen",
+          "nutrition_crudo": {
+            "energy_kcal": 230.31,
+            "protein_g": 0.25,
+            "fat_g": 0.31,
+            "cho_g": 56.62,
+            "na_mg": 24.38
+          }
+        }
+      ],
+      "unmatched_ingredients": [],
+      "match_coverage": {
+        "matched": 3,
+        "unmatched": 0,
+        "total": 3
+      }
+    }
+  ]
+}

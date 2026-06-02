@@ -1,0 +1,828 @@
+﻿ingredient,ingredient_clean,alimento_homologado,metodo,num_recetas,recetas_que_lo_usan
+0.5 de palmito,0 5 de palmito,"Palmito, enlatado",Fuzzy / Substring,1,Maito de carachama
+0.5 taza de leche,0 5 taza de leche,"Leche, de vaca, fluida, entera 3.25% grasa",Default [R1],1,Batido de oreo
+1 lb de fideo tallarín,1 lb de fideo tallarin,,Sin Match,1,Tallarín de pollo 
+12 cangrejos,12 cangrejos,,Sin Match,1,Encocado de cangrejo
+2 cucharaditas de achiote,2 cucharaditas de achiote,,Sin Match,1,Locro Ecuatoriano
+2 limones mandarina,2 limones mandarina,,Sin Match,1,Infusión de Guayusa
+4 astillas de canela,4 astillas de canela,,Sin Match,1,Natilla o mazamorra de choclo 
+5 litro y medio de agua,5 litro y medio de agua,Agua potable,Staple [R4],1,Naranjilla ecuatoriana
+5 papas,5 papas,"Papa, sin cáscara, cruda",Default [R1],1,Salchipapas Ecuatorianas
+7 mazorcas de choclos,7 mazorcas de choclos,,Sin Match,1,Humitas
+Aceite con achiote,aceite con achiote,,Sin Match,1,Ensumacao
+Aceite de achiote,aceite de achiote,"Achiote, aceite, Alesol",Staple [R4],3,"Guiso de tatabra | Pollo asado al horno | Puchero de cerdo, frejol y verde"
+Aceite de freir,aceite de freir,,Sin Match,2,Seco de carne de guanta | Seco de guanta
+Aceite de oliva,aceite oliva,"Aceite de oliva, virgen extra",Staple [R4],10,Cerdo en salsa de tamarindo | Cerdo en salsa de tamarindos | Ceviche Volquetero
+Aceite para freir,aceite para freir,,Sin Match,2,Filete de pechuga crocante | Pristiños
+Aceite para freír,aceite para freir,"Aceite, de maíz",Fuzzy / Substring,19, Filete de corvina frita | Bonitísimas | Calamares fritos
+Aceite vegetal,aceite vegetal,"Aceite vegetal, mezcla",Staple [R4],1,Seco de pollo ecuatoriano
+Aceite vegetal para freir,aceite vegetal para freir,,Sin Match,1,Muchines de yuca rellenos de carne
+Aceite vegetal para freír,aceite vegetal para freir,"Aceite, vegetal, con achiote, Supermaxi",Fuzzy / Substring,2,Deditos de queso o mortadela | Wantan relleno de carne
+Aceitunas,aceitunas,"Aceitunas, verdes, envasada, promedio",Fuzzy / Substring,1,Carapachos de cangrejo
+Agua y sal,agua y sal,,Sin Match,2,Chamorro | Guiso chamorro
+Aguardiente,aguardiente,,Sin Match,1,Jugo de Coco
+Aguardiente de caña,aguardiente de cana,,Sin Match,1,Caipirinha
+Ají chile,aji chile,,Sin Match,1,Ceviche de corvina
+Ají para saborizar el aceite,aji chile,,Sin Match,1,Chifles o platanitos
+Ají y cilantro,aji chile,,Sin Match,1,Chupé de camarones
+Aliño de cebolla y ajo,alino de cebolla y ajo,,Sin Match,1,Hayacas de gallina
+Arrope,arrope,"Arrope de mora, Grand Mother",Fuzzy / Substring,1,Espumillas
+Azúcar morena,azucar morena,Azúcar morena,Staple [R4],2,Jugo de guayabas | Queso de Piña
+Azúcar y sal,azucar y sal,"Azúcar, morena, Supermaxi",Fuzzy / Substring,1,Empanada de viento
+Canela para decorar,canela para decorar,,Sin Match,2,Morocho de maiz | Natilla o mazamorra de choclo 
+Cangrejo de ecuador,cangrejo de ecuador,"Cangrejo, fresco, crudo",Fuzzy / Substring,1,Arroz marinero
+Canguil,canguil,"Palomitas de maíz, canguil, sabor mantequilla, Popetas Popetas",Fuzzy / Substring,3,Ceviche de canchalagua | Ceviche de canchalaguas | Chicha de quito
+Cantidad necesaria de aceite,cantidad necesaria de aceite,,Sin Match,1,Arroz mixto de camarones
+Cantidades iguales de cada uno,cantidades iguales de cada uno,,Sin Match,1,Chicha de quito
+Chifles,chifles,"Mix, (papas, chifles y chicharrón), spicy, De Todito",Fuzzy / Substring,1,Ceviche de canchalagua
+Choclos,choclos,,Sin Match,1,Locro de choclo
+"Chocolate, de leche",chocolate de leche,"Leche, de vaca, fluida, sabor a chocolate, Reyleche",Fuzzy / Substring,1,Guayuas de pan
+Chulpi,chulpi,,Sin Match,1,Chicha de quito
+Cilantro perejil,cilantro perejil,,Sin Match,1,Sopa locro de papa
+Cimarrón,cimarron,,Sin Match,1,Sopa de queso
+Clavo de olor,clavo,"Clavo de olor, entero",Staple [R4],2,Dulce de higo con queso | Natilla o mazamorra de choclo 
+Clavos,clavos,,Sin Match,1,Chicha de arroz
+Clavos de olor,clavos de olor,,Sin Match,2,Colada de moras | Dulce de sambo
+Coco,coco,"Bebida, nectar mixto, de mora, coco y manzana, Natura, Nestlé",Fuzzy / Substring,1,Encocado de Pescado
+Crema de leche,crema leche,"Crema de leche, espesa",Default [R1],1,Lomo a la pimienta
+Cubito de carne,cubito de carne,,Sin Match,1,Tallarin de carne ecuatoriano
+Curcuma la,curcuma la,"Cúrcuma, en polvo",Staple [R4],1,Pollo al curry
+Curtido de cebolla colorada y tomate,cebolla roja paitena,,Sin Match,1,Encebollado de pescado
+Cáscara de 1 limón,cascara de 1 limon,,Sin Match,1,Colada de moras
+Cáscara de 1 naranja,cascara de 1 naranja,,Sin Match,1,Colada de moras
+Esencia de vainilla,esencia de vainilla,,Sin Match,6,Aplanchado | Batido de borojó | Batido de taxos
+Especias,especias,,Sin Match,1,Caldo de albóndigas de verde
+Especias variadas,especias variadas,,Sin Match,1,Chicha de Piña
+Espicana,espicana,,Sin Match,1,Caldo de albóndigas y queso
+Fideos macarrón,fideos macarron,,Sin Match,1,Menestron de chancho
+"Galletas de vainilla, frutos",galletas de vainilla frutos,,Sin Match,1,Mousse de dulce de leche
+Glaseado de colores,glaseado de colores,,Sin Match,1,Guayuas de pan
+Grajeas y/o coco,grajeas y o coco,,Sin Match,1,Espumillas
+Habas,habas,"Haba seca, crudo",Default [R1],1,Locro de nabo
+Harina de trigo,harina trigo,"Bocaditos de harina de trigo, crocantes, Tostachos",Fuzzy / Substring,1,Alitas de pollo a la bbq
+Harina de trigo y mantequilla,harina trigo,,Sin Match,1,Torta de Choclo con Coco
+Hielo y azúcar,hielo y azucar,,Sin Match,1,Batido de mango
+Hierbas,hierbas,,Sin Match,2,"Puchero de cerdo, frejol y verde | Tapao de pescado"
+Hierbas chillangua,hierbas chillangua,,Sin Match,1,Pandao de pescado o panda
+Hierva buena,hierva buena,,Sin Match,1,Caldo de albóndigas y queso
+Hiervita,hiervita,,Sin Match,1,Sudado de pescado con chifles
+Ishpingo,ishpingo,,Sin Match,1,Champús
+Jenjibre,jenjibre,,Sin Match,1,Arroz mixto de camarones
+Jora,jora,,Sin Match,1,Chicha de quito
+Jugo de 0.5 limón,jugo de 0 5 limon,,Sin Match,1,Salsa de chocho
+Jugo de frutas moras,jugo de frutas moras,,Sin Match,1,Helados de salcedo
+Jugo de limón,jugo de limon,,Sin Match,3,Alitas de pollo a la bbq | Ensalada de rabano | Fritada con chifle y salsa
+"Jugo de limón, mandarina",jugo de limon mandarina,,Sin Match,1,Jugo de caña
+Jugo de un limón,jugo de un limon,,Sin Match,2,Bebida de Espinaca | Mermelada de Piña
+Jugó de maracuya,maracuya,"Bebida, de avena, con maracuyá, sabor naranjilla, with vitamins A and D, Toni",Fuzzy / Substring,1,Coctel ecuatoriano
+Leche condensada,leche condensada,"Leche, condensada, con azúcar, enlatada",Fuzzy / Substring,1,Jugo de Coco
+Manteca de color,manteca de color,,Sin Match,1,Sopa canoera de camarón
+Mantequilla para engrasar,mantequilla para engrasar,"Mantequilla, sin sal",Fuzzy / Substring,1,Choclos con Salsa de Queso y Cilantro
+Mariscos,mariscos,,Sin Match,1,Arroz marinero
+Maíz amarillo,maiz amarillo,"Choclo, maíz, amarillo, dulce, enlatado",Fuzzy / Substring,1,Chicha de quito
+Maíz blanco,maiz blanco,"Tortilla, maíz blanco, asada, comercialmente preparado",Fuzzy / Substring,1,Chicha de quito
+Maíz negro,maiz negro,,Sin Match,1,Chicha de quito
+Menta hierba buena,menta hierba buena,,Sin Match,1,Tripa mhisqui
+Menudencias de 1 chancho pequeño,menudencias de 1 chancho pequeno,,Sin Match,1,Caldo de manguera
+Menudo de borrego panza,menudo de borrego panza,,Sin Match,1,Yahuarlocro
+Mermelada a elección para rellenar,mermelada a eleccion para rellenar,,Sin Match,1,Guaguas de pan
+Miel de panela,panela rapadura,,Sin Match,1,Chicha del yamor
+Morocho,morocho,"Empanada, de morocho, con carne, Tasty",Fuzzy / Substring,1,Chicha de quito
+Nata montada,nata montada,,Sin Match,1,Batido de oreo
+Nuez moscada,nuez moscada,"Nuez moscada, molida",Staple [R4],2,Chicha Resbaladera | Lasaña mixta
+Pan,pan,"Fruta de pan, fresca",Fuzzy / Substring,1,Filete de pechuga crocante
+Panela,panela rapadura,"Panela (rapadura), rallada",Staple [R4],2,Chicha de arroz | Infusión de Guayusa
+Pasas,pasas,"Pasas, sin semilla, promedio",Fuzzy / Substring,2,Guayuas de pan | Tamal Lojano
+Pasas y azúcar,pasas y azucar,,Sin Match,1,Carapachos de cangrejo rellenos
+Pasta de ajo,pasta de ajo,,Sin Match,1,Menestron de chancho
+Pasta para lasaña,pasta para lasana,,Sin Match,1,Lasaña de carne
+Pimenton,pimenton,"Pimentón dulce (paprika), polvo",Staple [R4],1,Seco de pollo ecuatoriano
+Pimienta dulce,pimienta dulce,,Sin Match,1,Chicha de arroz
+Pimienta negra,pimienta negra,"Pimienta negra, molida",Staple [R4],2,Seco de pollo ecuatoriano | Tallarin de carne ecuatoriano
+Pimientas,pimientas,,Sin Match,1,Alitas de pollo a la bbq
+Plástico film,plastico film,,Sin Match,1,Pastel de carne
+Plátanos verdes,platanos verdes,,Sin Match,1,Chifles Ecuatorianos
+Queso mozarella,queso mozarella,"Queso, mozarella, leche entera",Fuzzy / Substring,1,Lasaña mixta
+Queso mozzarella,queso mozzarella,"Tortillas de verde, con queso mozzarella, Productos del Chef",Fuzzy / Substring,1,Tortillas de verde
+Queso parmesano para decorar,queso parmesano para decorar,,Sin Match,1,Spaghetti con albondigas
+Repollo,col repollo,"Col, repollo, blanco, común, cruda",Fuzzy / Substring,1,Guiso chamorro
+Sal comino y pimienta,sal comino y pimienta,,Sin Match,1,Seco de guanta
+Sal pimienta y comino,sal pimienta y comino,,Sin Match,2,Moro con papas chauchas | Sango de verde con pescado
+Sal y aceite,sal y aceite,,Sin Match,2,Ceviche de Pescado | Chifles de platano crocantes
+Sal y limón,sal y limon,,Sin Match,1,Arroz con atún
+Sal y pimienta negra,pimienta negra,"Pimienta negra, molida",Staple [R4],1,Ensalada de cangrejo
+Salsa de tomate y mostaza,salsa tomate,"Sardinas,con hueso, en salsa de tomate, enlatadas",Fuzzy / Substring,1,Ceviche de conchas
+Sansón goya un sobrecitó,sanson goya un sobrecito,,Sin Match,1,Aguado de pollo
+"Sirope de chocolate, miel",sirope de chocolate miel,,Sin Match,1,Helado frito
+Tomates cherrys,tomates cherrys,,Sin Match,1,Ensalada César
+Tripa de 1 chancho pequeño,tripa de 1 chancho pequeno,,Sin Match,1,Caldo de manguera
+Vainilla,vainilla,"Bebida, de coco, sabor a vainilla, con vitaminas, Natures Heart",Fuzzy / Substring,3,Chicha de arroz | Envueltos de maqueño | Horchata de ajonjolí
+Yervita,yervita,,Sin Match,1,Bandejita mixta de lomo y cerdo
+aceite,aceite,"Aceite vegetal, mezcla",Staple [R4],76,Aguado de Gallina | Aplanchado | Aplanchados
+aceite con achiote,aceite con achiote,,Sin Match,8,Caldo de mondongo | Mote Pata | Sopa de lentejas
+aceite de achiote,aceite de achiote,"Achiote, aceite, Alesol",Staple [R4],24,Ají de Carne | Bistec de res ecuatoriano | Cecina lojana
+aceite de color,aceite de color,"Aceite, de canola, en Spray, PAM original",Fuzzy / Substring,3,Ají de librillo | Sopa marinera | Tamal Lojano
+aceite de girasol,aceite de girasol,Aceite de girasol,Staple [R4],2,Costillas de cordero con curry | Wantan relleno de carne
+aceite de oliva,aceite oliva,"Aceite de oliva, virgen extra",Staple [R4],10, Chuletas a la parrilla con acelga |  Filete de cerdo con salsa de pimientos | Brochetas de langostinos
+aceite neutro,aceite neutro,"Aceite, de nuez",Fuzzy / Substring,1,Tortillas de verde
+aceite para freír,aceite para freir,,Sin Match,4,Buñuelos de mandioca | Buñuelos de yuca | Chifles o platanitos
+aceite vegetal,aceite vegetal,"Aceite vegetal, mezcla",Staple [R4],10,Bistec de carne al horno | Ceviche de canchalagua | Ceviche de pollo
+aceitunas,aceitunas,"Aceitunas, verdes, envasada, promedio",Fuzzy / Substring,3,Carapachos de cangrejo rellenos | Empanadas de atún | Ensalada de palmito y aguacate
+acelga,acelga,"Acelga, cruda",Fuzzy / Substring,2, Chuletas a la parrilla con acelga | Locro de Acelga
+acelgas,acelgas,,Sin Match,1,Crema de acelgas
+achiote,achiote,,Sin Match,71,Aguado de Gallina | Arroz con Camarones | Arroz con Pollo Ecuatoriano
+achiote con aceite,achiote con aceite,,Sin Match,1,Sopa de lentejas con queso
+achiote- provenzal- comino,achiote provenzal comino,,Sin Match,1,Caldo de albóndigas de verde
+achira,achira,"Achira, morada, rizoma, raíz",Fuzzy / Substring,7,Envueltos de maqueño | Kimbolitos | Maito de bagre carachama
+agua,agua,Agua potable,Staple [R4],146,Aguado de Gallina | Aguado de pollo | Ají de Carne
+agua caliente,agua caliente,Agua potable,Staple [R4],3,Risotto de camarones y aguacate | Sopa de avena | Sopa de nabos
+agua de azahar,agua de azahar,,Sin Match,1,Rosero
+agua de coco,agua de coco,"Agua de coco, sin azúcar adicionada, Natures Heart",Fuzzy / Substring,1,Jugo de Coco
+agua fría,agua fria,Agua potable,Staple [R4],4,Caldo de gallina criolla | Colada Morada | Limonada
+agua mineral con,agua mineral con,"Agua mineral, sin gas",Staple [R4],1,Empanada de viento
+aguacate,aguacate,"Aguacate, sin cáscara, crudo",Default [R1],9,Aguacates rellenos con atún | Aguacates rellenos con camarones | Arroz con atún
+aguacate no,aguacate no,"Aguacate, verde, sin cáscara, serrano",Fuzzy / Substring,1,Sopa de aguacate
+aguardiente,aguardiente,,Sin Match,4,Canelazo | Naranjillazo | Quimbolitos ecuatorianos
+aguardiente / coñac,aguardiente conac,,Sin Match,1,Quimbolitos
+aji,aji chile,"Ají, rojo, rocoto, crudo",Default [R1],1,Encebollado
+ajinomoto,ajinomoto,,Sin Match,1,Caldo de manguera
+ajo,ajo,"Ajo, crudo",Default [R1],184, Filete de cerdo con salsa de pimientos | Aguado de Gallina | Aguado de pollo
+ajo en porciones pequeñitas,ajo en porciones pequenitas,,Sin Match,1,Longuitos de choclo
+ajo y,ajo y,"Ajo, crudo",Default [R1],1,Empanadas de maíz
+ajonjolí,ajonjoli,"Confite, semillas de ajonjolí, ajonjolito, Nutrial",Fuzzy / Substring,1,Horchata de ajonjolí
+ají,aji chile,"Ají, rojo, rocoto, crudo",Default [R1],19,Ají de Carne | Ají de librillo | Caldo de Bolas de Verde	
+ají amarillo,aji chile,,Sin Match,2,Ceviche de pollo | Papa a la huancaina
+ají colorado,aji chile,,Sin Match,1,Ceviche de pollo
+ají picante,aji chile,,Sin Match,1,Bolón de Verde
+"ají picante, y",aji chile,,Sin Match,1,Ceviche Volquetero
+ají rocoto,aji chile,,Sin Match,1,Caldo de mondongo
+ají rojo,aji chile,,Sin Match,1,Pollo asado con papas picantes
+ajíes amarillos,ajies amarillos,Ají amarillo fresco,Fuzzy / Substring,1,Alitas de pollo con salsa huacatay
+albacora,albacora,,Sin Match,1,Encebollado
+albahaca,albahaca,"Mix, (quinua, arroz y chía), con tomate, albahaca y moringa, Cereales Andinos",Fuzzy / Substring,10,Encebollado | Lasaña de carne | Lasaña mixta
+alcaparras,alcaparras,,Sin Match,1,Empanadas de atún
+alitas de pollo,alitas de pollo,,Sin Match,2,Alitas de pollo a la bbq | Alitas de pollo con salsa huacatay
+aliño,alino,,Sin Match,1, Chuletas a la parrilla con acelga
+aliño de ajo,alino de ajo,,Sin Match,1,Chupé de pescado
+almejas,almejas,"Almejas, crudas",Fuzzy / Substring,3,Corvina en salsa de mariscos | Ensumacao | Quinua marinera
+almendras,almendras,"Almendra, seca",Default [R1],3, Turrón dulce | Horchata de almendra | Turrón dulce ecuatoriano
+almidón de camote,batata camote,,Sin Match,1,Jucho
+almidón de maíz,almidon de maiz,,Sin Match,1,Paquetitos de maqueño
+almidón de yuca,almidon de yuca,"Rosquitas, de almidón de yuca y queso, Inalecsa",Fuzzy / Substring,1,Pan de Yuca
+alubias,alubias,,Sin Match,1,Fanesca Ecuatoriana
+anís,anis,,Sin Match,1,Chicha de Piña
+anís estrellado,anis estrellado,,Sin Match,2,Javishca | Rosero
+apio,apio,"Apio, tallos, crudo",Fuzzy / Substring,9,Aguacates rellenos con camarones | Bebida de Espinaca | Encebollado
+arroz,arroz,"Arroz blanco, crudo",Default [R1],23,Aguado de Gallina | Aguado de pollo | Arroz con Camarones
+arroz arbóreo,arroz arboreo,"Arroz, tipo arrocillo, crudo",Fuzzy / Substring,1,Risotto de camarones y aguacate
+arroz blanco,arroz blanco,"Arroz blanco, crudo",Default [R1],3,Arroz con atún | Chaulafán de pollo ecuatoriano | Tamal de arroz en hoja de col
+"arroz, un día antes",arroz un dia antes,"Arroz integral, grano medio, crudo",Fuzzy / Substring,1,Chicha de arroz
+arveja,arveja,"Arveja, seca, cruda",Default [R1],1,Arroz mixto de camarones
+arveja precocida,arveja precocida,"Arveja, grano seco, crudo",Fuzzy / Substring,1,Sopa cremosa costa y sierra
+arvejas,arvejas,"Arveja, seca, cruda",Default [R1],14,Caldo de Bolas de Verde	 | Caldo de albóndigas de verde | Chaulafán de pollo ecuatoriano
+arándanos,arandanos,"Bebida, sin gas, sabor a mora y arándanos, Vivant Storm",Fuzzy / Substring,1,Colada de moras
+atun,atun,"Atún, en aceite, enlatado, promedio",Mock,1,Aguacates rellenos con atún
+atún,atun,"Atún, en aceite, enlatado, promedio",Mock,6,Ceviche Volquetero | Empanadas de atún | Encebollado Manaba
+atún de 180 gr c/u,atun de 180 gr c u,"Atún, lomitos, en aceite, girasol, Isabel",Fuzzy / Substring,1,Arroz con atún
+atún de 185 grs,atun de 185 grs,,Sin Match,1,Sopa de atún
+avena,avena,"Avena, hojuelas, sin fortificar, Mosh",Default [R1],2,Horchata de avena | Sopa de avena
+avena en 1 taza de agua,avena en 1 taza de agua,"Avena, molida, Quaker",Fuzzy / Substring,1,Colada de Avena
+azúcar,azucar,"Azúcar blanca, granulada",Staple [R4],101, Turrón dulce | Alitas de pollo a la bbq | Aplanchado
+azúcar blanca,azucar blanca,"Azúcar blanca, granulada",Staple [R4],2,Coctel ecuatoriano | Rosquitas de Mantequilla
+azúcar glas,azucar glas,,Sin Match,1,Alfajores rellenos de manjar
+azúcar glass,azucar glass,,Sin Match,2,Medias Lunas de Nuez | Turrón dulce ecuatoriano
+azúcar granulada,azucar granulada,"Azúcar, morena, granulada, San Carlos",Fuzzy / Substring,1,Colada Morada
+azúcar impalpable,azucar impalpable,Azúcar impalpable (en polvo),Staple [R4],5, Turrón dulce | Alfajores | Aplanchado
+azúcar morena,azucar morena,Azúcar morena,Staple [R4],8,Batido de mangos | Chucula | Colada de moras
+azúcar panela,panela rapadura,,Sin Match,1,Pie de Maduro
+babaco,babaco,"Babaco, maduro, pulpa",Fuzzy / Substring,4,Champús | Colada Morada | Dulce de Babaco
+babacos,babacos,,Sin Match,1,Rosero
+bacalao,bacalao,"Bacalao, seco y salado",Fuzzy / Substring,3,Bacalao frito | Fanesca | Fanesca Ecuatoriana
+bagre,bagre,"Bagre, fresco, crudo",Fuzzy / Substring,1,Caldo de Bagre
+baguette de pan,baguette de pan,,Sin Match,1,Pan de ajo
+bananos,bananos,,Sin Match,1,Come y Bebe
+barra de mantequilla,barra de mantequilla,,Sin Match,1,Guayuas de pan
+bicarbonato,bicarbonato,Bicarbonato de sodio,Staple [R4],1,Dulce de higos
+bien secadas y en rectángulos,bien secadas y en rectangulos,,Sin Match,1,Hayacas de gallina
+bijao,bijao,,Sin Match,3,Chicha de chontaduro y yuca | Maito de carachama | Pandao de pescado o panda
+bizcochos,bizcochos,,Sin Match,1,Tiramisú con fresas
+bolitas de pimienta,bolitas de pimienta,,Sin Match,1,Morocho dulce ecuatoriano
+bolsa grande de hielo,bolsa grande de hielo,,Sin Match,1,Helado de paila de mora y mango ecuatoriano
+botella de vino tinto,botella de vino tinto,,Sin Match,1,Sangría
+botella grande de cerveza,botella grande de cerveza,,Sin Match,1,Cangrejada
+brandy,brandy,,Sin Match,1,Langosta gratinada
+brocoly,brocoly,,Sin Match,1,Caldo de albóndigas y queso
+brócoli,brocoli,"Brócoli, crudo",Fuzzy / Substring,2,Caldo de costillas de res | Crema de brócoli
+brócoli y desinfectados,brocoli y desinfectados,,Sin Match,1,Sopa de brócoli y papa
+cabezas y huesos de pescado,cabezas y huesos de pescado,,Sin Match,1,Biche de Pescado
+cabrito,cabrito,,Sin Match,1,Seco de cabrito o de cordero
+cacao,cacao,,Sin Match,1,Tiramisú con fresas
+café,cafe,"Café, sin azúcar",Fuzzy / Substring,1,Granizado de café
+café ecuatoriano,cafe ecuatoriano,,Sin Match,1,Granizado de café
+café expreso,cafe expreso,,Sin Match,1,Tiramisú con fresas
+café expreso negro,cafe expreso negro,,Sin Match,1,Capuchino
+calabaza,zapallo calabaza,"Zapallo, ayote, guico, calabaza, amarillo, maduro, crudo",Default [R1],2,Caldo de albóndigas y queso | Locro de nabo
+calamar,calamar,"Calamar, fresco, crudo",Fuzzy / Substring,1,Ensumacao
+calamares,calamares,,Sin Match,3,Arroz marinero | Calamares fritos | Quinua marinera
+caldo,caldo,,Sin Match,2,Bollos de pescado | Cerdo en salsa de tamarindos
+caldo de camarones,caldo de camarones,,Sin Match,1,Ensumacao
+caldo de carne,caldo de carne,,Sin Match,2,Guiso de tatabra | Sopa de bolas de maíz
+caldo de cerdo,caldo de cerdo,,Sin Match,1,Costillas a la bbq
+caldo de gallina,caldo de gallina,,Sin Match,1,Sopa de queso
+caldo de mariscos,caldo de mariscos,,Sin Match,1,Quinua marinera
+caldo de pescado,caldo de pescado,,Sin Match,1,Bollo de pescado
+caldo de pollo,caldo pollo,,Sin Match,7,Alitas de pollo con salsa huacatay | Ceviche de pollo | Chaulafán
+caldo de pollo casero,caldo pollo,,Sin Match,1,Chaulafán de pollo ecuatoriano
+caldo de res,caldo res,,Sin Match,1,Cerdo en salsa de tamarindo
+caldo de verduras,caldo de verduras,,Sin Match,2,Costillas de cordero con curry | Sopa de coliflor
+camarones,camarones,,Sin Match,1,Camarones o langostinos al ajillo
+camarón,camaron,"Camarón, fresco, crudo",Fuzzy / Substring,19,Aguacates rellenos con camarones | Arroz con Camarones | Arroz marinero
+camarón separadas las cáscaras,camaron separadas las cascaras,,Sin Match,1,Sopa de camarón
+canchalaguas,canchalaguas,,Sin Match,2,Ceviche de canchalagua | Ceviche de canchalaguas
+canela,canela,"Canela, en polvo",Staple [R4],42, Turrón dulce | Arroz con leche | Bebida de chocolate
+canela amazónica,canela amazonica,,Sin Match,1,Té de guayusa
+canela para espolvorear,canela para espolvorear,,Sin Match,1,Arroz con leche
+cangrejo azul,cangrejo azul,"Cangrejo, fresco, cocido",Fuzzy / Substring,1,Ensumacao
+cangrejos,cangrejos,,Sin Match,4,Cangrejada | Cangrejadas | Ensalada de cangrejo
+cangrejos surtidos,cangrejos surtidos,,Sin Match,1,Encocada de cangrejo
+canguil,canguil,,Sin Match,1,Chicha del yamor
+cañas de azúcar,canas de azucar,"Caña de azúcar, jugo",Fuzzy / Substring,1,Jugo de caña
+capulíes,capulies,,Sin Match,1,Jucho
+carachamas,carachamas,,Sin Match,2,Maito de bagre carachama | Maito de carachama
+carapachos de cangrejo,carapachos de cangrejo,,Sin Match,2,Carapachos de cangrejo | Carapachos de cangrejo rellenos
+carne,carne,"Langosta, carne, cruda",Fuzzy / Substring,7,Caldo de Albóndigas | Caldo de albóndigas de verde | Caldo de albóndigas y queso
+carne con hueso,carne con hueso,,Sin Match,1,Caldo blanco ecuatoriano
+carne de cangrejo,carne de cangrejo,,Sin Match,2,Carapachos de cangrejo | Carapachos de cangrejo rellenos
+carne de cerdo,carne de cerdo,"Cerdo, carne magra, (lomo, espaldilla y costilla), cruda",Default [R1],18,Arroz mixto de camarones | Cauca de choclo | Cauca de choclo tierno
+carne de chancho,carne de chancho,,Sin Match,1,Fritada de Chancho
+"carne de chivo, con huesos",carne de chivo con huesos,,Sin Match,1,Seco de Chivo
+carne de cordero,carne de cordero,,Sin Match,1,Seco de borrego ecuatoriano
+carne de guanta,carne de guanta,,Sin Match,2,Seco de carne de guanta | Seco de guanta
+carne de guiso,carne de guiso,,Sin Match,1,Caldo de Bolas de Verde	
+carne de res,carne de res,"Carne de res, cruda, sin grasa",Default [R1],11,Ají de Carne | Bandejita mixta de lomo y cerdo | Bistec de res ecuatoriano
+carne de res con hueso,carne de res con hueso,"Res, carne, alta en grasa, con hueso, cruda",Fuzzy / Substring,1,Chamorro
+carne de res con huesos,carne de res con huesos,,Sin Match,1,Sopa de aguacate
+carne de tatabra ahumada,carne de tatabra ahumada,,Sin Match,1,Guiso de tatabra
+carne de venado,carne de venado,,Sin Match,1,Guiso de venado
+carne en pedacitos,carne en pedacitos,,Sin Match,1,Seco de carne ecuatoriano
+carne fileteada,carne fileteada,,Sin Match,1,Bistec de carne al horno
+carne vacuna con hueso,carne vacuna con hueso,,Sin Match,2,Guiso chamorro | Sopa sancocho
+cebada,cebada,"Cebada, tapioca, perlada, seca",Fuzzy / Substring,2,Chicha Resbaladera | Chicha de Jora
+cebolla,cebolla,"Cebolla, blanca, larga, cruda",Default [R1],56, Filete de cerdo con salsa de pimientos | Aguacates rellenos con atún | Aguado de pollo
+cebolla blanca con la parte verde,cebolla blanca con la parte verde,,Sin Match,1,Maito de carachama
+cebolla blanca en brunoise,cebolla blanca en brunoise,,Sin Match,1,Pandao de pescado o panda
+cebolla blanca perla,cebolla blanca perla,,Sin Match,1,Hayacas de gallina
+cebolla blancas,cebolla blancas,,Sin Match,1,Guatitas
+cebolla china,cebolla china,,Sin Match,1,Arroz mixto de camarones
+cebolla colorada,cebolla roja paitena,"Cebolla, roja, paiteña, cruda",Default [R1],45,Aguado de Gallina | Arroz con Camarones | Arroz con atún
+cebolla colorada en cuadraditos,cebolla roja paitena,,Sin Match,1,Muchines de yuca rellenos de carne
+cebolla colorado,cebolla colorado,,Sin Match,1,Seco de cerdo
+cebolla cotada por la mitad,cebolla cotada por la mitad,,Sin Match,1,Chamorro
+cebolla de cabeza,cebolla de cabeza,,Sin Match,1,Menestron de chancho
+cebolla larga blanca,cebolla larga blanca,,Sin Match,1,Aguado de pollo
+cebolla morada,cebolla roja paitena,,Sin Match,16,Bandejita mixta de lomo y cerdo | Bollos de pescado | Ceviche de canchalaguas
+cebolla paiteña,cebolla roja paitena,"Cebolla, roja, paiteña, cruda",Fuzzy / Substring,9,Aguacates rellenos con camarones | Ají de Carne | Caldo de Albóndigas
+cebolla paiteña en 2,cebolla roja paitena,,Sin Match,1,Caldo de gallina criolla
+cebolla perla,cebolla perla,"Cebolla, blanca, perla",Default [R1],10, Chuletas a la parrilla con acelga | Ensalada de palmito y aguacate | Langosta gratinada
+cebolla polvo,cebolla polvo,"Cebolla, puerro",Fuzzy / Substring,1,Alitas de pollo a la bbq
+cebolla roja,cebolla roja paitena,,Sin Match,5,Arroz marinero | Caldo de torreja de carne | Chuleta con moro ecuatoriano
+cebollas blanca,cebollas blanca,,Sin Match,2,Quinua marinera | Seco de carne de guanta
+cebollas blancas,cebollas blancas,,Sin Match,2,Caldo de patas | Cangrejada
+cebollas colorada,cebollas colorada,,Sin Match,1,Guiso de venado
+cebollas coloradas,cebollas coloradas,,Sin Match,9,Arroz con concha | Cazuela de pescado | Ceviche de Camarón
+cebollas de verdeo,cebollas de verdeo,,Sin Match,4,Arroz con pollo a la ecuatoriana | Chaulafán de pollo ecuatoriano | Cuy asada con papas
+cebollas moradas,cebollas moradas,,Sin Match,3,Caldo de albóndigas de verde | Ceviche de camarón ecuatoriano | Chanfaina ecuatoriana
+cebollas paiteñas,cebollas paitenas,,Sin Match,5,Ceviche de conchas | Ceviche de pulpo ecuatoriano | Ensumacao
+cebollas perla,cebollas perla,,Sin Match,4, Chuletas de borrego al horno | Costillas de cordero con curry | Sopa cremosa costa y sierra
+cebolletas,cebolletas,,Sin Match,4,Arroz con Pollo Ecuatoriano | Caldo de Pata | Chaulafán
+cebollin,cebollin,,Sin Match,1,Wantan relleno de carne
+cebollino,cebollino,,Sin Match,1,Ensalada de camarones y manzanas
+cebollita verde,cebollita verde,,Sin Match,1,Ceviche de conchas
+cebollitas chiquitas,cebollitas chiquitas,,Sin Match,1,Bacalao frito
+cebollín,cebollin,"Cebollin, fresco, crudo",Fuzzy / Substring,78,Ají de Carne | Ají de librillo | Arroz con Pollo Ecuatoriano
+cedrón,cedron,"Té, infusión natural, Eco B, cedron, Verbena de Indias",Fuzzy / Substring,2,Infusión de Guayusa | Té de guayusa
+"cedrón, yerbaluisa, naranja",cedron yerbaluisa naranja,,Sin Match,1,Rosero
+cerdo,cerdo,"Salami, de res y cerdo, crudo",Fuzzy / Substring,1,Bandejita mixta de lomo y cerdo
+cerveza,cerveza,,Sin Match,9,Arroz con Pollo Ecuatoriano | Cangrejadas | Carne Colorada
+cerveza negra,cerveza negra,,Sin Match,1,Fritada de cerdo a la ecuatoriana
+cerveza rubia,cerveza rubia,,Sin Match,1,Pernil ecuatoriano
+challote,challote,,Sin Match,1,Caldo de albóndigas y queso
+chalote,chalote,,Sin Match,1,Fritada de Chancho
+champiñones,champinones,"Hongos, champiñones, crudos",Fuzzy / Substring,2,Ceviche de champiñones | Filete de pollo al champiñon
+chicha,chicha,"Chicha, de yuca",Fuzzy / Substring,6,Hornado de Chancho | Pernil de cerdo | Seco de Chivo
+chilangua,chilangua,,Sin Match,1,Tapao arrecho
+chile,aji chile,,Sin Match,2,Empanadas de atún | Locro de Habas
+chile polvo,aji chile,,Sin Match,1,Alitas de pollo a la bbq
+chillangua,chillangua,,Sin Match,4,Conchas asadas | Ensumacao | Seco de carne de guanta
+chirarán,chiraran,,Sin Match,1,Pandao de pescado o panda
+chochos,chochos,"Chocho, cocido, sin sal",Fuzzy / Substring,4,Ceviche de Chochos | Fanesca Ecuatoriana | Salsa de chocho
+choclo,choclo,"Choclo, elote, mazorca, blanco, fresco, crudo",Default [R1],11,Caldo de albóndigas de verde | Cauca de choclo | Cauca de choclo tierno
+choclo duro,choclo duro,"Choclo, elote, mazorca, blanco, fresco, crudo",Default [R1],1,Natilla o mazamorra de choclo 
+choclos,choclos,,Sin Match,13,Biche de Pescado | Caldo blanco ecuatoriano | Caldo de Bolas de Verde	
+choclos con sus hojas,choclos con sus hojas,,Sin Match,1,Humitas ecuatorianas
+choclos en partes,choclos en partes,,Sin Match,1,Caldo de Albóndigas
+chocolate,chocolate,"Chocolate, en barra, chocolate con leche y maní, Manicho Nestlé",Fuzzy / Substring,3,Bebida de chocolate | Chocolate caliente con queso | Negro en camisa
+chocolate amargo de ambato,chocolate amargo de ambato,,Sin Match,1,Chocolate de ambato
+chonta,chonta,"Chonta, roja, pelada, sin semillas, hervida, sin sal",Fuzzy / Substring,1,Chicha de chonta y maduro
+chontaduro,chontaduro,,Sin Match,1,Chicha de chontaduro y yuca
+chorizo,chorizo,"Res, lomo falda con grasa, bife chorizo, cruda",Fuzzy / Substring,1,Mote Pata
+chuleta de borrego,chuleta de borrego,,Sin Match,1, Chuletas a la parrilla con acelga
+chuletas de cerdo,chuletas de cerdo,,Sin Match,1,Chuleta con moro ecuatoriano
+chuletas de cordero,chuletas de cordero,,Sin Match,1, Chuletas de borrego al horno
+chulpi,chulpi,,Sin Match,1,Chicha del yamor
+cilantro,cilantro,"Culantro, cilantro, fresco, crudo",Default [R1],125,Aguacates rellenos con atún | Aguado de Gallina | Aguado de pollo
+ciruelas,ciruelas,,Sin Match,1,Jugo de ciruela
+claras de huevo,claras de huevo,,Sin Match,9, Turrón dulce | Batido de taxo | Batido de taxos
+clavitos de olor,clavitos de olor,,Sin Match,1,Chocolate caliente con queso
+clavo de olor,clavo,"Clavo de olor, entero",Staple [R4],2,Chicha de Piña | Dulce de higos
+clavos de olor,clavos de olor,,Sin Match,17,Arroz con leche | Champús | Chicha Resbaladera
+cocacola,cocacola,,Sin Match,1,Pollo a la coca cola
+coco,coco,"Bebida, nectar mixto, de mora, coco y manzana, Natura, Nestlé",Fuzzy / Substring,7,Cocadas Esmeraldeñas | Cocadas ecuatorianas | Encocado de Pescado
+coco con su pulpa y agua,coco con su pulpa y agua,"Coco, agua",Fuzzy / Substring,1,Encocada de pescado
+cocos,cocos,,Sin Match,2,Encocada de cangrejo | Encocado de cangrejo
+col,col,"Col, morada, cruda",Fuzzy / Substring,12,Caldo blanco ecuatoriano | Caldo de Bolas de Verde	 | Caldo de manguera
+col blanca,col blanca,,Sin Match,1,Sopa de morocho
+col grande,col grande,,Sin Match,1,Chamorro
+col grande parte,col grande parte,,Sin Match,1,Sopa de verduras con hueso de res
+col grandes en partes,col grandes en partes,,Sin Match,1,Caldo de Albóndigas
+coliflor,coliflor,"Coliflor, escurrida, cocida, sin sal",Fuzzy / Substring,2,Caldo de costillas de res | Sopa de coliflor
+comino,comino,"Comino, en polvo",Staple [R4],122,Aguado de Gallina | Aguado de pollo | Ají de Carne
+"comino,laurel",comino laurel,,Sin Match,1,Sopa frita ecuatoriana
+concentrado de carne,concentrado de carne,,Sin Match,1,Pastel de carne
+concentrado de naranjilla,naranjilla lulo,,Sin Match,1,Naranjillazo
+concentrado de res,concentrado de res,,Sin Match,1,Bistec de carne al horno
+conchas,conchas,,Sin Match,2,Arroz con concha | Sopa marinera
+conchas de almeja,conchas de almeja,,Sin Match,1,Sopa marinera
+conchas negras,conchas negras,,Sin Match,2,Ceviche de conchas | Conchas asadas
+consomé de camarones,consome de camarones,,Sin Match,1,Ceviche de pulpo ecuatoriano
+consomé de pescado,consome de pescado,,Sin Match,1,Cazuela de pescado
+copa de coñac,copa de conac,,Sin Match,1,Ponche de leche con licor
+copa de licor anisado,copa de licor anisado,,Sin Match,1,Envueltos de maqueño
+copa de ron,copa de ron,,Sin Match,1,Budín de pan
+copa de vino,copa de vino,,Sin Match,1,Bacalao frito
+copas de vino blanco,copas de vino blanco,,Sin Match,1,Corvina en crema
+copita de brandi,copita de brandi,,Sin Match,1,Lomo a la pimienta
+copita de ron,copita de ron,,Sin Match,1,Torta de zapallo
+corazón de alcachofa,corazon de alcachofa,"Alcachofa, hojas y corazon, cruda",Fuzzy / Substring,1,Bebida de Alcachofa
+cortezas y el centro de 1 piña,cortezas y el centro de 1 pina,,Sin Match,1,Colada de Avena
+cortezas y el núcleo de 1 piña,cortezas y el nucleo de 1 pina,,Sin Match,1,Chicha de Piña
+corvina,corvina,"Corvina, fresca, cruda",Fuzzy / Substring,3,Corvina en crema | Corvina en salsa de mariscos | Encocada de pescado
+corvina de mar,corvina de mar,,Sin Match,1,Estofado de corvina
+costilla,costilla,,Sin Match,1,Caldo de torreja de carne
+costilla de cerdo,costilla de cerdo,,Sin Match,1,Sopa de patacón ecuatoriana
+costilla de res,costilla de res,"Res, costillas, cruda",Fuzzy / Substring,6,Caldo de Albóndigas | Caldo de costillas de res | Locro de Acelga
+costillas de cerdo,costillas de cerdo,,Sin Match,1,Costillas a la bbq
+costillas de cerdo trozadas,costillas de cerdo trozadas,,Sin Match,1,Fritada de cerdo a la ecuatoriana
+costillas de cordero,costillas de cordero,,Sin Match,1,Costillas de cordero con curry
+coñac,conac,,Sin Match,1,Lechón navideño
+crema batida,crema batida,"Crema agria, promedio",Fuzzy / Substring,1,Granizado de café
+crema chantilly,crema chantilly,"Premezcla, polvo, para crema chantilly, Yá",Fuzzy / Substring,1,Tres leches ecuatoriana
+crema de leche,crema leche,"Crema de leche, espesa",Default [R1],24, Chuletas a la parrilla con acelga | Caldo de torreja de carne | Camarones o langostinos al ajillo
+crema de leche fria,crema leche,,Sin Match,1,Helado de paila de mora y mango ecuatoriano
+crema líquida,crema liquida,,Sin Match,1,Humitas
+cubito de caldo concentrado de pollo,cubito de caldo concentrado de pollo,,Sin Match,1,Seco de pollo ecuatoriano
+cubito sabor de pollo,cubito sabor de pollo,,Sin Match,1,Pollo asado al horno
+cucharas de achiote,cucharas de achiote,,Sin Match,1,Bonitísimas
+cucharita de nuez moscada,cucharita de nuez moscada,,Sin Match,1,Jugo de borojó
+cuero de chancho,cuero de chancho,,Sin Match,1,Menestra de fréjol con arroz y carne
+cuero de la cabeza de chancho,cuero de la cabeza de chancho,,Sin Match,1,Puchero de cabeza de chancho con yucas
+curry,curry,,Sin Match,2,Costillas de cordero con curry | Pollo al curry
+cuscus,cuscus,,Sin Match,1,Ensalada de cuscus
+cuy,cuy,"Cuy, cobayo, carne, cruda",Fuzzy / Substring,3,Cuy Asado con Papas | Cuy asada con papas | Gallina cuyana
+cáscara de 1 limón,cascara de 1 limon,,Sin Match,2,Colada Morada | Colada de Avena
+cáscara de 1 naranja,cascara de 1 naranja,,Sin Match,1,Colada Morada
+cáscara de 1 piña,cascara de 1 pina,,Sin Match,1,Colada Morada
+delgadas de limón para decorar,delgadas de limon para decorar,,Sin Match,1,Jugo de jamaica
+dientes de ajos,dientes de ajos,,Sin Match,1,Cangrejada
+discos de masa de empanadas,discos de masa de empanadas,,Sin Match,1,Empanadas de atún
+dorado,dorado,"Dorado, fresco, crudo",Fuzzy / Substring,1,Sango de verdes con pescado
+durazno,durazno,"Bebida, nectar, nutridefensas de durazno, Del Valle",Fuzzy / Substring,1,Turrón de verduras y frutas
+durazno amarillo,durazno amarillo,,Sin Match,1,Batido de mangos
+duraznos,duraznos,"Duraznos, en almibar, promedio",Fuzzy / Substring,2,Rosero | Sangría
+duraznos semilla,duraznos semilla,,Sin Match,1,Jucho
+el arroz,el arroz,"Arroz blanco, crudo",Default [R1],1,Chaulafán
+el caldo de pollo,caldo pollo,,Sin Match,1,Chaulafán
+el chaulafán,el chaulafan,,Sin Match,1,Chaulafán
+el liquido,el liquido,,Sin Match,1,Tres leches ecuatoriana
+eneldo,eneldo,,Sin Match,2,Bistec de res ecuatoriano | Langosta gratinada
+esencia,esencia,,Sin Match,1,Queso de Piña
+esencia de naranja,esencia de naranja,,Sin Match,1,Ponche de mortiños
+esencia de vainilla,esencia de vainilla,,Sin Match,20,Aplanchados | Batido de guineo | Batido de oreo
+esencia vainilla,esencia vainilla,,Sin Match,1,Alfajores
+espinaca,espinaca,"Bocaditos de maíz, Botanas, con tomate, espinaca y fréjol, Maxipan",Fuzzy / Substring,1,Bebida de Espinaca
+espinacas,espinacas,,Sin Match,2,Bebida de Berros | Pollo a la florentina
+estrellas de anís estrellado,estrellas de anis estrellado,,Sin Match,1,Javishca de zapallo
+extracto de vainilla,extracto de vainilla,,Sin Match,2,Horchata de avena | Medias Lunas de Nuez
+fetas de panceta,fetas de panceta,,Sin Match,1,Chaulafán de pollo ecuatoriano
+fideo,fideo,"Pasta, fideos promedio, Supermaxi",Default [R1],1,Sopa de atún
+fideo para sopa,fideo para sopa,,Sin Match,1,Sopa de lentejas
+fideo tallarín,fideo tallarin,,Sin Match,1,Tallarines de cangrejo
+fideos,fideos,,Sin Match,3,Sopa de camarón | Sopa de fideo con queso | Sopa de queso
+fideos macarrón,fideos macarron,,Sin Match,1,Menestrón
+fideos tipo lazo,fideos tipo lazo,,Sin Match,1,Sopa canoera de camarón
+filete de corvina,filete de corvina,,Sin Match,1, Filete de corvina frita
+filete de pescado,filete de pescado,,Sin Match,1,Bollo de pescado
+filete de pescado albacora,filete de pescado albacora,,Sin Match,1,Bollos de pescado
+filetes de carne de res,filetes de carne de res,,Sin Match,1,Churrasco
+filetes de corvina,filetes de corvina,,Sin Match,4,Ceviche de corvina | Encocado de Pescado | Filetes de pescado apanado
+filetes de pescado blanco,filetes de pescado blanco,,Sin Match,1,Biche de Pescado
+flor de Jamaica,flor de jamaica,,Sin Match,1,Jugo de jamaica
+frasco de anchoas,frasco de anchoas,,Sin Match,1,Ensalada César
+frejol,frejol,"Frejol, seco, crudo",Default [R1],1,"Puchero de cerdo, frejol y verde"
+frejól para menestra,frejol,"Frejol, seco, crudo",Default [R1],1,Pescado carita con menestra de fréjol.
+fresas,fresas,"Fresas deshidratadas, Natures Heart",Fuzzy / Substring,1,Ponche de mortiños
+frijol canario,frijol canario,"Fréjol, canario, crudo",Fuzzy / Substring,1,Menestron de chancho
+frijoles,frijoles,,Sin Match,1,Arroz con pollo a la ecuatoriana
+frutillas,frutillas,,Sin Match,3,Colada Morada | Colada de moras | Rosero
+fréjol,frejol,"Frejol, seco, crudo",Default [R1],1,Gallareta asada y arroz con menestra
+fréjol canario,frejol,"Frejol, seco, crudo",Default [R1],2,Menestra de fréjol | Menestra de fréjol con arroz y carne
+fréjoles,frejoles,"Frejol, seco, crudo",Default [R1],1,Menestrón
+gallaretas,gallaretas,,Sin Match,1,Gallareta asada y arroz con menestra
+galletas,galletas,"Galletas, original, con sal, Salticas Mini",Fuzzy / Substring,1,Tarta de mandarinas
+galletas de soda,galletas de soda,"Galletas, de agua, tipo saltinas, con sal, Soda",Fuzzy / Substring,1,Alitas de pollo con salsa huacatay
+galletas oreo,galletas oreo,"Galletas, oreo, Nabisco",Fuzzy / Substring,1,Batido de oreo
+gallina,gallina,"Huevo de gallina, yema, cruda",Fuzzy / Substring,3,Gallina cuyana | Hayacas de gallina | Seco de gallina
+gallina criolla,gallina criolla,,Sin Match,1,Caldo de gallina criolla
+garbanzos,garbanzos,"Garbanzo, seco, crudo",Default [R1],2,Chamorro | Guiso chamorro
+"garbanzos, enjuagados y escurridos",garbanzos enjuagados y escurridos,,Sin Match,1,Ensalada de rabano
+gelatina,gelatina,"Gelatina, con azúcar, preparada con agua, todo sabor, promedio",Fuzzy / Substring,4,Crema de chirimoya | Crema de chirimoyas | Mousse de taxo
+ginger ale,ginger ale,"Bebida, de jenjibre, Ginger Ale",Fuzzy / Substring,1,Ponche de mortiños
+glucosa,glucosa,,Sin Match,1,Helados de salcedo
+gotitas de esencia de vainilla,gotitas de esencia de vainilla,,Sin Match,1,Jugo de Coco
+granos de choclo,granos de choclo,,Sin Match,1,Longuitos de choclo
+granos de maíz morocho,granos de maiz morocho,,Sin Match,2,Morocho | Morocho de maiz
+grasa de cerdo,grasa de cerdo,,Sin Match,1,Fritada con chifle y salsa
+guanabana,guanabana,"Guanabana, pulpa líquida, con azucar, Esto si es guanabana",Fuzzy / Substring,1,Helados de salcedo
+guanábana,guanabana,"Guanabana, pulpa líquida, con azucar, Esto si es guanabana",Fuzzy / Substring,1,Jugo de guanábana
+guayabas,guayabas,,Sin Match,3,Espumillas | Jugo de guayaba | Jugo de guayabas
+guayusa,guayusa,"Bebida gaseosa, de guayusa, sabor a limón, Misha",Fuzzy / Substring,1,Té de guayusa
+guineos,guineos,,Sin Match,1,Batido de guineo
+guineos verdes,guineos verdes,,Sin Match,1,Sopa de Arvejas con Guineo
+guisantes,guisantes,,Sin Match,3,Arroz con Pollo Ecuatoriano | Chaulafán | Sopa Juliana
+habas,habas,"Haba seca, crudo",Default [R1],3,Chupé de pescado | Fanesca Ecuatoriana | Locro de Habas
+habas serranas,habas serranas,"Habas fritas, saladitas, Uyanza",Fuzzy / Substring,1,Sopa de nabos
+habichuelas,habichuelas,,Sin Match,1,Sopa de habichuelas
+habitas blancas,habas,"Haba seca, crudo",Default [R1],1,Fanesca Ecuatoriana
+harina,harina,"Harina de trigo, refinada, fortificada",Default [R1],33, Filete de corvina frita | Alfajores | Alfajores rellenos de manjar
+harina blanca,harina trigo,,Sin Match,1,Lomo de cerdo con jamón y queso
+harina cernida,harina cernida,Harina de centeno,Fuzzy / Substring,1,Empanadas de mejido
+harina de cebada,harina de cebada,"Pinol, harina de cebada, simple",Fuzzy / Substring,1,Polla ronca
+harina de maíz,harina de maiz,Harina de garbanzo,Fuzzy / Substring,7,Bonitísimas | Empanadas de maíz | Hayacas de gallina
+"harina de maíz , cernida",harina de maiz cernida,,Sin Match,1,Sopa de bolas de maíz
+harina de maíz blanco,harina de maiz blanco,,Sin Match,1,Kimbolitos
+harina de maíz precocido,harina de maiz precocido,,Sin Match,1,Empanadas de maíz
+harina de trigo,harina trigo,,Sin Match,21,Alitas de pollo con salsa huacatay | Aplanchado | Aplanchados
+harina de trigo integral,harina trigo,,Sin Match,1,Chapati
+harina de yuca,harina de yuca,"Harina de soya, baja en grasa",Fuzzy / Substring,1,Bollitos de yuca
+harina para repostería,harina para reposteria,,Sin Match,1,Negro en camisa
+helado de vainilla,helado de vainilla,"Pastel, Torta con helado de vainilla y chocolate, cobertura de chocolate y maní, Capricho, Pinguino",Fuzzy / Substring,1,Batido de oreo
+hielo,hielo,,Sin Match,22,Batido de guineo | Batido de mangos | Caipirinha
+hierba buena,menta hierba buena,,Sin Match,4,Caldo de salchichas | Coctel ecuatoriano | Tripa Mishqui
+hierba luisa,hierba luisa,,Sin Match,3,Colada Morada | Colada de Avena | Colada de moras
+hierbabuena,menta hierba buena,,Sin Match,4,Caldo de manguera | Caldo de mondongo | Chamorro
+hierbas y especies,hierbas y especies,,Sin Match,1,Tamal de arroz en hoja de col
+hiervita,hiervita,,Sin Match,1,Moro con papas chauchas
+higos,higos,"Higos, fruta madura",Fuzzy / Substring,2,Dulce de higo con queso | Dulce de higos
+hojaldrina,hojaldrina,,Sin Match,1,Milhojas y orejitas ecuatorianas
+hojas de alfalfa,hojas de alfalfa,"Alfalfa, brotes de alfalfa",Fuzzy / Substring,1,Jugo de alfalfa y naranjilla
+hojas de berros,hojas de berros,,Sin Match,1,Bebida de Berros
+hojas de guayusa,hojas de guayusa,,Sin Match,1,Infusión de Guayusa
+hojas de huacatay,hojas de huacatay,,Sin Match,1,Alitas de pollo con salsa huacatay
+hueso carnudo de res,hueso carnudo de res,,Sin Match,3,Menestrón | Sancocho | Sopa de verduras con hueso de res
+hueso de cerdo,hueso de cerdo,,Sin Match,1,Sopa de maíz morocho
+hueso especial de cerdo,hueso especial de cerdo,,Sin Match,2,Sopa de maíz morocho | Sopa de morocho
+huesos de cerdo,huesos de cerdo,,Sin Match,1,Sopa de morochillo con carne
+huesos de res,huesos de res,,Sin Match,1,Caldo de Bolas de Verde	
+huevo,huevo,"Huevo, de gallina, entero, crudo",Default [R1],76, Filete de corvina frita | Aguacates rellenos con camarones | Ají de librillo
+huevo completamente batido,huevo completamente batido,Huevo de pata,Fuzzy / Substring,1,Sopa de chifles
+huevo duro,huevo duro,"Huevo, de gallina, entero, crudo",Default [R1],1,Timbushca
+huevos batidos,huevos batidos,"Espumilla, (clara de huevos, batidos, con guayaba), crudos, comercialmente preparado",Fuzzy / Substring,5,Camarones reventados | Empanadas de mejido | Jugo de borojó
+huevos batidos completamente,huevos batidos completamente,,Sin Match,1,Tortillas de quinua
+huevos duros,huevos duros,"Huevos de pescado, promedio",Fuzzy / Substring,1,Papa a la huancaina
+huevos ligeramente batidos,huevos ligeramente batidos,,Sin Match,1,Locro de Habas
+huevos revueltos,huevos revueltos,,Sin Match,1,Chaulafán
+ishpingo,ishpingo,,Sin Match,1,Infusión de Guayusa
+jamón,jamon,"Jamón, de pollo, fresco",Fuzzy / Substring,2,Lomo de cerdo con jamón y queso | Turrón de verduras y frutas
+jamón americano,jamon americano,,Sin Match,1,Pastel de carne
+jamón de cerdo ahumado,jamon de cerdo ahumado,,Sin Match,1,Pollo a la florentina
+jengibre,jengibre,"Bebida gaseosa, soda energética, (guayusa, jengibre, panela, energía y burbujas), Wá",Fuzzy / Substring,3,Camarones apanados ecuatorianos | Costillas de cordero con curry | Pollo al curry
+jora,jora,,Sin Match,1,Chicha del yamor
+jugo de arándano,jugo de arandano,"Jugo, de arándanos, Natures Heart",Fuzzy / Substring,1,Ponche de mortiños
+jugo de la caña,jugo de la cana,"Jugo, de uvilla, Natures Heart",Fuzzy / Substring,1,Guarapo ecuatoriano
+jugo de limón,jugo de limon,,Sin Match,34,Bebida de Alcachofa | Calamares fritos | Camarones reventados
+jugo de mandarina,jugo de mandarina,"Jugo, de manzana Citric",Fuzzy / Substring,1,Tarta de mandarinas
+jugo de mora u otra frutilla,fresa frutilla,,Sin Match,1,Helado de paila
+jugo de naranja,jugo de naranja,"Jugo, procesado, sabor naranja, Del Valle",Fuzzy / Substring,11,Aplanchado | Aplanchados | Carne en Palito
+jugo de naranjilla,naranjilla lulo,,Sin Match,3,Seco de Chivo | Seco de Pollo o Gallina | Seco de pollo ecuatoriano
+jugo de naranjillas,jugo de naranjillas,,Sin Match,1,Seco de pato
+jugo de piña,jugo de pina,"Jugo, de piña, pasteurizado, Scorpii",Fuzzy / Substring,1,Ponche de mortiños
+"jugo de piña , colado y espuma",jugo de pina colado y espuma,,Sin Match,1,Queso de Piña
+jugo de tomate,tomate rojo rinon,"Tomate, rojo riñón, crudo",Default [R1],1,Ceviche de camarón ecuatoriano
+jugo de una naranja,jugo de una naranja,,Sin Match,2,Bebida de Berros | Seco de Pollo o Gallina
+la masa,la masa,Mashua,Fuzzy / Substring,1,Alfajores rellenos de manjar
+la mezcla de hierbas para Horchata,la mezcla de hierbas para horchata,,Sin Match,1,Horchata Lojana
+la salsa bechamel,la salsa bechamel,,Sin Match,1,Lasaña de carne
+la salsa boloñesa,la salsa bolonesa,,Sin Match,1,Lasaña de carne
+laminas de lasaña,laminas de lasana,,Sin Match,1,Lasaña mixta
+langostas,langostas,,Sin Match,2,Gratinado de langosta | Langosta gratinada
+langostinos,langostinos,"Langostino, fresco, pelado, crudo",Fuzzy / Substring,4,Arroz marinero | Brochetas de langostinos | Ceviche de langostinos
+laurel,laurel,"Laurel, hoja seca",Staple [R4],7, Chuletas de borrego al horno | Colada Morada | Lechón navideño
+laurel menta,laurel menta,,Sin Match,1,Sopa de tomate
+leche,leche,"Leche, de vaca, fluida, entera 3.25% grasa",Default [R1],96,Ají de librillo | Arroz con leche | Batido de borojó
+leche condensada,leche condensada,"Leche, condensada, con azúcar, enlatada",Fuzzy / Substring,9,Arroz con leche | Chicha Resbaladera | Crema de chirimoya
+leche de coco,leche de coco,"Leche, en polvo, semidescremada, modificada con probióticos, minerales y DHA, etapa 1, Nido, Nestlé",Fuzzy / Substring,5,Arroz con concha | Ensumacao | Guiso de tatabra
+"leche de vaca, soja, almendras",leche de vaca soja almendras,"Leche, de vaca, en polvo, entera",Fuzzy / Substring,1,Helado frito
+leche evaporada,leche evaporada,"Leche, de vaca, evaporada, enlatada",Default [R1],7,Chupé de camarones | Crema de chirimoyas | Horchata de avena
+leche fría,leche fria,"Leche, materna, fluida, madura",Fuzzy / Substring,2,Rosquitas de Mantequilla | Tres leches ecuatoriana
+leche semidescremada,leche semidescremada,"Leche, de vaca, fluida, semidescremada 2% grasa",Default [R1],1,Ají de Carne
+lechuga,lechuga,"Lechuga, romana, crespa, fresca, cruda",Fuzzy / Substring,4,Arroz con atún | Ceviche de pollo | Ensalada de palmito y aguacate
+lechuga escarola,lechuga escarola,,Sin Match,1,Ensalada de camarones y manzanas
+lechuga para decorar,lechuga para decorar,,Sin Match,1,Fritada de cerdo a la ecuatoriana
+lechuga romana,lechuga romana,,Sin Match,2,Bebida de Espinaca | Ensalada César
+lechón pequeño de 10 kg,lechon pequeno de 10 kg,,Sin Match,1,Lechón navideño
+lengua de res,lengua de res,"Res, lengua, cruda",Fuzzy / Substring,1,Lengua en salsa de maní
+lentejas,lentejas,"Lenteja, seca, cruda",Default [R1],6,Chuleta con moro ecuatoriano | Menestra de Lentejas | Menestra de arroz y lentejas
+levadura,levadura,Levadura seca activa,Staple [R4],1,Guaguas de pan
+levadura instantánea,levadura instantanea,,Sin Match,1,Guayuas de pan
+librillo,librillo,,Sin Match,2,Ají de librillo | Yahuarlocro
+lima en zumo,lima en zumo,"Lima, fresca",Fuzzy / Substring,1,Brochetas de langostinos
+limones sutil,limones sutil,,Sin Match,4,Aguacates rellenos con camarones | Bollo de pescado | Ceviche de champiñones
+limones sutiles,limones sutiles,,Sin Match,1,Ceviche de conchas
+limón,limon,"Limón, sin cáscara, fresco",Mock,39, Filete de corvina frita | Aguacates rellenos con atún | Bollos de pescado
+limón rayadura,limon rayadura,,Sin Match,1,Horchata de almendra
+lomo,lomo,"Res, lomo fino, filete, crudo",Fuzzy / Substring,2,Menestra de fréjol | Menestra de fréjol con arroz y carne
+lomo de cerdo,lomo de cerdo,,Sin Match,3,Cecina lojana | Cerdo en salsa de tamarindo | Lomo de cerdo con jamón y queso
+lomo de res en porciones de 2 cm,lomo de res en porciones de 2 cm,,Sin Match,1,Lomo a la pimienta
+longaniza,longaniza,"Longaniza, de cerdo, cruda",Fuzzy / Substring,1,Tapao de arrecho
+longaniza ahumada,longaniza ahumada,,Sin Match,1,Tapao arrecho
+maicena,maicena,"Maicena, almidón de maíz",Fuzzy / Substring,8,Alfajores | Alfajores rellenos de manjar | Colada Morada
+mandarinas,mandarinas,,Sin Match,1,Tarta de mandarinas
+mandioca,mandioca,,Sin Match,1,Buñuelos de mandioca
+mango,mango,"Bebida, sabor mezcla tropical, 5 jugos y puré de mango, Splash",Fuzzy / Substring,1,Helado de paila de mora y mango ecuatoriano
+mangos,mangos,,Sin Match,5,Batido de mango | Batido de mangos | Come y Bebe
+manteca,manteca,,Sin Match,8,Buñuelos de mandioca | Chanfaina ecuatoriana | Chupe de pescado ecuatoriano
+manteca con achiote,manteca con achiote,,Sin Match,1,Puchero de cabeza de chancho con yucas
+manteca con color,manteca con color,,Sin Match,1,Chanfaina
+manteca de cerdo,manteca de cerdo,Manteca de cerdo,Fuzzy / Substring,2,Caldo de salchichas | Tamal Lojano
+manteca de chancho,manteca de chancho,,Sin Match,3,Chanfaina | Chanfaina ecuatoriana | Kimbolitos
+manteca de color,manteca de color,,Sin Match,1,Verde con salprieta
+manteca vegetal,manteca vegetal,,Sin Match,1,Empanadas de morocho
+mantequilla,mantequilla,"Mantequilla, con sal",Default [R1],89, Chuletas de borrego al horno | Ají de Carne | Alitas de pollo a la bbq
+mantequilla de maní,mantequilla de mani,"Mantequilla, de maní, Schullo",Fuzzy / Substring,3,Caldo de Pata | Guatita | Guatitas
+manzana roja,manzana roja,"Manzana, sin cáscara, criolla, “Emilia”",Fuzzy / Substring,1,Turrón de verduras y frutas
+manzana verde,manzana verde,"Bebida, sin gas, sabor a manzana verde, Vivant Storm",Fuzzy / Substring,1,Turrón de verduras y frutas
+manzanas,manzanas,,Sin Match,1,Muffins de manzana y canela
+manzanas rojas,manzanas rojas,,Sin Match,1,Ensalada de camarones y manzanas
+manzanas verdes,manzanas verdes,,Sin Match,1,Sangría
+maní,mani,"Maní, con cobertura crocante, Mani Cris",Fuzzy / Substring,21,Ají de librillo | Alitas de pollo con salsa huacatay | Caldo de patas
+maní con 0.25 de taza de agua,mani con 0 25 de taza de agua,,Sin Match,1,Caldo de Bolas de Verde	
+maní ligeramente,mani ligeramente,,Sin Match,1,Biche de Pescado
+maní procesado,mani procesado,,Sin Match,1,Sango de verdes con pescado
+maracuyá,maracuya,,Sin Match,1,Jugo de maracuyá
+margarina,margarina,"Margarina, regular, 80% grasa, con sal",Fuzzy / Substring,7,Alfajores | Alfajores rellenos de manjar | Humitas dulces
+mayonesa,mayonesa,"Mayonesa, tipo regular",Mock,2,Aguacates rellenos con atún | Ensalada de camarones y manzanas
+mayonesa de hierbas,mayonesa de hierbas,"Mayonesa, regular, con sal",Fuzzy / Substring,1,Aguacates rellenos con camarones
+mazo de vainitas,mazo de vainitas,,Sin Match,1,Turrón de verduras y frutas
+maíz amarillo,maiz amarillo,"Choclo, maíz, amarillo, dulce, enlatado",Fuzzy / Substring,2,Chicha del yamor | Tamal Lojano
+maíz blanco,maiz blanco,,Sin Match,1,Chicha del yamor
+maíz de jora,maiz de jora,,Sin Match,1,Chicha de Jora
+maíz morocho,maiz morocho,,Sin Match,2,Sopa de maíz morocho | Sopa de morochillo con carne
+maíz morocho quebrado,maiz morocho quebrado,,Sin Match,1,Empanadas de morocho
+maíz negro,maiz negro,,Sin Match,1,Chicha del yamor
+maíz para,maiz para,"Choclo, elote, mazorca, blanco, fresco, crudo",Default [R1],1,Chulpi
+maíz pisingallo,maiz pisingallo,,Sin Match,1,Chulpi tostado
+maíz quebrado,maiz quebrado,,Sin Match,1,Champús
+medianas de jengibre,medianas de jengibre,,Sin Match,1,Refresco casero de jengibre
+medida de coñac,medida de conac,,Sin Match,1,Granizado de café
+mejillones,mejillones,,Sin Match,1,Corvina en salsa de mariscos
+menta,menta,,Sin Match,2,Limonada | Limonada de Mango
+menudencia de chancho,menudencia de chancho,,Sin Match,1,Chanfaina ecuatoriana
+"menudencia de chancho, chivo",menudencia de chancho chivo,,Sin Match,1,Chanfaina
+menudencias de borrego,menudencias de borrego,,Sin Match,1,El yahuarlocro
+menudencias de cerdo,menudencias de cerdo,,Sin Match,1,Caldo de salchichas
+mermelada de frambuesa,mermelada de frambuesa,"Mermelada, toda variedad",Fuzzy / Substring,1,Isla flotante
+miel,miel,Miel de abeja,Staple [R4],5,Alitas de pollo a la bbq | Cerdo en salsa de tamarindos | Ensalada de cuscus
+miel de abeja,miel de abeja,"Miel de panela, Gustadina",Fuzzy / Substring,1, Turrón dulce
+miga de pan,miga de pan,,Sin Match,2,Calamares fritos | Filetes de pescado apanado
+mondongo,mondongo,"Res, estómago, panza, mondongo, crudo",Fuzzy / Substring,2,Caldo de mondongo | Guatitas
+mora,mora,"Bebida gaseosa, sin azúcar, con jugo de mora, Orangine",Fuzzy / Substring,1,Helado de paila de mora y mango ecuatoriano
+moras,moras,,Sin Match,2,Colada Morada | Colada de moras
+morocho,morocho,"Empanada, de morocho, con carne, Tasty",Fuzzy / Substring,4,Chicha del yamor | Morocho dulce ecuatoriano | Sopa de morocho
+morrones,morrones,,Sin Match,1,Tapao de arrecho
+mortiños,mortinos,,Sin Match,2,Colada Morada | Ponche de mortiños
+mostaza,mostaza,,Sin Match,9,Bistec de res ecuatoriano | Ceviche de Camarón | Ceviche de camarón ecuatoriano
+mote,mote,"Mote sucio, maíz blanco cocido, manteca negra de cerdo, chicharrón, frito, comercialmente preparado",Fuzzy / Substring,8,Caldo de Pata | Caldo de patas | Mote Pata
+muslos de pollo,muslos de pollo,"Pollo, muslos, sin piel, a la parrilla, crudo",Default [R1],1,Pollo en salsa de maní
+muslos de pollo con hueso y piel,muslos de pollo con hueso y piel,,Sin Match,1,Pollo a la coca cola
+nabo,nabo,"Nabo, crudo",Default [R1],3,Locro de nabo | Sopa Juliana | Sopa de nabos
+naranja,naranja,"Naranja, dulce, común, fresca",Default [R1],5,Buñuelos de mandioca | Ceviche de langostinos | Ceviche mixto de camarón y pescado
+naranjas,naranjas,,Sin Match,5,Ceviche de canchalagua | Ceviche de canchalaguas | Ensalada come y bebe
+naranjilla,naranjilla lulo,"Naranjilla común, pelada, cruda",Default [R1],4,Buñuelos de yuca | Helados de salcedo | Naranjilla ecuatoriana
+naranjillas,naranjillas,,Sin Match,4,Champús | Jugo de alfalfa y naranjilla | Jugo de naranjilla
+naranjo,naranjo,,Sin Match,1,Champús
+nata,nata,"Crema de leche, espesa",Default [R1],1,Pollo a la florentina
+nata para montar,nata para montar,,Sin Match,1,Pollo al curry
+nueces,nueces,"Cereal desayuno, granola, muesli con frutas secas y nueces, promedio",Fuzzy / Substring,3,Dulce de sambo | Dulce de sambos | Medias Lunas de Nuez
+nuez moscada,nuez moscada,"Nuez moscada, molida",Staple [R4],2,Batido de borojó | Lasaña de carne
+obleas,obleas,,Sin Match,2, Turrón dulce | Turrón dulce ecuatoriano
+obleas de masa wantan cuadradas,obleas de masa wantan cuadradas,,Sin Match,1,Wantan relleno de carne
+"oregano , pimienta negra, ajo , pimentón",pimienta negra,"Pimienta negra, molida",Staple [R4],1,Pollo asado al horno
+oreganón,oreganon,"Orégano, fresco",Fuzzy / Substring,1,Pandao de pescado o panda
+orégano,oregano,"Orégano, seco",Staple [R4],47, Filete de cerdo con salsa de pimientos | Aguado de Gallina | Aguado de pollo
+otras especias,otras especias,,Sin Match,1,Dulce de higos
+palitos de canela,palitos de canela,"Palitos de maíz, sabor artificial a queso, Yupi",Fuzzy / Substring,8,Canelazo | Chicha Resbaladera | Chucula Ecuatoriana
+palmitos,palmitos,,Sin Match,2,Ensalada de palmito y aguacate | Maito de bagre carachama
+pan,pan,"Fruta de pan, fresca",Fuzzy / Substring,2,Caldo de torreja de carne | Pastel de carne
+pan de molde blanco,pan de molde blanco,,Sin Match,1,Helado frito
+pan molde,pan molde,,Sin Match,1,Ensalada César
+panela,panela rapadura,"Panela (rapadura), rallada",Staple [R4],19,Champús | Chicha de Piña | Chicha de chontaduro y yuca
+panela rayada,panela rapadura,,Sin Match,4,Buñuelos de mandioca | Buñuelos de yuca | Javishca
+panes de sal,panes de sal,,Sin Match,1,Budín de pan
+panza de res,panza de res,,Sin Match,1,Guatita
+papa,papa,"Papa, sin cáscara, cruda",Default [R1],53, Chuletas de borrego al horno | Aguado de Gallina | Bonitísimas
+papa chola,papa,"Papa, sin cáscara, cruda",Default [R1],5,Chupe de pescado ecuatoriano | Chupé de pescado | Sopa de maíz morocho
+papas blancas,papas blancas,,Sin Match,2,Ají de librillo | Chupé de camarones
+papas cholas,papas cholas,,Sin Match,2,Llapingacho | Tripa mishki
+papas cubeteadas,papas cubeteadas,,Sin Match,1,El yahuarlocro
+papas grandes,papas grandes,,Sin Match,1,Menestrón
+papas medianas y a la mitad,papas medianas y a la mitad,,Sin Match,1,Hornado de Chancho
+papas medianas y cortas,papas medianas y cortas,,Sin Match,1,Sopa de brócoli y papa
+papaya,papaya,"Papaya, lechosa, madura, pulpa",Fuzzy / Substring,2,Come y Bebe | Ensalada come y bebe
+papines,papines,,Sin Match,1,Chanfaina ecuatoriana
+papitas,papitas,,Sin Match,1,Chanfaina
+paprika,paprika,"Pimentón dulce (paprika), polvo",Staple [R4],2,Alitas de pollo a la bbq | Tilapia apanada
+par de ramas de cilantro,par de ramas de cilantro,,Sin Match,1,Guatitas
+pasas,pasas,"Pasas, sin semilla, promedio",Fuzzy / Substring,12,Arroz con leche | Budín de pan | Chaulafán
+pasas de uva,pasas de uva,,Sin Match,1,Paquetitos de maqueño
+pasas enharinadas,pasas enharinadas,,Sin Match,1,Envueltos de maqueño
+pasta,pasta,"Garbanzo, pasta de garbanzo, hummus con pimiento, Ole",Fuzzy / Substring,1,Tallarin de carne ecuatoriano
+pasta de ajo,pasta de ajo,,Sin Match,4, Chuletas a la parrilla con acelga | Cecina lojana | Fritada con chifle y salsa
+pasta de maní,pasta de mani,,Sin Match,8,Ají de Carne | Bollo de pescado | Bollos de pescado
+pasta de tomate,pasta tomate,,Sin Match,7,Alitas de pollo con salsa huacatay | Bistec de carne al horno | Pastel de carne
+patas de res,patas de res,,Sin Match,2,Caldo de Pata | Caldo de patas
+pateburro,pateburro,,Sin Match,1,Ensumacao
+pato en presas,pato en presas,,Sin Match,1,Seco de pato
+pechuga de pollo,pechuga de pollo,"Pollo, pechuga, crudo, sin piel",Default [R1],11,Ceviche de pollo | Ensalada César | Filete de pollo al champiñon
+pechugas de pollo,pechugas de pollo,,Sin Match,3,Arroz con Pollo Ecuatoriano | Arroz con pollo a la ecuatoriana | Pollo a la florentina
+pepas de cilantro,pepas de cilantro,,Sin Match,1,Arroz con Pollo Ecuatoriano
+pepinillo,pepinillo,,Sin Match,1,Bebida de Alcachofa
+pepino,pepino,"Pepino, cojombro, de ensalada, crudo",Fuzzy / Substring,2,Ensalada de palmito y aguacate | Ensalada de rabano
+pepitas de cilantro,pepitas de cilantro,,Sin Match,1,Encocado de Pescado
+pepitas de pimienta,pepitas de pimienta,,Sin Match,1,Bebida de chocolate
+peras,peras,,Sin Match,1,Sangría
+perejil,perejil,"Perejil, fresco",Mock,45,Aguado de Gallina | Ají de librillo | Arroz con Camarones
+pescado,pescado,,Sin Match,10,Ceviche de Pescado | Ceviche mixto de camarón y pescado | Chupé de camarones
+pescado de mar,pescado de mar,,Sin Match,1,Chupe de pescado ecuatoriano
+pescado fileteado,pescado fileteado,,Sin Match,2,Cazuela de pescado | Chupé de pescado
+pescados,pescados,,Sin Match,2,Sancocho de pescado | Tapao de pescado
+pescados caritas,pescados caritas,,Sin Match,1,Pescado carita con menestra de fréjol.
+pierna de cerdo,pierna de cerdo,,Sin Match,5, Filete de cerdo con salsa de pimientos | Cerdo en salsa de tamarindos | Hornado de Chancho
+pierna de pollo,pierna de pollo,,Sin Match,1,Pollo asado al horno
+pimentón,pimenton,"Pimentón dulce (paprika), polvo",Staple [R4],1,Empanadas de atún
+pimentón rojo,pimenton rojo,,Sin Match,1,Bacalao frito
+pimentón verde,pimenton verde,,Sin Match,2,Bacalao frito | Encebollado
+pimienta,pimienta,"Pimienta negra, molida",Staple [R4],156, Chuletas a la parrilla con acelga |  Chuletas de borrego al horno |  Filete de cerdo con salsa de pimientos
+pimienta de olor,pimienta dulce allspice,"Pimienta dulce (allspice), molida",Staple [R4],1,Colada Morada
+pimienta dulce,pimienta dulce,,Sin Match,7,Chicha Resbaladera | Chicha de Piña | Colada de Avena
+pimienta negra,pimienta negra,"Pimienta negra, molida",Staple [R4],5,Arroz marinero | Cangrejada | Cangrejadas
+pimiento,pimiento,"Pimiento, verde, fresco, crudo",Default [R1],29,Aguado de Gallina | Arroz con Camarones | Bandejita mixta de lomo y cerdo
+pimiento amarillo,pimiento amarillo,,Sin Match,1,Bistec de carne al horno
+pimiento en 2,pimiento en 2,"Pimiento, verde, fresco, crudo",Default [R1],1,Caldo de gallina criolla
+pimiento morrón,pimiento morron,,Sin Match,1,Arroz con pollo a la ecuatoriana
+pimiento rojo,pimiento rojo,"Pimiento, rojo, chile dulce, fresco, crudo",Fuzzy / Substring,11,Aguacates rellenos con camarones | Biche de Pescado | Bistec de carne al horno
+pimiento rojo y verde,pimiento rojo y verde,,Sin Match,1,Aguado de pollo
+pimiento verde,pimiento verde,"Pimiento, verde, fresco, crudo",Default [R1],29,Arroz con Pollo Ecuatoriano | Bistec de carne al horno | Bollo de pescado
+pimientos cubeteados,pimiento,"Pimiento, verde, fresco, crudo",Default [R1],1,Seco de gallina
+pimientos morrones rojos,pimientos morrones rojos,,Sin Match,1,Ceviche de camarón ecuatoriano
+pimientos rojos,pimientos rojos,,Sin Match,3, Filete de cerdo con salsa de pimientos | Caldo de albóndigas de verde | Encocada de pescado
+pimientos verdes,pimientos verdes,,Sin Match,9,Arroz con concha | Cazuela de pescado | Ceviche de Camarón
+piña,pina,"Bebida, de aloe, sávila, sabor a piña, Aloe Vera King",Fuzzy / Substring,11,Champús | Chicha de piñas | Colada Morada
+platanos verdes,platanos verdes,,Sin Match,1,Sancocho de pescado
+plátano,platano,"Patacones, tostones, plátano frito, sabor a jalapeño, Chiflar",Fuzzy / Substring,19,Arroz con pollo a la ecuatoriana | Biche de Pescado | Cangrejada
+plátano para envolver,platano para envolver,,Sin Match,2,Bollo de pescado | Bollos de pescado
+plátano verde,platano verde,"Plátano, verde, crudo",Default [R1],3,Sancocho | Sopa cremosa costa y sierra | Sopa sancocho
+plátanos macho,platanos macho,,Sin Match,1,Chifles de platano crocantes
+plátanos maqueño,platano maqueno,,Sin Match,2,Envueltos de maqueño | Paquetitos de maqueño
+plátanos verde,platanos verde,,Sin Match,2,Ají de Carne | Empanada verde
+plátanos verdes,platanos verdes,,Sin Match,29,Bollo de pescado | Bollos de pescado | Bolón de Verde
+pollo,pollo,"Pollo, carne, crudo, sin piel",Default [R1],9,Arroz mixto de camarones | Chaulafán de pollo ecuatoriano | Filete de pechuga crocante
+pollo con piel,pollo con piel,"Pollo, pierna, con piel, cruda",Fuzzy / Substring,1,Pollo al horno al estilo ecuatoriano
+pollo en presas,pollo en presas,,Sin Match,1,Chaulafán
+polvo de hornear,polvo de hornear,Polvo para hornear (baking powder),Staple [R4],22,Alfajores | Aplanchado | Aplanchados
+polvo para hornear,polvo para hornear,,Sin Match,3,Buñuelos de mandioca | Buñuelos de yuca | Torta de Naranja
+poroto blanco,poroto blanco,,Sin Match,1,Fanesca
+poroto rojo,poroto rojo,,Sin Match,1,Caldo de albóndigas de verde
+presas de gallina,presas de gallina,,Sin Match,1,Aguado de Gallina
+presas de pollo,presas de pollo,,Sin Match,1,Seco de Pollo o Gallina
+pulpa de borojó,pulpa de borojo,,Sin Match,2,Batido de borojó | Jugo de borojó
+pulpa de cangrejo,pulpa de cangrejo,,Sin Match,1,Tallarines de cangrejo
+pulpa de chirimoya,pulpa de chirimoya,,Sin Match,2,Crema de chirimoya | Crema de chirimoyas
+pulpa de naranja,pulpa de naranja,,Sin Match,1,Colada de moras
+pulpa de naranjilla,naranjilla lulo,,Sin Match,2,Colada Morada | Colada de Avena
+pulpa de tamarindo,pulpa de tamarindo,"Tamarindo, pulpa, fresca",Fuzzy / Substring,2,Cerdo en salsa de tamarindo | Cerdo en salsa de tamarindos
+pulpa de taxo,taxo curuba,,Sin Match,1,Mousse de taxo
+pulpa natural de maracuyá,maracuya,,Sin Match,1,Sorbetazo de maracuyá
+pulpo,pulpo,"Pulpo, común, crudo",Fuzzy / Substring,3,Arroz marinero | Ceviche de pulpo ecuatoriano | Ensumacao
+puré de tomate,tomate rojo rinon,"Tomate, rojo riñón, crudo",Default [R1],1,Caldo de albóndigas y queso
+páprika,paprika,"Pimentón dulce (paprika), polvo",Staple [R4],2,Gratinado de langosta | Langosta gratinada
+quesillo,quesillo,,Sin Match,1,Repe Lojano
+queso,queso,"Queso, fresco, leche entera",Default [R1],49,Alitas de pollo con salsa huacatay | Bolón de Verde | Choclos con Salsa de Queso y Cilantro
+queso blanco,queso blanco,"Queso, fresco, leche entera",Default [R1],4,Chucula | Paquetitos de maqueño | Pie de Maduro
+queso crema,queso crema,"Queso, cottage, con crema",Fuzzy / Substring,2,Crema de zanahoria | Fanesca Ecuatoriana
+queso cremoso,queso cremoso,,Sin Match,1,Buñuelos de mandioca
+queso criollo,queso criollo,,Sin Match,1,Chuleta con moro ecuatoriano
+queso de mesa,queso de mesa,"Queso, manchego",Fuzzy / Substring,1,Quimbolitos
+queso de res,queso de res,"Queso, tipo requesón, promedio",Fuzzy / Substring,1,Caldo de albóndigas y queso
+queso de trozos,queso de trozos,"Queso, fresco, leche entera",Default [R1],1,Buñuelos de yuca
+queso duro,queso duro,"Queso, fresco, leche entera",Default [R1],2,Empanadas de verde y queso | Locro de ecuador
+queso ecuatoriano,queso ecuatoriano,,Sin Match,2,Sopa de lentejas | Sopa de morocho de sal
+queso gruyer,queso gruyer,"Queso, gouda",Fuzzy / Substring,1,Langosta gratinada
+queso lojano,queso lojano,,Sin Match,1,Repe de loja
+queso mascarpone,queso mascarpone,,Sin Match,1,Tiramisú con fresas
+queso mozarella,queso mozarella,"Queso, mozarella, leche entera",Fuzzy / Substring,1,Lasaña de carne
+queso mozzarella,queso mozzarella,"Tortillas de verde, con queso mozzarella, Productos del Chef",Fuzzy / Substring,1,Lomo de cerdo con jamón y queso
+queso parmesano,queso parmesano,"Queso, parmesano, duro",Fuzzy / Substring,5,Chupé de camarones | Ensalada César | Pollo a la florentina
+queso rayado,queso rayado,,Sin Match,4,Bonitísimas | Longuitos de choclo | Maduro con queso
+queso rayado para decorar,queso rayado para decorar,,Sin Match,1,Sopa de brócoli y papa
+queso semi duro,queso semi duro,"Queso, fresco, semi-mature, Fedac",Fuzzy / Substring,2,Bollitos de yuca | Quimbolitos ecuatorianos
+quinua,quinua,"Bebida, de arroz o quinua, sin azúcar, Natures Heart",Fuzzy / Substring,3,Quinua marinera | Sopa de Quinua con Carne de Cerdo | Tortillas de quinua
+rabanitos,rabanitos,,Sin Match,1,Aguacates rellenos con camarones
+ralladura de chocolate,ralladura de chocolate,,Sin Match,1,Tiramisú con fresas
+ralladura de limón,ralladura de limon,,Sin Match,3,Kimbolitos | Pollo a la florentina | Quimbolitos
+ralladura de una mandarina,ralladura de una mandarina,,Sin Match,1,Tarta de mandarinas
+rebanadas de piña,rebanadas de pina,,Sin Match,1,Volteado de piña
+refresco,refresco,,Sin Match,1,Costillas a la bbq
+relleno,relleno,"Brazo gitano, relleno de dulce, promedio",Fuzzy / Substring,1,Guayuas de pan
+repollo,col repollo,,Sin Match,1,Sopa Juliana
+rodajas de pescado blanco,rodajas de pescado blanco,,Sin Match,1,Sopa marinera
+romero,romero,"Romero, seco",Staple [R4],5,Alitas de pollo con salsa huacatay | Bacalao frito | Cerdo en salsa de tamarindo
+ron,ron,,Sin Match,1,Queso de Piña
+ron anisado,ron anisado,,Sin Match,1,Kimbolitos
+ron añejo,ron anejo,,Sin Match,1,Volteado de piña
+ron blanco,ron blanco,,Sin Match,1,Coctel ecuatoriano
+rábano,rabano,"Rábano, redondo, crudo",Fuzzy / Substring,1,Ensalada de rabano
+sal,sal,Sal de mesa,Staple [R4],272, Chuletas a la parrilla con acelga |  Chuletas de borrego al horno |  Filete de cerdo con salsa de pimientos
+salchicha,salchicha,"Salchicha, de res, cruda",Fuzzy / Substring,1,Salchipapas Ecuatorianas
+salsa,salsa,"Salsa, tipo guacamole, Ole",Fuzzy / Substring,2,Ceviche de Camarón | Ceviche de Chochos
+salsa bbq,salsa bbq,,Sin Match,1,Costillas a la bbq
+salsa de pizza,salsa de pizza,,Sin Match,1,Lasaña de carne
+salsa de soja,salsa de soja,,Sin Match,3,Chaulafán de pollo ecuatoriano | Filete de pechuga crocante | Wantan relleno de carne
+salsa de soya,salsa soja soya,,Sin Match,4,Arroz mixto de camarones | Calamares fritos | Chaulafán
+salsa de tomate,salsa tomate,,Sin Match,8, Filete de cerdo con salsa de pimientos | Bistec de res ecuatoriano | Cerdo en salsa de tamarindo
+salsa inglesa,salsa inglesa worcestershire,,Sin Match,3,Chaulafán | Chaulafán de pollo ecuatoriano | Ensalada César
+salsa ketchup,salsa ketchup,,Sin Match,2,Alitas de pollo a la bbq | Ceviche de langostinos
+sambo,sambo,"Sambo,chilacayote, chiverre, maduro, crudo",Fuzzy / Substring,3,Dulce de sambo | Fanesca | Fanesca Ecuatoriana
+sambos,sambos,,Sin Match,2,Dulce de sambos | Ensalada come y bebe
+sangre de borrego,sangre de borrego,,Sin Match,2,El yahuarlocro | Yahuarlocro
+sangre de cerdo,sangre de cerdo,,Sin Match,2,Caldo de manguera | Caldo de salchichas
+sazonador,sazonador,,Sin Match,3,Lomo de cerdo con jamón y queso | Sopa de avena | Sopa de queso
+sazonador de pollo,sazonador de pollo,,Sin Match,1,Sopa de brócoli y papa
+semillas de achiote,semillas de achiote,"Semillas, de zapallo, enteras, tostadas, con sal",Fuzzy / Substring,1,Carne Colorada
+semillas de cilantro,semillas de cilantro,"Semillas, de hinojo",Fuzzy / Substring,1,Humitas
+soda,soda,,Sin Match,1,Coctel ecuatoriano
+spaghetti,spaghetti,,Sin Match,1,Spaghetti con albondigas
+tapita de limón,tapita de limon,,Sin Match,1,Alfajores rellenos de manjar
+taxo,taxo curuba,"Taxo, curuba, pulpa",Fuzzy / Substring,1,Helados de salcedo
+taxos,taxos,,Sin Match,2,Batido de taxo | Batido de taxos
+tazas de leche,tazas de leche,"Leche, de vaca, fluida, entera 3.25% grasa",Default [R1],1,Helados de salcedo
+tenazas de cangrejo,tenazas de cangrejo,,Sin Match,1,Sopa marinera
+tilapia,tilapia,"Tilapia, fresca, cruda",Fuzzy / Substring,3,Sopa cremosa costa y sierra | Tilapia apanada | Tilapia empanada
+tocino,tocino,"Bocaditos de trigo, expandido, sabor a tocino, Fred Yupi",Fuzzy / Substring,3,Chaulafán | Chicharrón de cerdo ecuatoriano | Mote Pata
+tocino ahumado,tocino ahumado,,Sin Match,1,Pastel de carne
+tocte,tocte,,Sin Match,1,Nogadas
+tomate,tomate rojo rinon,"Tomate, rojo riñón, crudo",Default [R1],88,Aguacates rellenos con atún | Aguado de pollo | Arroz con Camarones
+tomates cubeteados,tomate rojo rinon,"Tomate, rojo riñón, crudo",Default [R1],1,Seco de gallina
+tomates de palo,tomates de palo,,Sin Match,1,Mermelada de tomate de Árbol
+tomates de árbol,tomates de arbol,"Tomate de árbol, fresco",Fuzzy / Substring,1,Jugo de tomate de árbol
+tomates rojos,tomates rojos,,Sin Match,1,Bacalao frito
+tomillo,tomillo,"Tomillo, seco",Staple [R4],8, Chuletas de borrego al horno | Gratinado de langosta | Langosta gratinada
+"tomillo, pimienta blanca, comino",tomillo pimienta blanca comino,,Sin Match,1,Pollo asado al horno
+toque de cerveza,toque de cerveza,,Sin Match,1,Fritada con chifle y salsa
+tripa,tripa,,Sin Match,1,Yahuarlocro
+tripa de res,tripa de res,,Sin Match,2,Tripa Mishqui | Tripa mishki
+tripas de res,tripas de res,"Res, intestinos, tripas, cruda",Fuzzy / Substring,1,Tripa mhisqui
+trozos de canela,trozos de canela,"Canela, en polvo",Staple [R4],1,Infusión de Guayusa
+un limón,un limon,"Limón, sin cáscara, fresco",Mock,1,Quimbolitos ecuatorianos
+una naranja,una naranja,"Naranja, dulce, común, fresca",Default [R1],2,Dulce de sambos | Torta de Naranja
+vainilla,vainilla,"Bebida, de coco, sabor a vainilla, con vitaminas, Natures Heart",Fuzzy / Substring,3,Arroz con leche | Isla flotante | Jugo de borojó
+vainita,vainita,,Sin Match,1,Caldo de costillas de res
+verde,verde,"Plátano, verde, crudo",Default [R1],1,"Puchero de cerdo, frejol y verde"
+verdes,verdes,"Vainitas, verdes, cruda",Fuzzy / Substring,4,Caldo de manguera | Caldo de salchichas | Raspado de verdes
+vieiras,vieiras,,Sin Match,1,Quinua marinera
+vinagre,vinagre,"Vinagre, blanco destilado",Staple [R4],3,Alitas de pollo con salsa huacatay | Pernil ecuatoriano | Tripa mishki
+vinagre blanco,vinagre blanco,"Vinagre, blanco destilado",Staple [R4],2, Filete de cerdo con salsa de pimientos | Ensalada de palmito y aguacate
+vino,vino,,Sin Match,1,Tarta de mandarinas
+vino blanco,vino blanco,,Sin Match,11, Chuletas a la parrilla con acelga | Arroz con Camarones | Arroz con pollo a la ecuatoriana
+vino tinto,vino tinto,,Sin Match,1,Pastel de carne
+yema de huevo,yema de huevo,,Sin Match,3,Bonitísimas | Empanadas de verde rellenas con camarón | Sopa de bolas de maíz
+yemas de huevo,yemas de huevo,,Sin Match,15,Alfajores | Aplanchado | Aplanchados
+yemas de huevos,yemas de huevos,,Sin Match,1,Quimbolitos
+yogur,yogur,,Sin Match,2,Turrón de verduras y frutas | Volteado de piña
+yuca,yuca,"Mix, vegetales fritos, (zanahoria blanca, yuca, camote, remolacha and plantano), Kiwa",Fuzzy / Substring,21,Biche de Pescado | Buñuelos de yuca | Caldo de Bagre
+yucas,yucas,,Sin Match,2,Caldo blanco ecuatoriano | Sancocho de pescado
+zanahoria,zanahoria,"Zanahoria, cruda",Default [R1],33,Aguado de Gallina | Aguado de pollo | Arroz con pollo a la ecuatoriana
+zanahoria amarilla,zanahoria amarilla,"Zanahoria, sin cáscara, escurrida, cocida, sin sal, cubos",Fuzzy / Substring,3,Cerdo en salsa de tamarindo | Gratinado de langosta | Langosta gratinada
+zanahorias amarillas,zanahorias amarillas,,Sin Match,2,Caldo de Albóndigas | Tortillas de quinua
+zanahorias medianas,zanahorias medianas,,Sin Match,1,Arroz con Pollo Ecuatoriano
+zapallo,zapallo calabaza,"Zapallo, ayote, guico, calabaza, amarillo, maduro, crudo",Default [R1],11,Crema de Zapallo | Dulce de Zapallo | Ensalada de cuscus
+zumo de limón,zumo de limon,"Limón, zumo",Fuzzy / Substring,1,Tarta de mandarinas

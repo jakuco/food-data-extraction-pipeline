@@ -1,0 +1,735 @@
+codigo,nombre_es,nombre_en,densidad_g_ml,subcategoria_es,subcategoria_en,subsubcategoria_es,subsubcategoria_en,categoria
+A458,Azúcar blanca,White sugar,0.902,Azúcares,,,,Azúcares
+A459,"Azúcar morena, Valdez Dulce Milagro","Brown sugar, Valdez Dulce Milagro",2.097,Azúcares,,,,Azúcares
+A460,"Caramelo de leche, Butter’n Cream Arcor","Caramelized milk, Butter’n Cream Arcor",1.065,Azúcares,,,,Azúcares
+A461,"Caramelo masticable de leche, Butter Toffees Arcor","Chewy caramelized milk, Butter Toffees Arcor",0.763,Azúcares,,,,Azúcares
+A462,"Caramelo relleno sabor a chocolate, Bianchi","Chocolate-flavored filled caramel, Bianchi",1.069,Azúcares,,,,Azúcares
+A463,"Chantilly, en polvo, Royal","Powdered chantilly, Royal",1.036,Azúcares,,,,Azúcares
+A464,"Chantilly, en crema, Royal","Chantilly cream, Royal",0.351,Azúcares,,,,Azúcares
+A465,"Chicle de fresa, Bubbaloo Adams","Strawberry chewing gum, Bubbaloo Adams",1.559,Azúcares,,,,Azúcares
+A466,"Chicle, Agogó Confiteca","Chewing gum, Agogó Confiteca",0.722,Azúcares,,,,Azúcares
+A467,"Chocolate con leche y maní, Manicho La Universal","Milk chocolate bar with peanuts, Manicho La Universal",1.203,Azúcares,,,,Azúcares
+A468,"Chocolate en polvo, Chocolisto","Chocolate powder, Chocolisto",0.474,Azúcares,,,,Azúcares
+A469,"Chocolate Galak, Nestlé","Galak chocolate bar, Nestlé",1.036,Azúcares,,,,Azúcares
+A470,"Chocolate, Noggy Ferrero","Chocolate bar, Noggy Ferrero",1.12,Azúcares,,,,Azúcares
+A471,"Chupetes, sabor mango con sal, La Universal","Lollipops, mango flavor with salt, La Universal",1.231,Azúcares,,,,Azúcares
+A472,Cocada de coco con maní,Coconut cookie with peanuts,1.061,Azúcares,,,,Azúcares
+A473,Cocada de coco y chocolate,Coconut and chocolate cookie,1.022,Azúcares,,,,Azúcares
+A474,"Cocoa, La universal","Cocoa, La Universal",0.63,Azúcares,,,,Azúcares
+A475,"Crema de avellanas con cacao, Nutella Ferrero","Hazelnut cream with cocoa, Nutella Ferrero",1.19,Azúcares,,,,Azúcares
+A476,Espumilla,Froth,0.565,Azúcares,,,,Azúcares
+A477,"Gelatina de frambuesa, en polvo, Royal","Raspberry jello, powdered, Royal",0.609,Azúcares,,,,Azúcares
+A478,"Gelatina de frambuesa, gelificada, Royal","Raspberry jello, solidified, Royal",0.91,Azúcares,,,,Azúcares
+A479,"Gelatina, sabor fresa, gelificada, GelaToni","Strawberry jello, solidified, GelaToni",1.169,Azúcares,,,,Azúcares
+A480,"Gomitas Gusanos Ácidos, Trululu","Sour worm gummies, Trululu",1.486,Azúcares,,,,Azúcares
+A481,"Gomitas Moras, Bonanza","Blackberry gummies, Bonanza",1.338,Azúcares,,,,Azúcares
+A482,"Gomitas multisabor, Bonanza","Multi-flavor gummies, Bonanza",1.157,Azúcares,,,,Azúcares
+A483,"Helado de crema, sabor mora, Pingüino","Ice cream, blackberry flavor, Pingüino",0.617,Azúcares,,,,Azúcares
+A484,"Helado de crema, sabor vainilla, Pingüino","Ice cream, vanilla flavor, Pingüino",0.614,Azúcares,,,,Azúcares
+A485,"Helado gemelo, Pingüino","Twin ice cream, Pingüino",0.848,Azúcares,,,,Azúcares
+A486,"Huevitos sabor a cereza, La Universal","Cherry-flavored eggs, La Universal",0.428,Azúcares,,,,Azúcares
+A487,"Leche condensada, La Lechera","Condensed milk, La Lechera",1.317,Azúcares,,,,Azúcares
+A488,"Malvaviscos (Besitos), Angelitos Guandy","Marshmallows (Besitos), Angelitos Guandy",0.28,Azúcares,,,,Azúcares
+A489,"Manjar (Dulce de Leche), Dulacs","Caramel, Dulacs",0.935,Azúcares,,,,Azúcares
+A490,"Menta Glacial, La Universal","Glacier Mints, La Universal",1.076,Azúcares,,,,Azúcares
+A491,"Mermelada de frutilla, Snob","Strawberry jelly, Snob",1.206,Azúcares,,,,Azúcares
+A492,"Mezcla instantánea sabor artificial uva, en polvo, Tang","Artificial grape flavor instant mix powdered cordial, Tang",1.056,Azúcares,,,,Azúcares
+A493,"Miel de abejas, Supermaxi","Honey, Supermaxi",1.407,Azúcares,,,,Azúcares
+A494,Miel de maple,Maple syrup,1.223,Azúcares,,,,Azúcares
+A495,"Platillos surtidos, chocolate con leche, Nestlé","Assorted milk chocolate saucers, Nestle",0.948,Azúcares,,,,Azúcares
+A496,Popetas de dulce,Candy popcorn,0.234,Azúcares,,,,Azúcares
+A497,"Salsa de tomate, Supermaxi","Tomato sauce, Supermaxi",1.152,Azúcares,,,,Azúcares
+A498,"Té sabor artificial durazno, en polvo, Suntea","Artificial peach-flavored powdered tea, Suntea",1.38,Azúcares,,,,Azúcares
+B572,"Batido de aguacate, en leche, con azúcar","Avocado milkshake, with sugar",0.955,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B573,"Batido de arándanos, en leche, con azúcar","Blueberry milkshake, with sugar",0.964,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B574,"Batido de arazá, en leche, sin azúcar","Arazá milkshake, sugar free",1.008,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B575,"Batido de arazá, en leche, con azúcar","Arazá milkshake, with sugar",1.017,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B576,"Batido de banano, en leche, con azúcar","Banana milkshake, with sugar",1.043,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B577,"Batido de borojó, en leche, sin azúcar","Borojó milkshake, sugar free",0.667,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B578,"Batido de borojó, en leche, con azúcar","Borojó milkshake, with sugar",0.765,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B579,"Batido de coco, en leche, sin azúcar","Coconut milkshake, sugar free",1.003,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B580,"Batido de coco, en leche, con azúcar","Coconut milkshake, with sugar",1.022,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B581,"Batido de frutilla, en leche, con azúcar","Strawberry milkshake, with sugar",0.897,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B582,"Batido de guanábana, en leche, sin azúcar","Soursop milkshake, sugar free",0.968,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B583,"Batido de guanábana, en leche, con azúcar","Soursop milkshake, with sugar",1.033,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B584,"Batido de guayaba, en leche, con azúcar","Guava milkshake, with sugar",0.934,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B585,"Batido de mango, en leche, con azúcar","Mango milkshake, with sugar",0.955,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B586,"Batido de melón, en leche, con azúcar","Melon milkshake, with sugar",0.956,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B587,"Batido de mora, en leche, con azúcar","Blackberry milkshake, with sugar",0.94,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B588,"Batido de piña, en leche, con azúcar","Pineapple milkshake, in milk with sugar",1.052,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B589,"Batido de tomate de árbol, en leche, con azúcar","Tree tomato milkshake, with sugar",0.984,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B590,"Batido de uvilla, en leche, con azúcar","Grapefruit milkshake, with sugar",0.932,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B591,"Batido de Yafri, en leche, sin azúcar","Jackfruit milkshake, sugar free",1.006,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B592,"Batido de Yafri, en leche, con azúcar","Jackfruit milkshake, with sugar",1.043,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B593,"Bebida de avena con leche, casera","Oatmeal drink with milk, homemade",0.956,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B594,"Bebida de avena con maracuyá, azucarada, Supermaxi","Oatmeal drink with passion fruit, sweetened, Supermaxi",1.025,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B595,"Bebida de avena con naranjilla, azucarada, Supermaxi","Oat drink with naranjilla, sweetened, Supermaxi",1.038,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B596,"Café soluble granulado, en agua, sin azúcar, Nescafé tradición","Instant granulated coffee in water, unsweetened, Nescafé Tradition",0.984,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B597,"Café soluble granulado, en agua, con azúcar, Nescafé tradición","Instatnt granulated coffee in water, with sugar, Nescafé tradición",1.006,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B598,"Cerelac cereal infantil con leche y trigo, Nestlé","Cerelac children’s cereal with milk and wheat, Nestlé",1.06,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B599,"Colada de avena molida, en agua, sin azúcar, CUSI","Ground oatmeal colada in water, sugarfree, CUSI",1.002,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B600,"Colada de avena molida, en agua, con azúcar, CUSI","Ground oatmeal colada in water, with sugar, CUSI",1.028,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B601,"Colada de avena molida, en leche, sin azúcar, CUSI","ground oatmeal, sugar-free, CUSI",1.024,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B602,"Colada de avena molida, en leche, con azúcar, CUSI","Ground oatmeal colada, with sugar, CUSI",1.043,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B603,"Colada de harina de banano y soya, en agua, sin azúcar","Banana and soybean flour colada in water, sugar free, CUSI",1.0,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B604,"Colada de harina de banano y soya, en agua, con azúcar","Banana and soybean flour colada in water, with sugar",1.013,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B605,"Colada de harina de banano y soya, en leche, sin azúcar","Banana and soybean flour colada in water, without sugar CUSI",1.025,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B606,"Colada de harina de banano y soya, en leche, con azúcar","Banana and soybean flour colada in water, with sugar",1.043,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B607,"Colada de harina de maíz, en agua, sin azúcar","Corn flour colada in water, without sugar",1.002,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B608,"Colada de harina de maíz, en agua, con azúcar","Corn flour colada in water, with sugar",1.025,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B609,"Colada de harina de maíz, en leche, sin azúcar, Supermaxi","Corn flour colada, without sugar, Supermaxi",1.029,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B610,"Colada de harina de maíz, en leche, con azúcar, Supermaxi","Corn flour colada, with sugar, Supermaxi",1.043,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B611,"Colada de harina de plátano verde, en agua, con azúcar, casera","Green plantain flour colada in water, with sugar, homemade",0.984,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B612,"Colada de harina de plátano, en agua, sin azúcar, Supermaxi","Green plantain flour colada in water, in water, sugar free, Supermaxi",1.004,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B613,"Colada de harina de plátano, en agua, con azúcar, Supermaxi","Green plantain flour colada in water, with sugar, Supermaxi",1.032,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B614,"Colada de harina de plátano, en leche, sin azúcar, Supermaxi","Green plantain flour colada, sugar free, Supermaxi",1.023,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B615,"Colada de harina de plátano, en leche, con azúcar, Supermaxi","Green plantain flour colada, with sugar, Supermaxi",1.038,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B616,"Colada de harina integral de cebada tostada machica, en leche, sin
+azúcar, La Pradera","Toasted wholewheat barley colada in milk, sugar free, La Pradera",1.046,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B617,"Colada de machica, en leche, con azúcar, La Pradera","Barley colada, with sugar, La Pradera",1.056,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B618,"Colada de maicena, en agua, sin azúcar, Iris","Cornstarch colada in water, sugar free, Iris",0.997,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B619,"Colada de maicena, en agua, con azúcar, Iris","Cornstarch colada, in water, with sugar, Iris",1.015,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B620,"Colada de pinol, en agua, sin azúcar, Iris","Pinole colada in water, unsweetened, sugar free, Iris",1.014,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B621,"Colada de pinol, en agua, con azúcar, Iris","Pinole colada in water, with sugar, Iris",1.047,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B622,"Colada de pinol, en leche, sin azúcar, Iris","Pinole syrup, without sugar, Iris",1.042,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B623,"Colada de pinol, en leche, con azúcar, Iris","Pinole colada, with sugar, Iris",1.067,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B624,"Colada de sémola de trigo, en agua, sin azúcar, Primavera","Wheat semolina colada, in water, without sugar, Primavera",1.004,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B625,"Colada de sémola de trigo, en agua, con azúcar, Primavera","Wheat semolina colada in water, with sugar, Primavera",1.03,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B626,"Colada de sémola de trigo, en leche, sin azúcar, Primavera","Wheat semolina colada, without sugar, Primavera",1.026,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B627,"Colada de sémola de trigo, en leche, con azúcar, Pr","imavera Wheat semolina colada, with sugar, Primavera",1.044,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B628,"Colada Tapiokita sabor a manzana, en agua, sin azúcar, Iris","Tapiokita apple-flavored colada, in water, sugar-free, Iris",0.997,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B629,"Colada Tapiokita sabor a manzana, en agua, con azúcar, Iris","Tapiokita apple-flavored colada, in water, with sugar, Iris",1.013,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B630,"Colada Tapiokita sabor a manzana, en leche, sin azúcar, Iris","Tapiokita apple-flavored colada, sugar free, Iris",1.036,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B631,"Colada Tapiokita sabor a manzana, en leche, con azúcar, Iris","Tapiokita apple-flavored colada, with sugar, Iris",1.045,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B632,"Colada Tapiokita sabor coco, en agua, sin azúcar, Iris","Tapiokita coconut-flavored colada in water, sugarfree, Iris",1.004,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B633,"Colada Tapiokita sabor coco, en agua, con azúcar, Iris","Tapiokita coconut-flavored colada in water, with sugar, Iris",1.013,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B634,"Colada Tapiokita sabor coco, en leche, sin azúcar, Iris","Tapiokita coconut-flavored colada, sugar free, Iris",1.022,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B635,"Colada Tapiokita sabor coco, en leche, con azúcar, Iris","Tapiokita coconut-flavored colada, with sugar, Iris",1.037,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B636,"Gelatina de frambuesa, líquida, Royal","Raspberry jello, liquid, Royal",1.038,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B637,"Jugo de coco, sin azúcar","Coconut juice, unsweetened",0.993,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B638,"Jugo de coco, con azúcar","Coconut juice, with sugar",1.022,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B639,"Jugo de frutilla, con azúcar","Strawberry juice, with sugar",1.014,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B640,"Jugo de granadilla, con azúcar","Passion fruit juice, with sugar",1.015,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B641,"Jugo de guanábana, sin azúcar","Soursop juice, unsweetened",0.996,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B642,"Jugo de guanábana, con azúcar","Soursop juice, with sugar",1.026,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B643,"Jugo de guayaba, sin azúcar","Guava juice, unsweetened",0.986,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B644,"Jugo de guayaba, con azúcar","Guava juice, with sugar",1.02,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B645,"Jugo de limón, con azúcar","Lemon juice, with sugar",0.994,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B646,"Jugo de mandarina, natural","Mandarin juice, natural",1.029,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B647,"Jugo de maracuyá, con azúcar","Passion fruit juice, with sugar",1.016,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B648,"Jugo de melón, con azúcar","Melon juice, with sugar",0.963,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B649,"Jugo de mora, con azúcar","Blackberry juice, with sugar",0.986,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B650,"Jugo de naranja, natural","Orange juice, natural",1.022,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B651,"Jugo de naranja, con azúcar","Orange juice, with sugar",1.031,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B652,"Jugo de naranjilla, con azúcar","Orange juice, with sugar",1.009,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B653,"Jugo de papaya y melón, con azúcar","Papaya and melon juice, with sugar",0.948,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B654,"Jugo de papaya, con azúcar",Papaya juice with sugar,0.991,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B655,"Jugo de piña, con azúcar","Pineapple juice, with sugar",1.032,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B656,"Jugo de remolacha, sin azú","car Beet juice, unsweetened",0.977,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B657,"Jugo de remolacha, con azúcar","Beet juice, with sugar",0.984,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B658,"Jugo de sandia, con azúcar","Watermelon juice, with sugar",1.012,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B659,"Jugo de tamarindo, con azúcar","Tamarind juice, with sugar",0.924,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B660,"Jugo de tomate de árbol, con azúcar","Tree tomato juice, with sugar",0.925,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B661,"Jugo de toronja, sin azúcar","Grapefruit juice, unsweetened",1.013,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B662,"Jugo de toronja, natural","Grapefruit juice, natural",1.024,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B663,"Jugo de toronja, con azúcar","Grapefruit juice, with sugar",1.018,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B664,"Jugo de yafri, sin azúcar","Jackfruit juice, unsweetened",0.961,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B665,"Jugo de yafri, con azúcar","Jackfruit juice, with sugar",1.024,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B666,"Jugo de zanahoria y remolacha, sin azúcar","Carrot and beet juice, unsweetened",0.994,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B667,"Jugo de zanahoria y remolacha, con azúcar","Carrot and beet juice, with sugar",1.006,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B668,"Jugo de zanahoria, sin azúcar","Carrot juice, sugarfree",0.985,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B669,"Jugo de zanahoria, con azúcar","Carrot juice, with sugar",1.012,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B670,"Mezcla instantánea sabor artificial mora, en agua, sin azúcar, Fresco solo","Blackberry artificially flavored instant cordial mix, in water, sugar free,
+Fresco solo",0.994,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B671,"Mezcla instantánea sabor artificial uva, en agua, sin azúcar, Tang","Grape artificially flavored instant cordial mix, in water, unsweetened, Tang",0.994,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B672,"Tapiokita Colada Morada, en agua, sin azúcar, Incremar","Tapiokita Colada Morada, in water, sugarfree, Incremar",0.999,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B673,"Tapiokita Colada Morada, en agua, con azúcar, Incremar","Tapiokita Colada Morada, in water, with sugar, Incremar",1.012,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B674,"Té sabor artificial durazno, en agua, sin azúcar, SunTea","Artificial peach-flavored tea, in water, unsweetened, SunTea",1.017,Bebidas no carbonatadas,Non-carbonated beverages,"JUGOS, BATIDOS DE FRUTA Y COLADAS","JUICES, FRUIT SMOOTHIES, AND COLADAS",Bebidas
+B675,"Agua aromática de anís español, sin azúcar","Spanish aniseed herbal tea, with sugar",0.987,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B676,"Agua aromática de anís español, con azúcar","Spanish aniseed herbal tea, without sugar",1.003,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B677,"Agua aromática de anís estrellado, sin azúcar, Supermaxi","Star anise herbal tea, unsweetened, Supermaxi",0.98,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B678,"Agua aromática de anís estrellado, con azúcar, Supermaxi","Star anise herbal tea, with sugar, Supermaxi",1.003,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B679,"Agua aromática de hierbaluisa, sin azúcar, ILE","Lemon verbena herbal tea, unsweetened, ILE",0.978,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B680,"Agua aromática de hierbaluisa, con azúcar, ILE","Lemon verbena herbal tea, with sugar, ILE",1.004,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B681,"Agua aromática de manzanilla con sabor a miel, sin azúcar, Supermaxi","Chamomile and honey herbal tea, unsweetened, Supermaxi",0.986,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B682,"Agua aromática de manzanilla con sabor a miel, con azúcar, Supermaxi","Chamomile and honey herbal tea, with sugar, Supermaxi",1.003,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B683,"Agua aromática de manzanilla, sin azúcar, ILE","Chamomile tea, sugar free, ILE",1.003,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B684,"Agua aromática de manzanilla, con azúcar, ILE","Chamomile tea, with sugar, ILE",0.99,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B685,"Agua aromática de menta, sin azúcar, Hornimans","Mint tea, unsweetened, Hornimans",0.998,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B686,"Agua aromática de menta, con azúcar, Hornimans","Peppermint tea, with sugar, Hornimans",0.984,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B687,"Agua aromática de menta, sin azúcar, Nature's Heart","Peppermint tea, unsweetened, Nature's Heart",1.004,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B688,"Agua aromática de menta, con azúcar, Nature's Heart","Peppermint tea, with sugar, Nature's Heart",,Bebidas no carbonatadas,Non-carbonated beverages,AGUAS AROMÁTICAS,HERBAL TEAS,Bebidas
+B689,"Cacao en polvo orgánico sabor natural 100% cacao, en agua, sin
+azúcar, Pacari","Organic cocoa powder, natural flavor, 100% cocoa, in water, sugar
+free, Pacari",1.008,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B690,"Cacao en polvo orgánico sabor natural 100% cacao, en agua, con
+azúcar, Pacari","Organic cocoa powder, natural flavor 100% cocoa, in water, with sugar,
+Pacari",1.018,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B691,"Cacao en polvo orgánico sabor natural 100% cacao, en leche, sin
+azúcar, Pacari","Organic cocoa powder, natural flavor, 100% cocoa, in milk sugar free,
+Pacari",1.026,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B692,"Cacao en polvo orgánico sabor natural 100% cacao, en leche, con
+azúcar, Pacari","Organic cocoa powder, natural flavor, 100% cocoa, in milk, with sugar,
+Pacari",1.046,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B693,"Chocolate a la taza, en agua, sin azúcar, Doña Olguita","Hot chocolate in water, without sugar, Doña Olguita",0.993,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B694,"Chocolate a la taza, en agua, con azúcar, Doña Olguita","Hot chocolate in water, with sugar, Doña Olguita",1.01,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B695,"Chocolate a la taza, en leche, sin azúcar, Doña Olguita","Hot chocolate, sugar free, Doña Olguita",1.032,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B696,"Chocolate a la taza, en leche, con azúcar, Doña Olguita","Hot chocolate, with sugar, Doña Olguita",1.045,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B697,"Chocolate en polvo, en agua, sin azúcar, Chocolisto","Chocolate powder in water, unsweetened, Chocolisto",1.017,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B698,"Chocolate en polvo, en agua, con azúcar, Chocolisto","Chocolate powder in water, with sugar, Chocolisto",1.027,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B699,"Chocolate en polvo, en leche, sin azúcar, Chocolisto","Chocolate powder in milk, sugar free, Chocolisto",1.051,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B700,"Chocolate en polvo, en leche, con azúcar, Chocolisto","Chocolate powder in milk, with sugar, Chocolisto",1.072,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B701,"Chocolate en polvo, en agua, La Universal","Chocolate powder in water, La Universal",1.013,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B702,"Chocolate en polvo, en leche, La Universal","Chocolate powder in milk, La Universal",1.038,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS CON CHOCOLATE,HOT CHOCOLATE,Bebidas
+B703,"Bebida de malta no alcohólica, Pony Malta","Non-alcoholic malt beverage, Pony Malta",1.037,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS COMERCIALES,COMMERCIAL BEVERAGES,Bebidas
+B704,"Bebida de té negro sin calorías sabor a limón, Fuzetea","Black tea, lemon flavor, Fuzetea",0.993,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS COMERCIALES,COMMERCIAL BEVERAGES,Bebidas
+B705,"Bebida hidratante sabor a tropical fruit, Gatorade","Tropical fruit-flavored hydration drink, Gatorade",1.02,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS COMERCIALES,COMMERCIAL BEVERAGES,Bebidas
+B706,"Bebida hidratante sabor a uva sin calorías, Powerade","Non-caloric grape-flavored hydration drink, Powerade",1.001,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS COMERCIALES,COMMERCIAL BEVERAGES,Bebidas
+B707,"Bebida láctea con avena, sabor a canela, Supermaxi","Dairy drink with oatmeal, cinnamon flavor, Supermaxi",1.037,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS COMERCIALES,COMMERCIAL BEVERAGES,Bebidas
+B708,"Cerveza Light, Pilsener","Light beer, Pilsener",1.005,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS COMERCIALES,COMMERCIAL BEVERAGES,Bebidas
+B709,"Néctar de durazno, Pulp","Peach-flavored drink, Pulp",1.033,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS COMERCIALES,COMMERCIAL BEVERAGES,Bebidas
+B710,"Néctar nutridefensas de naranja, del Valle","Nutri-defense orange drink, del Valle",1.019,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS COMERCIALES,COMMERCIAL BEVERAGES,Bebidas
+B711,"Refresco sabor a naranja, mandarina y limón, Cifrut","Orange-, mandarin-, and lemon-flavored soft drink, Cifrut",1.004,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS COMERCIALES,COMMERCIAL BEVERAGES,Bebidas
+B712,"Refresco sabor a naranja, Pura Crema","Orange-flavored soft drink, Pura Crema",1.018,Bebidas no carbonatadas,Non-carbonated beverages,BEBIDAS COMERCIALES,COMMERCIAL BEVERAGES,Bebidas
+B713,"Bebida gaseosa sabor a fresa, Fioravanti","Strawberry-flavored soft drink, Fioravanti",1.012,Bebidas carbonatadas,Carbonated beverages,,,Bebidas
+B714,"Bebida gaseosa sabor cola, Pepsi",Pepsi,1.023,Bebidas carbonatadas,Carbonated beverages,,,Bebidas
+B715,"Bebida gaseosa sabor original, Coca Cola",Coca Cola,1.02,Bebidas carbonatadas,Carbonated beverages,,,Bebidas
+B716,"Bebida gaseosa sin calorías sabor lima limón, Sprite",Sprite,0.996,Bebidas carbonatadas,Carbonated beverages,,,Bebidas
+B717,"Bebida gasificada sabor a manzana, Frutaris","Fizzy apple-falvored soft drink, Frutaris",0.998,Bebidas carbonatadas,Carbonated beverages,,,Bebidas
+C001,"Apanadura, Moderna Doradita","Apanadura, Moderna Doradita",0.721,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C002,"Arroz blanco, cocido por absorción, con sal, Gustadina","White rice, cooked by absorption, salted, Gustadina",0.92,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C003,"Arroz blanco, cocido por absorción, con sal, Real","White rice, cooked by absorption, salted, Real",0.698,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C004,"Arroz blanco, cocido por escurrido, con sal, Real","White rice, cooked by draining, salted, Real",0.777,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C005,"Arroz blanco, crudo, Real","White rice, raw, Real",1.025,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C006,"Arroz de sopa, cocido","Rice for soup, cooked",0.866,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C007,"Arroz de sopa, crudo","Rice for soup, uncooked",0.9,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C008,"Arroz integral, cocido por absorción, con sal, Real","Brown rice, cooked by absorption, salted, Real",0.563,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C009,"Arroz integral, cocido por absorción, con sal, Super Extra","Brown rice, cooked by absorption, salted, Super Extra",0.854,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C010,"Arroz integral, cocido por escurrido, con sal","Brown rice, cooked by draining, salted",0.644,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C011,"Arroz precocido, cocido, con sal","Parboiled rice, cooked, salted",0.684,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C012,"Arroz precocido, crudo","Parboiled rice, raw",0.952,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C013,"Avena en hojuelas, crudo, Supermaxi","Oat flakes, uncooked, Supermaxi",0.593,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C014,"Bizcotelas originales, Inalecsa","Original sponge fingers, Inalecsa",0.357,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C015,"Cake de chocolate con relleno cremoso sabor a vainilla, Chococake Inacake","Chocolate cake with creamy vanilla-flavored filling, Chococake Inacake",0.426,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C016,"Cake Original, Inacake","Original Cake, Inacake",0.388,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C017,"Cake relleno con crema de vainilla y cobertura de chocolate, Tigretón Inacake","Cake filled with vanilla cream and covered in chocolate frosting, Tigretón Inacake",0.435,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C018,"Cake relleno de mora, Bony","Cake filled with blackberry flavoring, Bony",0.487,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C019,"Canguil amarillo, crudo, Supermaxi","Yellow popcorn, raw, Supermaxi",0.82,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C020,"Canguil frito (palomitas de maíz), con sal, casero","Fried popcorn, salted, homemade",0.095,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C021,"Cebada partida (Arroz de cebada), Supermaxi","Cracked barley (barley rice), Supermaxi",0.757,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C022,"Cereal Amaranto, Corn Flakes Nestlé","Amaranth cereal, Nestlé Corn Flakes",0.179,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C023,"Cereal Amaranto, natural","Amaranth cereal, natural",0.859,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C024,"Cereal arroz crocante, McDougal","Crispy rice cereal, McDougal",0.28,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C025,"Cereal Integral, Nesquik","Whole grain cereal, Nesquik",0.3,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C026,"Cereal, Chocapic Nestlé",Chocapic Nestlé cereal,0.332,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C027,"Cereal, Corn Flakes Kellogg’s",Kellogg’s Corn Flakes,0.272,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C028,"Cereal, Froot Loops Kellogg´s",Kellogg’s Froot Loops,0.243,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C029,"Cereal, Zucaritas Kellogg’s",Kellogg’s Frosties,0.339,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C030,"Cerelac Trigo y Leche, Nestlé",Nestlé Cerelac Wheat and Milk,0.524,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C031,"Chifle de dulce (madurito), casero","ripe plantain chips, homemade",0.638,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C032,"Chifle, con sal, El Maqueñito","Green plantain chips, salted, El Maqueñito",0.546,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C033,"Chulpi tostado, con sal, casero","Roasted corn nuts, salted, homemade",0.518,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C034,"Cuscús, cocido, casero","Couscous, cooked, homemade",0.782,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C035,"Doritos mega queso, Frito-Lay","Mega-cheese doritos, Frito-Lay",0.533,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C036,"Extruidos de maíz, Panchitos Fiesta Carli Snacks","Panchitos corn snack, Fiesta Carli Snacks",0.048,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C037,"Fideo cabello de ángel, crudo, Sumesa Premium","Angel hair pasta, raw, Sumesa Premium",0.94,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C038,"Fideo con sémola de trigo, crudo, Amancay","Semolina pasta, raw, Amancay",0.921,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C039,"Fideo instantáneo sabor pollo, cocido, con sal, Rapidito","Instant noodles, chicken flavor, cooked, with salt, Rapidito",0.777,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C040,"Fideo instantáneo sabor pollo, crudo, Rapidito","Instant noodles, chicken flavor, raw, Rapidito",0.504,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C041,"Fideo instantáneo, cocido, con sal, Lonchys","Instant noodles, cooked, salted, Lonchys",0.769,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C042,"Fideo instantáneo, crudo, Lonchys","Instant noodles, raw, Lonchys",0.527,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C043,"Fideo lazo, cocido, con sal, Paca","Bow pasta, cooked, salted, Paca",0.829,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C044,"Fideo lazo, crudo, Paca","Bow pasta, uncooked, Paca",0.911,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C045,"Fideo tornillo, cocido, con sal, Don Vittorio","Fusilli pasta, cooked, salted, Don Vittorio",0.588,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C046,"Fideo tornillo, crudo, Don Vittorio","Fusilli pasta, uncooked, Don Vittorio",0.765,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C047,"Galleta con mermelada de mora, Maxipan","Blackberry jelly cookie, Maxipan",0.508,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C048,"Galleta de Avena, Quaker","Oatmeal cookie, Quaker’s",0.516,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C049,"Galleta de chocolate, Apetitas Superior","Chocolate chip cookie, Apetitas Superior",0.621,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C050,"Galleta de vainilla, La Universal","Vanilla cookie, La Universal",0.369,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C051,"Galleta de vainilla, María Nestlé","Vanilla cookie, María Nestlé",0.344,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C052,"Galleta dulce de chocolate, La Universal","Sweet chocolate cookie, La Universal",0.422,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C053,"Galleta originales, Club Social Nabisc","o Original cookie, Club Social Nabisco",0.362,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C054,"Galleta salada, Ricas Nestlé","Cracker, Ricas Nestlé",0.328,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C055,"Galleta wafer clásica, Amor Nestlé","Classic wafer, Amor Nestlé",0.294,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C056,"Galleta, Ducales Noel","Cookie, Ducales Noel",0.24,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C057,"Galleta, Orejas con chocolate, Delipan","Cookie, Chocolate oreos, Delipan",0.403,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C058,"Galleta, Oreo Original, Nabisco","Cookie, Original oreos, Nabisco",0.723,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C059,"Galleta, Ritz Nabisco","Cookie, Ritz Nabisco",0.323,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C060,"Galleta, Salticas Superior","Cookie, Salticas Superior",0.332,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C061,"Galleta, Tango Mini Nestlé","Cookie, Tango Mini Nestlé",0.577,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C062,"Galleta, Zoología Nestlé","Cookie, Nestlé Zoology",0.471,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C063,"Galletas Coco Clásica, Nestlé","Cookies Coconut Classic, Nestlé",0.544,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C064,"Galletas Melvas, Pastelería La Victoria","Melvas cookies, La Victoria Bakery",0.685,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C065,"Granola con miel y pasas, Schullo","Granola with honey and raisins, Schullo",0.63,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C066,"Harina de almidón de yuca, La Pradera","Yuca flour, La Pradera",0.64,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C067,"Harina de avena orgánica, CUSI","Organic oat flour, CUSI",0.689,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C068,Harina de cebada,Barley flour,0.381,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C069,Harina de centeno,Rye flour,0.442,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C070,Harina de garbanzo,Chickpea flour,0.698,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C071,Harina de haba,Broad bean flour,1.101,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C072,"Harina de machica, La Pradera","Machica flour, La Pradera",0.612,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C073,Harina de maíz negro,Black corn flour,0.478,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C074,"Harina de pinol, La Pradera","Pinole flour, La Pradera",0.662,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C075,Harina de plátano,Plantain flour,0.98,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C076,Harina de quinua,Quinoa flour,0.827,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C077,Harina de trigo blanca,White wheat flour,0.52,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C078,"Harina de trigo fortificada, YA","Fortified wheat flour, YA",1.073,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C079,"Harina Tapiokita colada morada, Incremar","Tapiokita colada morada flour, Incremar",0.806,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C080,"Harina Tapiokita colada sabor manzana, Incremar","Apple-flavoredTtapiokita flour, Incremar",0.901,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C081,"Harina Tapioquita sabor coco, IRIS","Coconut-flavored Tapiokita flour, IRIS",1.435,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C082,"Maicena, IRIS","Cornstarch, IRIS",0.653,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C083,"Maíz amarillo mediano, crudo, Supermaxi","Medium yellow corn, uncooked, Supermaxi",0.781,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C084,"Maíz tostado, con sal, casero","Roasted corn, salted, homemade",0.55,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C085,"Morocho partido, crudo","Cracked morocho maize, raw",0.777,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C086,"Mote selecto, crudo","Mote corn, raw",0.779,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C087,"Pan arabe, Pastelo","Pita bread, Pastelo",0.435,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C088,Pan baguet,Baguette,0.426,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C089,"Pan blanco en rodaja, Supan","Sliced white bread, Supan",0.258,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C090,"Pan blanco sin corteza, Bimbo","White bread without crust, Bimbo",0.291,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C091,"Pan blanco, tostado, Supan","White bread, toasted, Supan",0.25,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C092,"Pan clásico, tostado, Bimbo","Classic bread, toasted, Bimbo",0.178,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C093,Pan de centeno,Rye bread,0.361,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C094,"Pan de hotdog, Supan","Hotdog bun, Supan",0.244,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C095,Pan de trigo,Wheat bread,0.246,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C096,Pan de yuca,Yuca bread,0.5,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C097,Pan integral en rodaja,Sliced wholewheat bread,0.278,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C098,"Pan integral en rodaja, tostado","Sliced wholewheat bread, toasted",0.25,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C099,Pan pita blanco,White pita bread,0.385,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C100,Pan pita integral,Wholewheat pita bread,0.566,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C101,"Pastel de vainilla, Supermaxi","Vanilla cake, Supermaxi",0.46,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C102,"Pastel relleno con crema de vainilla, Inacake","Vanilla cream-filled cake, Inacake",0.482,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C103,"Quinua, cruda","Quinoa, raw",0.859,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C104,"Spaguetti integral, cocido, con sal, Don Vittorio","Wholewheat spaghetti, cooked, salted, Don Vittorio",0.754,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C105,"Spaguetti integral, crudo, Don Vittorio","Wholewheat spaghetti, raw, Don Vittorio",0.802,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C106,"Tallarines de sémola de trigo duro, crudo, Sumesa","Durum wheat semolina noodles, raw, Sumesa",0.626,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C107,"Tortillas Clásicas, Bimbo","Classic tortillas, Bimbo",0.527,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C108,Tortillas crujientes de maíz,Crispy corn tortillas,0.508,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C109,Tortillas de harina de trigo,Wheat flour tortillas,0.93,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C110,"Tortillas de Maíz, Sabor a la Mexicana","Corn tortillas, Sabor a la Mexicana",0.508,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+C111,"Tostadas naturales, Grilé","Pre-toasted bread, Grilé",0.231,Cereales y derivados,Grains and derivatives,,,"Cereales, tubérculos y plátanos"
+CH319,"Ala de pato, crudo","Duck wing, raw",1.317,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH320,"Ala de pato, cocido","Duck wing, cooked",0.927,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH321,"Ala de pollo, crudo","Chicken wing, raw",1.32,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH322,"Ala de pollo, cocido","Chicken wing, cooked",0.903,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH323,"Chicharrón, frito","Pork rinds, fried",0.677,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH324,"Chontacuro, crudo","Chontacuro grub, raw",0.804,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH325,"Chontacuro, asado","Chontacuro grub, roasted",0.679,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH326,"Chuleta de cerdo, crudo","Pork chop, raw",0.931,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH327,"Chuleta de cerdo, frita","Pork chop, fried",0.961,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH328,"Clara de huevo, crudo","Egg whites, raw",1.034,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH329,"Clara de huevo, cocido","Egg whites, cooked",0.884,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH330,"Conejo, crudo","Rabbit, raw",1.105,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH331,"Conejo, asado","Rabbit, roasted",1.66,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH332,"Conejo, cocido","Rabbit, cooked",0.968,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH333,"Costilla de borrego, cocido","Lamb rib, cooked",0.786,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH334,"Costilla de cerdo, crudo","Pork rib, raw",0.783,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH335,"Costilla de cerdo, cocido","Pork rib, cooked",0.857,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH336,"Cuy, crudo","Guinea pig, raw",0.9,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH337,"Cuy, asado","Guinea pig, roasted",0.904,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH338,"Cuy, cocido","Guinea pig, cooked",0.917,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH339,Hamburguesa de carne,Beef hamburger,0.579,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH340,"Huevo de codorniz entero, cocido","Quail egg, whole, boiled",0.919,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH341,"Huevo de gallina entero, duro cocido","Chicken egg, whole, hard boiled",0.866,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH342,"Huevo, revuelto","Egg, scrambled",1.092,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH343,"Pata de cerdo, crudo","Pork leg, raw",0.876,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH344,"Pata de cerdo, cocido","Pork leg, cooked",0.799,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH345,"Pechuga de pato, crudo","Duck breast, raw",0.899,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH346,"Pechuga de pato, cocido","Duck breast, cooked",0.968,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH347,"Pechuga de pavo, crudo","Turkey breast, raw",0.968,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH348,"Pechuga de pavo, cocido","Turkey breast, cooked",0.826,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH349,"Pechuga de pollo, crudo","Chicken breast, raw",0.874,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH350,"Pechuga de pollo, cocido","Chicken breast, cooked",0.948,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH351,"Pierna de pato, crudo","Duck leg, raw",0.963,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH352,"Pierna de pato, cocido","Duck leg, cooked",0.905,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH353,"Pierna de pollo, crudo","Chicken leg, raw",0.958,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH354,"Pierna de pollo, cocido","Chicken leg, cooked",0.9,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH355,"Pospierna de pato, crudo","Duck hind leg, raw",1.233,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH356,"Pospierna de pato, cocido","Duck hind leg, boiled",0.93,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH357,"Pospierna de pollo, crudo","Chicken hind leg, raw",1.248,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH358,"Pospierna de pollo, cocido","Chicken leg, cooked",0.921,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH359,Sangre de cerdo,Pork blood,0.474,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CH360,Sangre de res,Beef blood,0.732,"Carnes, pescados y huevos",,,,"Carnes, pescados y huevos"
+CPH361,"Chorizo de res, asado, Agropesa","Beef sausage, roasted, Agropesa",0.945,Embutidos,Processed Meat,,,"Carnes, pescados y huevos"
+CPH362,"Jamón de pechuga de pavo tipo 1, Plumrose","Turkey breast slices, type 1, Plumrose",0.776,Embutidos,Processed Meat,,,"Carnes, pescados y huevos"
+CPH363,"Jamón de pollo tipo 2, Don Diego","Chicken slices, type 2, Don Diego",0.875,Embutidos,Processed Meat,,,"Carnes, pescados y huevos"
+CPH364,"Morcilla negra, asada, Agropesa","Black pudding, roasted, Agropesa",0.872,Embutidos,Processed Meat,,,"Carnes, pescados y huevos"
+CPH365,"Mortadela tipo 2, Plumrose","Mortadella, type 2, Plumrose",0.828,Embutidos,Processed Meat,,,"Carnes, pescados y huevos"
+CPH366,"Salchicha de pollo, crudo, Supermaxi","Chicken sausage, raw, Supermaxi",0.948,Embutidos,Processed Meat,,,"Carnes, pescados y huevos"
+CPH367,"Salchicha de pollo, frita, Supermaxi","Chicken sausage, fried, Supermaxi",1.157,Embutidos,Processed Meat,,,"Carnes, pescados y huevos"
+CPH368,"Salchicha de rancho, crudo, Don Diego","Ranch sausage, uncooked, Don Diego",0.744,Embutidos,Processed Meat,,,"Carnes, pescados y huevos"
+CPH369,"Salchicha de rancho, frita, Don Diego","Ranch sausage, fried, Don Diego",0.911,Embutidos,Processed Meat,,,"Carnes, pescados y huevos"
+F133,"Aguacate costeño, sin piel","Coastal avocado, without its without its skinless",0.677,Frutas,,,,Frutas
+F134,"Aguacate negro, sin piel","Black avocado, without its skin",0.873,Frutas,,,,Frutas
+F135,"Aguacate verde, sin piel","Green avocado, without its skin",0.96,Frutas,,,,Frutas
+F136,"Arazá, sin piel","Arazá (Eugenia stipitata), without its skin",1.068,Frutas,,,,Frutas
+F137,"Arazá, con piel","Arazá (Eugenia stipitata), with its skin",0.999,Frutas,,,,Frutas
+F138,Babaco,Babaco (mountain papaya),0.81,Frutas,,,,Frutas
+F139,"Banano, sin piel","Banana, without its skin",0.993,Frutas,,,,Frutas
+F140,"Borojó, sin piel","Borojó, without its skin",1.194,Frutas,,,,Frutas
+F141,"Caimito entero, con piel","Star apple, whole, with its skin",1.003,Frutas,,,,Frutas
+F142,"Caimito, pulpa","Star apple, pulp",0.795,Frutas,,,,Frutas
+F143,"Caña de azúcar, sin piel","Sugar cane, without its skin",0.944,Frutas,,,,Frutas
+F144,"Carambola, con piel","Star fruit, with its skin",0.763,Frutas,,,,Frutas
+F145,"Cereza en almíbar, Gustadina","Cherry in syrup, Gustadine",0.838,Frutas,,,,Frutas
+F146,"Cereza, con piel","Cherry, with its skin",0.875,Frutas,,,,Frutas
+F147,"Ciruela pasa, sin semilla","Prune, seedless",1.252,Frutas,,,,Frutas
+F148,Coco rallado,Grated coconut,0.385,Frutas,,,,Frutas
+F149,"Coco, trozos de pulpa","Coconut, pieces of pulp",0.872,Frutas,,,,Frutas
+F150,Dulce de higo,Fig candy,1.433,Frutas,,,,Frutas
+F151,"Duraznos en mitades, Snob","Peach halves, Snob",1.104,Frutas,,,,Frutas
+F152,"Frutas en almíbar (mix), Snob","Fruit in syrup (mix), Snob",1.017,Frutas,,,,Frutas
+F153,"Frutilla, GuadaProducts","Strawberry, GuadaProducts",0.666,Frutas,,,,Frutas
+F154,"Granadilla, pulpa","Passion fruit, pulp",1.301,Frutas,,,,Frutas
+F155,"Guaba, pulpa","Guaba, pulp",1.169,Frutas,,,,Frutas
+F156,"Guanábana, pulpa","Soursop, pulp",0.836,Frutas,,,,Frutas
+F157,"Guayaba blanca entera, con piel","Whole white guava, with its skin",0.874,Frutas,,,,Frutas
+F158,"Guayaba rosada, con piel","Pink guava, with its skin",1.154,Frutas,,,,Frutas
+F159,"Higo, crudo","Fig, raw",0.574,Frutas,,,,Frutas
+F160,"Higo, cocido","Fig, cooked",1.277,Frutas,,,,Frutas
+F161,"Kiwi, con piel","Kiwi, with its skin",0.865,Frutas,,,,Frutas
+F162,"Mandarina, sin piel","Tangerine, without its skin",0.925,Frutas,,,,Frutas
+F163,Mango deshidratado,"Mango, dried",1.218,Frutas,,,,Frutas
+F164,"Mango maduro, sin piel","Mango, ripe, without its skin",0.879,Frutas,,,,Frutas
+F165,"Manzana de colada, con piel","Apple, with its skin",0.829,Frutas,,,,Frutas
+F166,"Manzana importada, con piel","Imported apple, with its skin",0.725,Frutas,,,,Frutas
+F167,"Manzana nacional, con piel","Ecuadorian apple, with its skin",0.723,Frutas,,,,Frutas
+F168,"Maracuyá, pulpa","Passion fruit, pulp",1.5,Frutas,,,,Frutas
+F169,"Melón, sin piel","Melon, without its skin",0.762,Frutas,,,,Frutas
+F170,Mora entera,"Blackberry, whole",1.941,Frutas,,,,Frutas
+F171,"Naranja, con piel","Orange, with its skin",1.021,Frutas,,,,Frutas
+F172,"Naranjilla, sin piel","Orange, without its skin",0.6,Frutas,,,,Frutas
+F173,"Naranjilla, con piel","Orange, with its skin",0.764,Frutas,,,,Frutas
+F174,"Orito, sin piel","Orito banana, without its skin",0.989,Frutas,,,,Frutas
+F175,"Ovo maduro costeño, sin piel","Ripe coastal jocote, without its skin",0.729,Frutas,,,,Frutas
+F176,"Ovo verde costeño, sin piel","Green coastal jocote, without its skin",0.798,Frutas,,,,Frutas
+F177,"Papaya, sin piel","Papaya, without its skin",0.767,Frutas,,,,Frutas
+F178,"Pasas deshidratadas, Supermaxi","Raisins, Supermaxi",1.288,Frutas,,,,Frutas
+F179,"Pasas rubias, CORFRUIT","Golden raisins, CORFRUIT",1.189,Frutas,,,,Frutas
+F180,"Pepepán, crudo","Pepepan, raw",0.955,Frutas,,,,Frutas
+F181,"Pepepán, cocido","Pepepan, cooked",0.625,Frutas,,,,Frutas
+F182,"Pepino de dulce, con piel","Sweet cucumber, with its skin",0.97,Frutas,,,,Frutas
+F183,"Pera, con piel","Pear, with its skin",0.803,Frutas,,,,Frutas
+F184,Piña deshidratada,Dried pineapple,1.196,Frutas,,,,Frutas
+F185,"Piña en almíbar, Snob","Pineapple in syrup, Snob",1.134,Frutas,,,,Frutas
+F186,"Piña, sin piel","Pineapple, without its skin",0.847,Frutas,,,,Frutas
+F187,"Pitahaya, sin piel","Dragon fruit, without its skin",1.046,Frutas,,,,Frutas
+F188,"Plátano maqueño, crudo, sin piel","Maqueño plantain, raw, without its skin",0.585,Frutas,,,,Frutas
+F189,"Plátano maqueño, frito","Maqueño plantain, fried",1.053,Frutas,,,,Frutas
+F190,"Sandia, sin piel","Watermelon, without its skin",0.81,Frutas,,,,Frutas
+F191,"Semillas frescas de cacao, sin tostar","Cocoa beans, fresh, unroasted",1.023,Frutas,,,,Frutas
+F192,Tamarindo,Tamarind,0.626,Frutas,,,,Frutas
+F193,"Tomate de árbol, con piel","Tree tomato, witht its skin",0.774,Frutas,,,,Frutas
+F194,"Toronja, sin piel","Grapefruit, without its skin",0.883,Frutas,,,,Frutas
+F195,"Uva negra, con piel, Supermaxi","Black grapes, with their skin, Supermaxi",1.119,Frutas,,,,Frutas
+F196,"Uvillas, con piel","Grapefruit, with its skin",1.005,Frutas,,,,Frutas
+F197,"Yafri, pulpa","Jackfruit, pulp",1.167,Frutas,,,,Frutas
+F438,"Formula láctea NAN COMFORT 1, polvo, Nestlé","NAN COMFORT 1 powdered milk formula, Nestlé",0.884,Fórmulas lácteas,Dairy formulas,,,Lácteos
+F439,"Formula láctea NAN COMFORT 1, reconstituida, Nestlé","NAN COMFORT 1 reconstituted milk formula, Nestlé",1.025,Fórmulas lácteas,Dairy formulas,,,Lácteos
+F440,"Formula láctea NESTÓGENO 1, polvo, Nestlé","NESTOGEN 1 powdered milk formula, Nestle",0.688,Fórmulas lácteas,Dairy formulas,,,Lácteos
+F441,"Formula láctea NESTÓGENO 1, reconstituida, Nestlé","NESTOGEN 1 reconstituted milk formula, Nestlé",1.029,Fórmulas lácteas,Dairy formulas,,,Lácteos
+F442,"Ensure sabor vainilla, polvo, Abbot","Ensure vanilla-flavored powder, Abbot",0.677,Suplementos nutricionales,Nutritional supplements,,,Lácteos
+F443,"Ensure sabor vainilla, reconstituido, Abbot","Ensure vanilla-flavor reconstituted milk, Abbot",1.072,Suplementos nutricionales,Nutritional supplements,,,Lácteos
+G444,"Aceite de canola, La Favorita","Canola (rapeseed) oil, La Favorita",0.915,Grasas,,,,Grasas
+G445,"Aceite de girasol, Girasol","Sunflower oil, Girasol",0.917,Grasas,,,,Grasas
+G446,"Aceite de oliva extra virgen, Snob","extra virgin olive oil, Snob",0.911,Grasas,,,,Grasas
+G447,"Aceite de soya, La Favorita","Soybean oil, La Favorita",0.922,Grasas,,,,Grasas
+G448,"Aceite vegetal comestible, El Cocinero","Vegetable oil, El Cocinero",0.915,Grasas,,,,Grasas
+G449,"Aceite vegetal comestible, Palma de Oro","Vegetable oil, Palma de Oro",0.915,Grasas,,,,Grasas
+G450,"Achiote en aceite, Condimensa","Achiote oil, Condimensa",0.916,Grasas,,,,Grasas
+G451,"Manteca vegetal comestible, La Original","Vegetable shortening, La Original",0.897,Grasas,,,,Grasas
+G452,"Manteca vegetal comestible, Los 3 Chanchitos","Vegetable shortening, Los 3 Chanchitos",0.906,Grasas,,,,Grasas
+G453,"Mantequilla, sin sal, Miraflores","Butter, unsalted, Miraflores",0.878,Grasas,,,,Grasas
+G454,"Mantequilla, con sal, Miraflores","Butter, salted, Miraflores",0.792,Grasas,,,,Grasas
+G455,"Margarina con aceite de girasol, Supermaxi","Sunflower oil margarine, Supermaxi",1.308,Grasas,,,,Grasas
+G456,"Margarina ligera (25% menos de grasa), Bonella","Light margarine (25% less fat), Bonella",1.272,Grasas,,,,Grasas
+G457,"Mayonesa con jugo de limón, Gustadina","Mayonnaise with lemon juice, Gustadina",0.986,Grasas,,,,Grasas
+L418,"Crema de leche, Parmalat","Cream, Parmalat",0.993,Lácteos,,,,Lácteos
+L419,"Leche descremada, La Lechera Nestlé","Skimmed milk, La Lechera Nestlé",1.031,Lácteos,,,,Lácteos
+L420,"Leche en polvo entera, modificada con vitaminas A,C,D, CALCIO y Zinc,
+La Vaquita Nestlé","Whole milk powder, modified with vitamins A, C, D, plus calcium and
+zinc, La Vaquita Nestlé",0.495,Lácteos,,,,Lácteos
+L421,"Leche entera, reconstituida, La Vaquita Nestlé","Reconstituted whole milk, La Vaquita Nestlé",1.023,Lácteos,,,,Lácteos
+L422,"Leche en polvo entera, Supermaxi","Whole milk powder, Supermaxi",0.521,Lácteos,,,,Lácteos
+L423,"Leche entera, reconstituida, Supermaxi","Reconstituted whole milk, Supermaxi",1.014,Lácteos,,,,Lácteos
+L424,"Leche entera, La Lechera Nestlé","Whole milk powder, La Lechera Nestlé",1.033,Lácteos,,,,Lácteos
+L425,"Leche en polvo semidescremada, modificada con prebióticos, minerales,
+vitaminas y DHA, Nido crecimiento Nestlé Mis Primeros Pasos 1+","Semi-skimmed powdered milk, modified with prebiotics, minerals,
+vitamins, and EPA, Nestlé Growth Stage 1+",0.482,Lácteos,,,,Lácteos
+L426,"Leche semidescremada, reconstituida, Nestlé Nido Crecimiento Mis
+Primeros Pasos 1+","Reconstituted semi-skimmed milk, Nestlé Growth 1+",1.025,Lácteos,,,,Lácteos
+L427,"Leche semidescremada, deslactosada, UHT, TRU","Semi-skimmed milk, lactose-free, UHT, TRU",1.028,Lácteos,,,,Lácteos
+L428,"Leche semidescremada sabor a chocolate, fortificada con calcio, zinc,
+vitaminas y hierro, Toni","Chocolate-flavored semi-skimmed milk, fortified with calcium, zinc,
+vitamins, and iron, Toni",1.059,Lácteos,,,,Lácteos
+L429,"Leche semidescremada UHT, TRU","Semi-skimmed milk, UHT, TRU",1.024,Lácteos,,,,Lácteos
+L430,"Queso cheddar, El caserío","Cheddar cheese, El caserío",0.933,Lácteos,,,,Lácteos
+L431,"Queso fresco, La delicia","Fresh cheese, La delicia",1.85,Lácteos,,,,Lácteos
+L432,"Queso manaba, casero","Manaba cheese, homemade",1.32,Lácteos,,,,Lácteos
+L433,"Queso mozzarella, bajo en calorías, La Holandesa","Low-calorie mozzarella cheese, La Holandesa",1.255,Lácteos,,,,Lácteos
+L434,"Queso mozzarella, La Holandesa","Mozzarella cheese, La Holandesa",0.964,Lácteos,,,,Lácteos
+L435,Queso parmesano,Parmesan cheese,0.901,Lácteos,,,,Lácteos
+L436,Queso ricotta,Ricotta cheese,1.984,Lácteos,,,,Lácteos
+L437,"Yogurt entero de mora, Toni","Blackberry whole yogurt, Toni",1.064,Lácteos,,,,Lácteos
+LE279,"Arveja verde seca, crudo","Dried green peas, raw",1.223,Leguminosas y semillas,,,,Leguminosas y semillas
+LE280,"Arveja verde seca, cocido","Dried green peas, cooked",0.623,Leguminosas y semillas,,,,Leguminosas y semillas
+LE281,Chocho con cáscara,Chocho (Andean lupin) with its shell,0.738,Leguminosas y semillas,,,,Leguminosas y semillas
+LE282,"Fréjol bolón blanco, crudo","Navy bean, raw",1.236,Leguminosas y semillas,,,,Leguminosas y semillas
+LE283,"Fréjol bolón blanco, cocido","Navy bean, cooked",1.021,Leguminosas y semillas,,,,Leguminosas y semillas
+LE284,"Fréjol bolón rojo, crudo","Red bean, raw",1.243,Leguminosas y semillas,,,,Leguminosas y semillas
+LE285,"Fréjol bolón rojo, cocido","Red bean, cooked",0.746,Leguminosas y semillas,,,,Leguminosas y semillas
+LE286,"Fréjol canario, crudo","Canarian (or Mayacoba) bean, raw",1.033,Leguminosas y semillas,,,,Leguminosas y semillas
+LE287,"Fréjol canario, cocido","Canarian (or Mayacoba) bean, cooked",0.775,Leguminosas y semillas,,,,Leguminosas y semillas
+LE288,"Fréjol frutilla, crudo","Pinto bean, raw",1.396,Leguminosas y semillas,,,,Leguminosas y semillas
+LE289,"Fréjol frutilla, cocido","Pinto bean, cooked",0.797,Leguminosas y semillas,,,,Leguminosas y semillas
+LE290,"Fréjol negro, crudo","Black bean, raw",0.878,Leguminosas y semillas,,,,Leguminosas y semillas
+LE291,"Fréjol negro, cocido","Black bean, cooked",1.419,Leguminosas y semillas,,,,Leguminosas y semillas
+LE292,"Fréjol panamito, crudo","Panamito bean, raw",1.074,Leguminosas y semillas,,,,Leguminosas y semillas
+LE293,"Fréjol panamito, cocido","Panamito bean, cooked",0.755,Leguminosas y semillas,,,,Leguminosas y semillas
+LE294,"Garbanzo, crudo","Chickpea, raw",1.03,Leguminosas y semillas,,,,Leguminosas y semillas
+LE295,"Garbanzo, cocido","Chickpea, cooked",0.744,Leguminosas y semillas,,,,Leguminosas y semillas
+LE296,"Habas saladitas duras, Lanher","Salted broad beans, hard, Lanher",0.559,Leguminosas y semillas,,,,Leguminosas y semillas
+LE297,"Lenteja especial, crudo, Supermaxi","Special lentils, raw, Supermaxi",0.819,Leguminosas y semillas,,,,Leguminosas y semillas
+LE298,"Lenteja especial, cocido, Supermaxi","Special lentil, cooked, Supermaxi",0.993,Leguminosas y semillas,,,,Leguminosas y semillas
+LE299,Soya en grano,Soy beans,0.842,Leguminosas y semillas,,,,Leguminosas y semillas
+LE300,"Arveja enlatada, con sal, Supermaxi","Canned peas, with salt, Supermaxi",0.802,Enlatados,Canned foods,,,Leguminosas y semillas
+LE301,"Fréjol rojo enlatado, Gustadina","Canned red beans, canned, Gustadina",0.94,Enlatados,Canned foods,,,Leguminosas y semillas
+LE302,"Menestra de lentejas, Snob","Lentil stew, Snob",1.118,Enlatados,Canned foods,,,Leguminosas y semillas
+O370,"Corazón de res, crudo","Beef heart, raw",0.987,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O371,"Corazón de res, cocido","Beef heart, cooked",1.03,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O372,"Guatita, crudo","Guatita (tripe stew), uncooked",0.758,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O373,"Guatita, cocido","Guatita (tripe stew), raw",0.874,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O374,"Hígado de pollo, crudo","Chicken liver, raw",0.893,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O375,"Hígado de pollo, cocido","Chicken liver, cooked",0.834,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O376,"Hígado de res, crudo","Beef liver, raw",1.253,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O377,"Hígado de res, cocido","Beef liver, cooked",1.075,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O378,"Librillo, crudo","Librillo, raw",1.072,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O379,"Librillo, cocido","Librillo, cooked",0.553,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O380,"Mollejas de pollo, crudo","Chicken gizzards, raw",0.944,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O381,"Mollejas de pollo, cocido","Chicken gizzards, cooked",0.882,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O382,"Riñón de res, crudo","Beef kidney, raw",1.261,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+O383,"Riñón de res, cocido","Beef kidney, cooked",0.907,Otros: vísceras,Offal,,,"Carnes, pescados y huevos"
+P499,"Bolón mixto cerdo y queso, casero","Mixed pork and cheese bolón (green plantain ball), homemade",0.872,Preparaciones,,,,Preparaciones
+P500,"Bolón solo cerdo, casero","Pork-only bolón, homemade",0.834,Preparaciones,,,,Preparaciones
+P501,"Bolón solo queso, casero","Cheese-only bolón, homemade",1.102,Preparaciones,,,,Preparaciones
+P502,Caldo de hueso de vaca,Beef bone broth,1.017,Preparaciones,,,,Preparaciones
+P503,Caldo de pata de cerdo,Pork leg broth,1.026,Preparaciones,,,,Preparaciones
+P504,Caldo de pollo,Chicken broth,1.014,Preparaciones,,,,Preparaciones
+P505,Ceviche de camarón,Shrimp ceviche,1.039,Preparaciones,,,,Preparaciones
+P506,Ceviche de concha,Shellfish ceviche,1.026,Preparaciones,,,,Preparaciones
+P507,Ceviche de pescado,Fish ceviche,1.025,Preparaciones,,,,Preparaciones
+P508,Ceviche mixto de camarón y concha,Mixed shrimp and shellfish ceviche,1.029,Preparaciones,,,,Preparaciones
+P509,Crema de lentejas,Cream of lentil soup,1.074,Preparaciones,,,,Preparaciones
+P510,Crema de papa y zanahoria amarilla,Potato and yellow carrot cream soup,1.019,Preparaciones,,,,Preparaciones
+P511,Crema de tomate,Cream of tomato soup,1.045,Preparaciones,,,,Preparaciones
+P512,Crema de vegetales,Cream of vegetables soup,1.038,Preparaciones,,,,Preparaciones
+P513,Crema de zanahoria amarilla,Yellow carrot cream soup,1.011,Preparaciones,,,,Preparaciones
+P514,Crema de zanahoria blanca y amarilla,White and yellow carrot cream soup,1.029,Preparaciones,,,,Preparaciones
+P515,"Crema de zanahoria, papa y brócoli","Carrot, potato and broccoli cream soup",1.022,Preparaciones,,,,Preparaciones
+P516,Crema de zapallo,Cream of pumpkin soup,1.049,Preparaciones,,,,Preparaciones
+P517,Empanada de pollo,Chicken pasty,0.906,Preparaciones,,,,Preparaciones
+P518,Empanada de queso,Cheese pasty,0.996,Preparaciones,,,,Preparaciones
+P519,Encebollado,Encebollado (onion soup),1.031,Preparaciones,,,,Preparaciones
+P520,"Encocado de camarón, caldo",Shrimp encocado (coconut soup),1.083,Preparaciones,,,,Preparaciones
+P521,"Encocado de carne, caldo",Beef encocado,1.09,Preparaciones,,,,Preparaciones
+P522,"Encocado de concha, caldo",Shellfish encocado,1.072,Preparaciones,,,,Preparaciones
+P523,"Encocado de pescado, caldo",Fish encocado,1.084,Preparaciones,,,,Preparaciones
+P524,"Fanesca, caldo",Fanesca (Ecuadorian Easter soup),1.025,Preparaciones,,,,Preparaciones
+P525,"Humita, Ajito","Humita, Ajito",0.777,Preparaciones,,,,Preparaciones
+P526,"Locro de acelga, caldo",Chard locro soup,1.024,Preparaciones,,,,Preparaciones
+P527,"Locro de papa, caldo",Potato locro soup,1.051,Preparaciones,,,,Preparaciones
+P528,"Morocho de dulce, con leche","Sweet morocho maize, with milk",1.066,Preparaciones,,,,Preparaciones
+P529,Pizza de peperoni,Pepperoni pizza,0.604,Preparaciones,,,,Preparaciones
+P530,Quimbolito,Quimbolito,0.518,Preparaciones,,,,Preparaciones
+P531,Sancocho de res,Beef sancocho soup,1.02,Preparaciones,,,,Preparaciones
+P532,Sopa de arroz,Rice soup,1.02,Preparaciones,,,,Preparaciones
+P533,Sopa de atún,Tuna soup,1.012,Preparaciones,,,,Preparaciones
+P534,Sopa de cabello de ángel,Angel hair pasta soup,1.017,Preparaciones,,,,Preparaciones
+P535,Sopa de camarón,Shrimp soup,1.032,Preparaciones,,,,Preparaciones
+P536,Sopa de chorizo,Chorizo soup,1.034,Preparaciones,,,,Preparaciones
+P537,Sopa de col blanca,White cabbage soup,1.015,Preparaciones,,,,Preparaciones
+P538,Sopa de espinaca,Spinach soup,1.015,Preparaciones,,,,Preparaciones
+P539,Sopa de fideo con queso,Cheese and pasta soup,1.067,Preparaciones,,,,Preparaciones
+P540,Sopa de frejol,Bean soup,1.028,Preparaciones,,,,Preparaciones
+P541,Sopa de haba,Broad bean soup,1.026,Preparaciones,,,,Preparaciones
+P542,Sopa de hígado,Liver soup,1.008,Preparaciones,,,,Preparaciones
+P543,Sopa de huevo,Egg soup,1.016,Preparaciones,,,,Preparaciones
+P544,Sopa de legumbres,Vegetable soup,1.021,Preparaciones,,,,Preparaciones
+P545,Sopa de lenteja,Lentil soup,1.027,Preparaciones,,,,Preparaciones
+P546,Sopa de melloco,Ulluco soup,1.017,Preparaciones,,,,Preparaciones
+P547,Sopa de mollejas,Gizzards soup,1.017,Preparaciones,,,,Preparaciones
+P548,Sopa de morocho,Morocho maize soup,1.046,Preparaciones,,,,Preparaciones
+P549,Sopa de quinua,Quinoa soup,1.044,Preparaciones,,,,Preparaciones
+P550,Sopa de sambo,Zambo soup,1.017,Preparaciones,,,,Preparaciones
+P551,Sopa de tomate con atún,Tomato and tuna soup,1.046,Preparaciones,,,,Preparaciones
+P552,Sopa de verde,Green plantain soup,1.029,Preparaciones,,,,Preparaciones
+P553,Sopa de zapallo,Squash soup,1.022,Preparaciones,,,,Preparaciones
+P554,Sopa de zuquini,Zucchini soup,1.024,Preparaciones,,,,Preparaciones
+P555,Sopa juliana,Juliana vegetabke soup,1.017,Preparaciones,,,,Preparaciones
+P556,Sopa timbushca,Timbushca soup,1.014,Preparaciones,,,,Preparaciones
+P557,"Tamal de pollo, Grial","Chicken tamale, Graal",0.816,Preparaciones,,,,Preparaciones
+P558,"Colada de manzana, con azúcar","Apple colada, with sugar",0.995,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P559,Papilla de banano,Banana puree,1.062,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P560,Papilla de banano y avena,Banana and oat puree,1.079,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P561,Papilla de ciruela pasa,Prune puree,1.083,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P562,Papilla de durazno,Peach puree,1.073,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P563,Papilla de manzana,Apple puree,1.058,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P564,Papilla de pera,Pear puree,1.074,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P565,"Papilla de piña, banano y quinua","Pineapple, banana and quinoa puree",1.054,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P566,Papilla de zanahoria amarilla,Yellow carrot puree,1.025,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P567,Papilla de zanahoria amarilla y amaranto,Yellow carrot and amaranth puree,1.025,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P568,Papilla de zanahoria amarilla y naranja,Baby carrot and orange puree,1.083,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P569,"Papilla de zanahorias baby con ternera, Hero Baby","Baby carrot and veal puree, Hero Baby",1.433,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P570,"Papilla de zapallo y quinua, sin azúcar, casera","Pumpkin and quinoa puree, sugar free, homemade",1.03,Preparados y Papillas,Preparations and purees,,,Preparaciones
+P571,"Papilla mixta de mango, manzana, banano y piña","Mixed baby food: mango, apple, banana, and pineapple",1.073,Preparados y Papillas,Preparations and purees,,,Preparaciones
+PM384,"Atún blanco, crudo","Albacore tuna, raw",0.91,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM385,"Atún blanco, estofado","Albacore tuna, stewed",0.882,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM386,"Atún blanco, frito","Albacore tuna, fried",0.768,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM387,"Atún enlatado, en aceite de girasol, Real","Canned tuna in sunflower oil, Real",0.877,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM388,"Atún enlatado, en agua, Real","Canned tuna in water, Royal",0.68,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM389,"Barbudo de río, crudo","River beardfish, raw",1.067,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM390,"Barbudo de río, estofado","River beardfish, stewed",1.028,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM391,"Camarón, crudo","Shrimp, raw",1.024,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM392,"Camarón, cocido","Shrimp, cooked",0.826,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM393,"Carita, crudo","Moonfish, raw",1.16,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM394,"Carita, frito","Moonfish, fried",0.492,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM395,"Corvina, crudo","Sea bass, raw",0.985,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM396,"Corvina, cocido","Sea bass, cooked",1.187,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM397,"Gualajo, crudo","Armed snook, raw",0.935,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM398,"Gualajo, estofado","Armed snook, stewed",1.132,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM399,"Langostino, crudo","King prawn, raw",0.927,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM400,"Langostino, cocido","King prawn, cooked",0.858,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM401,"Lenguado, crudo","Sole, raw",0.948,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM402,"Lenguado, cocido","Sole, cooked",0.913,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM403,"Minchilla de río, crudo","Minchilla, raw",1.047,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM404,"Minchilla de río, frito","Minchilla, fried",0.926,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM405,"Pargo rojo pequeño, crudo","Small red snapper, raw",1.084,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM406,"Pargo rojo pequeño, frito","Small red snapper, small, fried",0.502,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM407,"Pescado cajero, pequeño, crudo","Pacific drum, small, raw",0.684,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM408,"Pescado cajero, pequeño, frito","Pacific drum, small, fried",0.979,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM409,Pulpa de cangrejo,Crab pulp,0.704,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM410,"Raya ahumada, crudo","Smoked rayfish, raw",0.705,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM411,"Raya ahumada, cocido","Smoked rayfish, cooked",1.19,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM412,"Salmón, crudo","Salmon, raw",0.94,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM413,"Salmón, a la plancha","Salmon, grilled",0.906,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM414,"Sardina enlatada, en aceite de girasol, Real","Canned sardine in sunflower oil, Real",0.93,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM415,"Sardina enlatada, en salsa de tomate, Real","Canned sardine in tomato sauce, Real",0.972,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM416,"Tilapia, crudo","Tilapia, raw",0.946,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+PM417,"Tilapia, frita","Tilapia, fried",0.851,Pescados y mariscos,Fish and seafood,,,"Carnes, pescados y huevos"
+S303,"Ajonjolí dulce, Ajonjolito","Sweet sesame, Ajonjolito",0.55,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S304,"Almendras, Supermaxi","Almonds, Supermaxi",1.27,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S305,"Cacao en polvo orgánico sabor natural, Pacari","Organic cocoa powder, natural flavor, Pacari",1.172,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S306,"Chocolate 100% cacao, Timbiré YUMBOS","100% cocoa chocolate, Timbiré YUMBOS",0.96,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S307,"Chocolate a la taza, Doña Olguita","Drinking chocolate, Doña Olguita",0.934,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S308,"Maní dulce con chocolate, Monkey Hippy","Sweet peanuts with chocolate, Monkey Hippy",0.755,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S309,"Maní en pasta, CRIS","Peanut paste, CRIS",1.097,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S310,"Maní garrapiñado con ajonjolí, El Selecto","Sugared peanuts with sesame seeds, El Selecto",0.679,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S311,"Maní tostado, con sal, El Selecto","Roasted peanuts, salted, El Selecto",0.923,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S312,"Maní tostado, sin sal, casero","Roasted peanuts, unsalted, homemade",0.903,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S313,"Nuez, La Original","Nuts, La Original",1.048,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S314,Pistacho,Pistachio,0.781,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S315,Semillas de chía,Chia seeds,0.663,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S316,"Semillas de girasol, sin cáscara","Sunflower seeds, unshelled",0.768,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S317,"Semillas de linaza, La original","Flaxseeds, La Original",0.851,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+S318,"Semillas de zambo, tostadas","Zambo seeds, roasted",1.452,Semillas,"Seeds, Pulses and Nuts",,,Leguminosas y semillas
+TP112,"Camote, crudo","Sweet potato, raw",0.759,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP113,"Camote, cocido","Sweet potato, cooked",0.827,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP114,"Chifles naturales dulces Maduritos, NatuChips","Sweet ripe plantain chips, NatuChips",0.424,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP115,"Maqueño chifle sabor natural, Banchis","Maqueño plantain chips, natural flavor, Banchis",0.503,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP116,"Papa chola, cruda","Papa chola potato, raw",0.731,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP117,"Papa chola, cocida","Papa chola potato, cooked",0.942,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP118,"Papas fritas naturales, Ruffles Frito Lay","Natural french fries, Ruffles Frito Lay",0.383,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP119,"Patacón, frito",Fried green plantains,1.279,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP120,"Plátano maduro, crudo","Ripe plantain, raw",0.83,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP121,"Plátano maduro, cocido","Ripe plantain, cooked",0.781,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP122,"Plátano maduro, frito","Ripe plantain, fried",0.928,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP123,"Plátano maqueño, crudo","Maqueño plantain, raw",0.585,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP124,"Plátano maqueño, frito","Maqueño plantain, fried",1.053,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP125,"Plátano verde, crudo","Green plantain, raw",0.856,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP126,"Plátano verde, cocido","Green plantain, cooked",0.861,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP127,"Rosquitas de almidón de yuca y queso, Inalecsa","Yuca starch and cheese snack, Inalecsa",0.135,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP128,Tortilla de papa,Potato tortilla,0.883,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP129,"Yuca, cruda","Yuca, raw",1.162,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP130,"Yuca, cocida","Yuca, cooked",0.955,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP131,"Zanahoria blanca, cruda","White carrot (arracacha), raw",0.718,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+TP132,"Zanahoria blanca, cocida","White carrot (arracacha), cooked",1.071,Tubérculos y Plátanos,Tubers and Plantains,,,"Cereales, tubérculos y plátanos"
+V198,Aceitunas,Olives,0.671,Vegetales,,,,Vegetales
+V199,"Acelga, crudo","Chard, raw",0.397,Vegetales,,,,Vegetales
+V200,"Acelga, cocido","Chard, cooked",0.862,Vegetales,,,,Vegetales
+V201,Ajo con cáscara,Garlic with peel,0.784,Vegetales,,,,Vegetales
+V202,"Alcachofa, crudo","Artichoke, raw",0.481,Vegetales,,,,Vegetales
+V203,"Alcachofa, cocido","Artichoke, cooked",0.757,Vegetales,,,,Vegetales
+V204,"Alfalfa, crudo","Alfalfa, raw",0.238,Vegetales,,,,Vegetales
+V205,"Apio tallo, crudo","Celery stalk, raw",0.697,Vegetales,,,,Vegetales
+V206,"Apio tallo, cocido","Celery stalk, cooked",0.995,Vegetales,,,,Vegetales
+V207,"Arveja tierna, crudo","Baby peas, raw",0.702,Vegetales,,,,Vegetales
+V208,"Arveja tierna, cocido","Baby peas, cooked",0.847,Vegetales,,,,Vegetales
+V209,"Berenjena, crudo","Eggplant, raw",0.56,Vegetales,,,,Vegetales
+V210,"Berenjena, cocido","Eggplant, cooked",0.836,Vegetales,,,,Vegetales
+V211,"Berro, crudo","Watercress, raw",0.259,Vegetales,,,,Vegetales
+V212,"Brócoli, crudo","Broccoli, raw",0.565,Vegetales,,,,Vegetales
+V213,"Brócoli, cocido","Broccoli, cooked",0.853,Vegetales,,,,Vegetales
+V214,"Brotes de soya, crudo","Bean sprouts, raw",0.562,Vegetales,,,,Vegetales
+V215,"Cebolla blanca, crudo","White onion, raw",0.666,Vegetales,,,,Vegetales
+V216,"Cebolla perla, crudo","Pearl onion, raw",0.832,Vegetales,,,,Vegetales
+V217,"Champiñones blancos, crudo, Crimini","White mushrooms, raw, Crimini",0.352,Vegetales,,,,Vegetales
+V218,"Champiñones blancos, cocido, Crimini","White mushrooms, cooked, Crimini",0.8,Vegetales,,,,Vegetales
+V219,"Chillangua, crudo","Chillangua, raw",0.334,Vegetales,,,,Vegetales
+V220,"Choclo amarillo, crudo","Yellow maize, raw",0.66,Vegetales,,,,Vegetales
+V221,"Choclo amarillo, cocido","Yellow maize, cooked",0.69,Vegetales,,,,Vegetales
+V222,"Col blanca, crudo","White cabbage, raw",0.704,Vegetales,,,,Vegetales
+V223,"Col blanca, cocido","White cabbage, cooked",0.862,Vegetales,,,,Vegetales
+V224,"Coliflor, crudo","Cauliflower, raw",0.777,Vegetales,,,,Vegetales
+V225,"Coliflor, cocido","Cauliflower, cooked",0.842,Vegetales,,,,Vegetales
+V226,"Espárrago, crudo","Asparagus, raw",0.698,Vegetales,,,,Vegetales
+V227,"Espárrago, cocido","Asparagus, cooked",0.73,Vegetales,,,,Vegetales
+V228,"Espinaca, crudo","Spinach, raw",0.372,Vegetales,,,,Vegetales
+V229,"Espinaca, cocido","Spinach, cooked",1.113,Vegetales,,,,Vegetales
+V230,"Fréjol tierno, crudo","Tender bean, raw",0.494,Vegetales,,,,Vegetales
+V231,"Fréjol tierno, cocido","Tender bean, cooked",0.749,Vegetales,,,,Vegetales
+V232,"Haba tierna, crudo","Baby broad bean, raw",0.852,Vegetales,,,,Vegetales
+V233,"Haba tierna, cocido","Baby broad bean, cooked",0.993,Vegetales,,,,Vegetales
+V234,"Jengibre, crudo","Ginger, raw",0.932,Vegetales,,,,Vegetales
+V235,Lechuga crespa,Crisphead lettuce,0.289,Vegetales,,,,Vegetales
+V236,Lechuga en repollo,Iceberg lettuce,0.283,Vegetales,,,,Vegetales
+V237,"Maíz dulce enlatado, Snob","Canned sweet corn, canned, Snob",0.506,Vegetales,,,,Vegetales
+V238,"Melloco, crudo, Supermaxi","Melloco, raw, Supermaxi",0.924,Vegetales,,,,Vegetales
+V239,"Melloco, cocido, Supermaxi","Melloco, cooked, Supermaxi",0.889,Vegetales,,,,Vegetales
+V240,"Palmito, cocido, Snob","Palm heart, cooked, Snob",0.863,Vegetales,,,,Vegetales
+V241,"Papanabo, crudo","Turnip, raw",0.653,Vegetales,,,,Vegetales
+V242,"Papanabo, cocido","Turnip, cooked",0.843,Vegetales,,,,Vegetales
+V243,"Pepinillo, pelado, crudo","Cucumber, peeled, raw",0.637,Vegetales,,,,Vegetales
+V244,"Pimiento amarillo, crudo","Yellow bell pepper, raw",0.684,Vegetales,,,,Vegetales
+V245,"Pimiento rojo, crudo","Red bell pepper, raw",0.721,Vegetales,,,,Vegetales
+V246,"Rábano, crudo","Radish, raw",0.843,Vegetales,,,,Vegetales
+V247,"Remolacha, crudo","Beet, raw",0.842,Vegetales,,,,Vegetales
+V248,"Remolacha, cocido","Beet, cooked",0.807,Vegetales,,,,Vegetales
+V249,"Rúcula, crudo","Rocket, raw",0.282,Vegetales,,,,Vegetales
+V250,"Tomate riñón, sin cáscara, crudo","Kidney tomato, unpeeled, raw",0.913,Vegetales,,,,Vegetales
+V251,"Tomate riñón, con cáscara, crudo","Kidney tomato, shelled, raw",0.782,Vegetales,,,,Vegetales
+V252,"Vainita, crudo","Green beans, raw",0.773,Vegetales,,,,Vegetales
+V253,"Vainita, cocido","Green beans, cooked",0.804,Vegetales,,,,Vegetales
+V254,"Zanahoria amarilla, crudo","Yellow carrot, raw",0.913,Vegetales,,,,Vegetales
+V255,"Zanahoria amarilla, cocido","Yellow carrot, cooked",0.583,Vegetales,,,,Vegetales
+V256,"Zuquini, crudo","Zucchini, raw",0.754,Vegetales,,,,Vegetales
+V257,"Achiote en grano, La original","Achiote in grains, La original",0.636,Condimentos,Condiments,,,Vegetales
+V258,"Achiote en pasta, Condimensa","Achiote paste, Condimensa",0.76,Condimentos,Condiments,,,Vegetales
+V259,"Adobo completo para carne, pollo o pescado, La Sazón Maggi","Complete marinade for meat, poultry or fish, La Sazón Maggi",1.203,Condimentos,Condiments,,,Vegetales
+V260,"Ajinomoto, La esencia del Umami","Ajinomoto, The Essence of Umami",0.699,Condimentos,Condiments,,,Vegetales
+V261,"Ajo, condimento, ILE","Garlic, seasoning, ILE",0.843,Condimentos,Condiments,,,Vegetales
+V262,"Aliño completo, ILE","Complete seasoning, ILE",1.096,Condimentos,Condiments,,,Vegetales
+V263,"Caldo de gallina criolla en polvo, Ranchero","Powdered chicken broth, Ranchero",1.431,Condimentos,Condiments,,,Vegetales
+V264,"Caldo de gallina y finas especias doble gusto, Maggi","Chicken broth with fine full-flavored spices, Maggi",1.495,Condimentos,Condiments,,,Vegetales
+V265,"Caldo de verduras en cubo, Maggi","Vegetable broth cube, Maggi",1.047,Condimentos,Condiments,,,Vegetales
+V266,"Comino molido, La original","Ground cumin, La original",0.827,Condimentos,Condiments,,,Vegetales
+V267,"Complete seasoning powder, SABORA","Complete seasoning powder, SABORA",0.828,Condimentos,Condiments,,,Vegetales
+V268,"Mostaza, Maggi","Mustard, Maggi",1.079,Condimentos,Condiments,,,Vegetales
+V269,"Orégano, Supermaxi","Oregano, Supermaxi",0.197,Condimentos,Condiments,,,Vegetales
+V270,"Sal de mesa, CRIS-SAL","Table salt, CRIS-SAL",0.571,Condimentos,Condiments,,,Vegetales
+V271,"Salsa china de soya, ORIENTAL","Chinese soy sauce, ORIENTAL",1.354,Condimentos,Condiments,,,Vegetales
+V272,"Anís español, La original","Spanish anise, The original",0.484,Especias Dulces,Sweet Spices,,,Vegetales
+V273,"Anís estrellado, Aroma natural","Star anise, Aroma natural",0.595,Especias Dulces,Sweet Spices,,,Vegetales
+V274,"Anís estrellado, Condimesa","Star anise, Condimesa",0.421,Especias Dulces,Sweet Spices,,,Vegetales
+V275,"Canela molida, Aroma natural","Ground cinnamon, Aroma natural",0.457,Especias Dulces,Sweet Spices,,,Vegetales
+V276,"Clavo de olor, El sabor","Clove, The flavor",0.546,Especias Dulces,Sweet Spices,,,Vegetales
+V277,"Pimienta dulce, Aroma natural","Sweet pepper, Aroma natural",0.582,Especias Dulces,Sweet Spices,,,Vegetales
+V278,"Stevia life natural, Whole foods","Stevia life, Whole foods",0.79,Especias Dulces,Sweet Spices,,,Vegetales

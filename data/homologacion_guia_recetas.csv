@@ -1,0 +1,81 @@
+﻿ingredient,ingredient_clean,alimento_homologado,metodo,score_fuzzy,num_recetas,recetas_que_lo_usan
+ajo,ajo,"Ajo, fresco, crudo",P2-Default,,7,Arroz De Cebada Seco Con Lenteja | Caldo De Gallina Criolla | Menestrón De Queso
+cebolla colorada,cebolla colorada,"Cebolla, roja, paiteña, cruda",P2-Default,,5,Arroz De Cebada Seco Con Lenteja | Moro | Panga-Encocao De Pescado
+pimiento verde,pimiento verde,"Pimiento, verde, fresco, crudo",P2-Default,,4,Moro | Panga-Encocao De Pescado | Sango
+plátano verde,platano verde,"Plátano, verde, crudo",P2-Default,,1,Sango
+perejil,perejil,"Perejil, fresco, crudo",P1-Basic,,5,Arroz De Cebada Seco Con Lenteja | Caldo De Gallina Criolla | Panga-Encocao De Pescado
+pescado dorado,pescado dorado,"Dorado, fresco, crudo",P2-Default,,1,Sango
+sal,sal,Sal de mesa,P1-Basic,,11,Arroz De Cebada Seco Con Lenteja | Cariucho Con Huevo | Cuy Asado Con Papas
+coco,coco,"Coco, maduro, pulpa",P2-Default,,2,Panga-Encocao De Pescado | Sango
+achiote,achiote,"Achiote, aceite, Alesol",P2-Default,,5,Arroz De Cebada Seco Con Lenteja | Moro | Panga-Encocao De Pescado
+pescado albacora,pescado albacora,"Atún, blanco, albacora, crudo",P2-Default,,1,Panga-Encocao De Pescado
+comino,comino,"Comino, en polvo",P1-Basic,,3,Caldo De Gallina Criolla | Panga-Encocao De Pescado | Sopa De Cauca De Maíz Con Gallina
+hoja de verde,hoja de verde,,Sin Match,,1,Panga-Encocao De Pescado
+arroz,arroz,"Arroz blanco, grano largo crudo",P2-Default,,3,Caldo De Gallina Criolla | Moro | Panga-Encocao De Pescado
+aceite,aceite,"Aceite, de palma",P1-Basic,,4,Ensalada De Melloco | Moro | Panga-Encocao De Pescado
+fréjol de palo,frejol de palo,"Fréjol de árbol, gandul, grano seco, crudo",P2-Default,,1,Moro
+queso,queso,"Queso, fresco, leche entera",P2-Default,,3,Cariucho Con Queso | Habas Y Mellocos Con Queso | Moro
+cebolla,cebolla,"Cebolla, blanca, larga, cruda",P3-Fuzzy,100.0,2,Caldo De Gallina Criolla | Sopa De Cauca De Maíz Con Gallina
+pimiento,pimiento,"Pimiento, verde, fresco, crudo",P2-Default,,2,Caldo De Gallina Criolla | Menestrón De Queso
+gallina,gallina,"Pollo, pierna, con piel, cruda",P2-Default,,2,Caldo De Gallina Criolla | Sopa De Cauca De Maíz Con Gallina
+yuca,yuca,"Yuca, mandioca, raíz",P2-Default,,1,Caldo De Gallina Criolla
+cebolla perla,cebolla perla,"Cebolla, blanca, perla",P3-Fuzzy,100.0,1,Caldo De Gallina Criolla
+fréjol canario,frejol canario,"Fréjol, canario, tierno, fresco",P3-Fuzzy,100.0,1,Menestrón De Queso
+fideo,fideo,"Pasta, fideo de arroz, cocido",P3-Fuzzy,100.0,1,Menestrón De Queso
+zanahoria amarilla,zanahoria amarilla,"Zanahoria, blanca, cruda",P3-Fuzzy,82.23,1,Menestrón De Queso
+papa,papa,"Papa, con cascara, cruda",P2-Default,,6,Cariucho Con Huevo | Colada De Machica Con Cuy | Cuy Asado Con Papas
+quesillo sin sal,quesillo sin sal,"Queso, tipo cuajada, fresco, tierno",P2-Default,,1,Menestrón De Queso
+leche entera,leche entera,"Leche, de vaca, fluida, entera 3.25% grasa",P2-Default,,2,Menestrón De Queso | Morocho
+albahaca,albahaca,"Albahaca, fresca, cruda",P1-Basic,,1,Menestrón De Queso
+habas tiernas,habas tiernas,"Haba, grano verde, tierna",P2-Default,,2,Cariucho Con Huevo | Habas Y Mellocos Con Queso
+mellocos,mellocos,"Olluco, melloco, con cáscara",P2-Default,,4,Cariucho Con Huevo | Cariucho Con Queso | Ensalada De Melloco
+huevo,huevo,"Huevo de gallina, entero, crudo",P2-Default,,3,Cariucho Con Huevo | Jugo De Quinua | Tortillas De Quinua
+cauca,cauca,"Harina de cauca, de maíz blanco pilado, enriquecida",P3-Fuzzy,89.17,1,Sopa De Cauca De Maíz Con Gallina
+arveja,arveja,"Arveja, grano tierno, cruda",P2-Default,,2,Sopa De Cauca De Choclo Con Cuy | Sopa De Cauca De Maíz Con Gallina
+zanahoria,zanahoria,"Zanahoria, blanca, cruda",P2-Default,,4,Colada De Machica Con Cuy | Sopa De Cauca De Choclo Con Cuy | Sopa De Cauca De Maíz Con Gallina
+cilantro,cilantro,"Culantro, cilantro, fresco, crudo",P1-Basic,,1,Sopa De Cauca De Maíz Con Gallina
+apio,apio,"Apio, tallos, crudo",P3-Fuzzy,100.0,3,Colada De Arveja Con Carne De Borrego Y Berro | Sopa De Cauca De Maíz Con Gallina | Tortillas De Quinua
+choclos,choclos,"Choclo,elote, mazorca, blanco, fresco, crudo",P2-Default,,1,Sopa De Cauca De Choclo Con Cuy
+cuy,cuy,"Cuy, cobayo, carne, cruda",P2-Default,,3,Colada De Machica Con Cuy | Cuy Asado Con Papas | Sopa De Cauca De Choclo Con Cuy
+cebollín,cebollin,"Cebollin, fresco, crudo",P3-Fuzzy,100.0,3,Colada De Machica Con Cuy | Cuy Asado Con Papas | Sopa De Cauca De Choclo Con Cuy
+nabo,nabo,"Nabo, raíz, crudo",P2-Default,,1,Sopa De Cauca De Choclo Con Cuy
+"ajo, comino, zanahoria y pimiento",ajo comino zanahoria y pimiento,,Sin Match,,1,Sopa De Cauca De Choclo Con Cuy
+dulce de cabuya,dulce de cabuya,"Aguamiel, de agave, fresca",P2-Default,,1,Chawarmishki Con Cebada
+cebada en grano,cebada en grano,"Cebada, perlada, grano entero",P3-Fuzzy,100.0,1,Chawarmishki Con Cebada
+habas,habas,"Haba seca, crudo",P2-Default,,2,Cariucho Con Queso | Colada De Machica Con Cuy
+machica,machica,"Harina de cebada, machica",P3-Fuzzy,100.0,3,Chapo | Colada De Machica Con Cuy | Jugo De Quinua
+manteca de borrego,manteca de borrego,Manteca de cerdo,P3-Fuzzy,83.48,1,Colada De Machica Con Cuy
+col,col,"Col, repollo, blanco, común, cruda",P2-Default,,1,Colada De Machica Con Cuy
+manteca,manteca,Manteca de cerdo,P3-Fuzzy,100.0,1,Cuy Asado Con Papas
+agua,agua,Agua potable,P1-Basic,,5,Chapo | Colada De Arroz De Cebada Con Leche | Colada De Cauca De Maiz Con Leche
+quinua,quinua,"Quinua, cocida",P3-Fuzzy,100.0,3,Dulce De Quinua | Jugo De Quinua | Tortillas De Quinua
+canela,canela,"Canela, en polvo",P1-Basic,,4,Colada De Arroz De Cebada Con Leche | Colada De Cauca De Maiz Con Leche | Dulce De Quinua
+panela,panela,"Panela, raspadura, regular",P1-Basic,,4,Chapo | Dulce De Arroz De Cebada Con Naranjilla | Dulce De Quinua
+leche,leche,"Leche, de vaca, fluida, entera 3.25% grasa",P2-Default,,3,Colada De Arroz De Cebada Con Leche | Colada De Cauca De Maiz Con Leche | Dulce De Quinua
+cauca de maíz,cauca de maiz,"Harina de cauca, de maíz blanco pilado, enriquecida",P3-Fuzzy,92.55,1,Colada De Cauca De Maiz Con Leche
+panela negra,panela negra,"Panela, raspadura, regular",P3-Fuzzy,80.16,1,Colada De Cauca De Maiz Con Leche
+hojas de cedrón,hojas de cedron,,Sin Match,,1,Chapo
+arroz de cebada,arroz de cebada,"Cebada, arroz de cebada, cruda",P3-Fuzzy,100.0,3,Arroz De Cebada Seco Con Lenteja | Colada De Arroz De Cebada Con Leche | Dulce De Arroz De Cebada Con Naranjilla
+naranjillas,naranjillas,"Naranjilla común, pelada, cruda",P2-Default,,1,Dulce De Arroz De Cebada Con Naranjilla
+harina de arveja,harina de arveja,Harina de arveja seca,P3-Fuzzy,200.0,1,Colada De Arveja Con Carne De Borrego Y Berro
+carne de borrego,carne de borrego,"Borrego, pierna, sin hueso, crudo",P2-Default,,1,Colada De Arveja Con Carne De Borrego Y Berro
+berro,berro,"Berro, fresco, crudo",P3-Fuzzy,100.0,1,Colada De Arveja Con Carne De Borrego Y Berro
+papa amarilla,papa amarilla,"Papa, amarilla, tipo chaucha, sin cáscara",P3-Fuzzy,100.0,1,Cariucho Con Queso
+cebollas paiteña,cebollas paitena,"Cebolla, roja, paiteña, cruda",P2-Default,,1,Ensalada De Melloco
+limones sutil,limones sutil,"Limón, sin cáscara, fresco",P2-Default,,1,Ensalada De Melloco
+tomates riñones,tomates rinones,"Tomate, rojo, riñon, crudo, promedio",P2-Default,,1,Ensalada De Melloco
+hoja de tipo,hoja de tipo,,Sin Match,,1,Colada De Arroz De Cebada Con Leche
+miel de abeja,miel de abeja,"Miel de abeja, class 1, Bachita",P3-Fuzzy,100.0,1,Jugo De Quinua
+cocoa,cocoa,"Chocolate en polvo, Cocoa",P3-Fuzzy,100.0,1,Jugo De Quinua
+harina de maíz,harina de maiz,"Harina de maíz, promedio, Maizabrosa",P2-Default,,2,Jugo De Quinua | Tortillas De Quinua
+hoja de arrayan,hoja de arrayan,,Sin Match,,1,Jugo De Quinua
+harina de trigo,harina de trigo,"Harina de trigo, refinada, fortificada",P2-Default,,1,Tortillas De Quinua
+manteca de chancho,manteca de chancho,Manteca de cerdo,P3-Fuzzy,84.55,2,Arroz De Cebada Seco Con Lenteja | Sopa De Harina De Haba
+quesillo,quesillo,"Queso, tipo cuajada, fresco, tierno",P2-Default,,1,Sopa De Harina De Haba
+harina de haba,harina de haba,Harina de haba seca,P3-Fuzzy,200.0,1,Sopa De Harina De Haba
+lenteja,lenteja,"Lenteja, grano seco, crudo",P2-Default,,1,Arroz De Cebada Seco Con Lenteja
+aceite de girasol,aceite de girasol,"Aceite, de girasol",P3-Fuzzy,200.0,1,Arroz De Cebada Seco Con Lenteja
+morocho,morocho,"Maíz blanco, grano pilado o trillado, morocho, crudo",P3-Fuzzy,85.19,1,Morocho
+anís estrellado,anis estrellado,,Sin Match,,1,Morocho
+ishpingo,ishpingo,,Sin Match,,1,Morocho
+clavo de olor,clavo de olor,"Clavo de olor, entero",P1-Basic,,1,Morocho

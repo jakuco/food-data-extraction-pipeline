@@ -1,0 +1,258 @@
+categoria,subcategoria,nombre,medida_comun,peso_g,energia_kcal,proteina_g,grasa_g,carbohidrato_g
+Alimentos feculentos,Cereales,Amaranto cocido,2/3 taza,135.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Amaranto crudo,1/4 taza,42.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Arroz blanco cocido promedio,1/2 taza,88.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Arroz integral cocido promedio,1/2 taza,88.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Avena cruda (hojuelas),3 cucharadas,38.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Avena molida quaker cruda,4 cucharadas,35.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Canguil reventado,2 tazas,24.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Cebada perlada cruda,3 cucharadas,30.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Cereal desayuno arroz crocante/trigo/ maíz,1/2 taza,30.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Cereal desayuno con frutas secas y nueces,1/2 taza,30.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Cereal desayuno con pasas,1/2 taza,30.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Cereal desayuno promedio bajos en azúcar,1/2 taza,30.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Empañadas de morocho,2 unidades,45.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Fideo de arroz (cocido),1/2 taza,100.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Fideo/spaghetti de trigo entero (cocido),1/2 taza,100.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Galletas de sal tipo saltinas,4 unidades,32.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Harina de cebada/ máchica,3 cucharadas,32.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Harina de maíz crudo Harina de quinua cruda,3 cucharadas 4 cucharadas,32.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Maicena,4 cucharadas,25.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Maíz tostado o chulpi,1/4 taza,48.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Morocho con leche,2/3 taza,163.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Mote cocido,1/2 taza,96.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Pan blanco industrial tipo supan,2 rebanadas,40.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Pan de centeno,1 unidad,45.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Pan de trigo,1 unidad,45.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Pan integral de trigo,1 unidad o 2 rebanadas,45.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Pan para hamburguesa o hot dog regular,1 unidad,50.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Pan pita blanco,1 unidad,45.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Pan pita integral,1 unidad,45.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Quinua cocida,1/2 taza,135.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Quinua cruda,4 cucharadas,42.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Tortilla de maíz amarillo,2 unidades,50.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,Cereales,Tortilla de maíz y trigo,2 unidades,50.0,120.0,3.2,1.3,23.8
+Alimentos feculentos,"Tubérculos, raíces feculentas y plátano",Camote cocido,1/2 taza,100.0,64.0,0.1,0.2,16.3
+Alimentos feculentos,"Tubérculos, raíces feculentas y plátano",Fruta de pan pulpa cocida,1/2 taza,75.0,64.0,0.1,0.2,16.3
+Alimentos feculentos,"Tubérculos, raíces feculentas y plátano",Harina de plátano cruda,3 cucharadas,30.0,64.0,0.1,0.2,16.3
+Alimentos feculentos,"Tubérculos, raíces feculentas y plátano",Malanga cocida,1/2 taza,75.0,64.0,0.1,0.2,16.3
+Alimentos feculentos,"Tubérculos, raíces feculentas y plátano",Melloco cocido,1/2 taza,100.0,64.0,0.1,0.2,16.3
+Alimentos feculentos,"Tubérculos, raíces feculentas y plátano",Oca cocido,1/2 taza,100.0,64.0,0.1,0.2,16.3
+Alimentos feculentos,"Tubérculos, raíces feculentas y plátano",Papa amarilla cocida,1/2 taza,100.0,64.0,0.1,0.2,16.3
+Alimentos feculentos,"Tubérculos, raíces feculentas y plátano",Papa promedio cocida,1/2 taza,100.0,64.0,0.1,0.2,16.3
+Alimentos feculentos,"Tubérculos, raíces feculentas y plátano",Plátano verde cocido,1/2 unidad mediana,75.0,64.0,0.1,0.2,16.3
+Alimentos feculentos,"Tubérculos, raíces feculentas y plátano",Yuca blanca hervida,1/2 taza,60.0,64.0,0.1,0.2,16.3
+Alimentos feculentos,"Tubérculos, raíces feculentas y plátano",Zanahoria blanca cocida sin sal,1/2 taza,100.0,64.0,0.1,0.2,16.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Alcachofa cocida sin sal,,40.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Arveja tierna cocida,,25.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Choclo amarillo cocido (en mazorca),,20.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Choclo blanco cocido,,25.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Haba tierna cocida,,30.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Lenteja germinada (cruda o cocida),,20.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Maíz dulce (enlatado),,30.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Remolacha cocida,,60.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Vainitas cocidas sin sal,,60.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Zanahoria cocida sin sal,,50.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Zanahoria cruda rallada,,50.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Zapallo cocido,,50.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con aporte moderado de energía,Zapallo crudo rallado,,50.0,22.0,0.9,0.1,4.3
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Acelga cruda,,75.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Acelga cocida sin sal,,75.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Apio (tallos y hojas corte fino juliana),,100.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Berro,,100.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Brócoli cocido sin sal,,50.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Cebolla paiteña,,40.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Cebolla perla,,40.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Champiñones (promedio),za,50.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Col blanca cocida sin sal,,75.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Col blanca cruda,,75.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Col de bruselas cocida sin sal,1/4 taza,45.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Col morada cocida sin sal,1/2 taza,50.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Col morada cruda,3/4 taza,50.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Coliflor cocido sin sal,3/4 taza,75.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Espárrago cocido,4 unidades,75.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Espinaca,1 taza,75.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Espinaca cocida sin sal,3/4 taza,75.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Lechuga,1 taza,100.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Lechuga crespa,1 taza,100.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Nabo cocido sin sal,1/3 taza,75.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Palmito (enlatado),1 unidad,50.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Pepinillo,1/2 unidad,100.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Perejil,1/2 taza,45.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Pimiento rojo,1/2 unidad,50.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Pimiento verde,1 unidad,75.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Rábano,1 taza,75.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Rúcula,3/4 taza,75.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Sambo cocido sin sal,1 taza,100.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Tomate riñon,1 unidad pequeña,100.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Zuquini,1/2 unidad,100.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Zuquini cocido sin sal,1/2 unidad,100.0,16.0,0.4,0.2,3.2
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Carambola,2 unidades,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Capulí,1/2 taza,50.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Cereza,1 taza,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Chirimoya,1/4 taza,50.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Chontaduro pijuayo (pulpa cocida),2 cucharadas,30.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Claudia amarilla,4 unidades,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Claudia roja,4 unidades,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Coco (agua),1 vaso de 7 onzas,200.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Durazno promedio,2 unidades medianas,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Frutilla,5-6 frutillas medianas,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Granadilla,1 unidad mediana,50.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Grosella,1 taza,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Guaba machetona,1 vaina mediana,75.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Guanábana,1/2 taza,75.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Guayaba,1/3 taza,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Higos,6 unidades,60.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Kiwi,2 unidades medianas,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Lima,1 unidad,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Limón jugo,1/3 taza de jugo,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Mamey colorado,1/4 taza,50.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Mandarina,2 unidades medianas,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Mango,3/4 taza o 1 unidad de chupar,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Manzana,1 unidad mediana,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Maracuyá,2 unidades medianas,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Melón,1 taza,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Mora,3/4 taza,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Naranja,1 unidad mediana,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Naranjilla (pulpa),4 unidades,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Níspero,2 unidades,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Papaya,1 taza,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Pepino dulce,1 unidad,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Pera,1 unidad mediana,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Piña,3/4 taza,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Plátano seda,1/2 unidad,60.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Pomarrosa,2 unidades,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Sandía,1/2 taza,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Tamarindo,1 cucharada,20.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Tomate de árbol,1 unidad mediana,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Toronja,1 unidad,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Tuna,3 unidades medianas,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Uva negra/rosada,3/4 taza o 10 unidades medianas,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Uva verde,3/4 taza o 10 unidades,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Uvilla,3/4 taza,100.0,43.0,0.8,0.3,10.5
+Verduras y hortalizas,Vegetales con bajo aporte de energía,Zapote,1 unidad mediana,100.0,43.0,0.8,0.3,10.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Almeja cocida,2 cucharadas,30.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Ancas o patas de ranas,2 unidades medianas,38.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Atún enlatado en aceite,1/2 lata personal,26.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Atún enlatado en agua (drenado),1/2 lata personal,26.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Calamar cocido,1/4 taza,48.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Camarón cola cocido,3 unidades medianas,38.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Carne de conejo promedio cocida,1 filete muy pequeño,25.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Carne de cuy promedio cocido,1/4 unidad mediana,38.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Corazón de res cocido,1/4 taza,25.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Hígado de pollo cocido,1/4 taza,30.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo","Langostino, especies mezcladas, cocido e",1 unidad mediana,30.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Molleja de pollo cocida,1/4 taza,26.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Ostras cocidas en calor húmedo,1/3 taza,45.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo","Pato entero, carne sin piel (horno)",1 presa o filete muy pequeño,30.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Pavo asado en horno,1 filete muy pequeño,28.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Pechuga de pollo sin piel promedio (cocida o al horno),1 filete pequeño,26.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo","Pescados de carnes blancas promedio (pargo, merluza, trucha, corvina, etc.)",1 filete mediano,30.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Presa de pollo sin piel promedio (cocida o al horno),"1 presa pequeña (pierna, cadera, pechuga)",28.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Pulpo promedio,1/4 taza,45.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Riñón de res cocido,1/4 taza,30.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Sardinas enlatadas en aceite,1/4 lata pequeña,30.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos","Carnes magras, pescados, mariscos y huevo",Sardinas enlatadas en salsa de tomate,1 sardina,30.0,48.0,7.3,1.5,0.5
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,"Alas de pollo, carne y piel asada en horno",1 ala,30.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Carne de cordero cocida promedio,1/2 filete pequeño o 2 trozos,30.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Costilla de res promedio,2 costillas cortas,30.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Filete de cerdo promedio cocida,1/2 filete pequeño,30.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Filete de res cocido promedio,1/2 filete pequeño o 2 trozos,30.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Gusano chontacuro,4 unidades,48.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Huevo de codorniz,5 unidades,58.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Huevos de gallina,1 unidades medianas,55.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Lengua de res cocida,1/4 taza,30.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Lomo ahumado de cerdo,1/2 unidad,38.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Longaniza,6 ruedas,60.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Mortadela de res y cerdo,"2,5 rebanadas",43.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Queso Edam,1 onza o 2 láminas,30.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Queso fresco,1 tajada de (4cm*3cm*1cm),44.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Queso gouda,1 onza o 2 láminas,30.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Queso mozzarella,1 onza o 2 láminas,30.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Queso parmesano rallado,2 cucharadas,20.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Queso provolone,1 onza o 2 láminas,30.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Queso ricota,2 onzas o 3 cucharadas,60.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Queso suizo,1 onza o 2 láminas,30.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Queso suizo pasteurizado,1 onzao 2 láminas,30.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Carnes poco grasas y huevo,Yema de huevo,5 unidades,50.0,108.0,7.5,8.3,0.4
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Leguminosas secas cocidas,Chocho cocido sin sal,1/4 taza,45.0,110.0,7.2,1.2,17.8
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Leguminosas secas cocidas,Haba cocida sin sal,2/3 taza,100.0,110.0,7.2,1.2,17.8
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Leguminosas secas cocidas,Menestra de fréjol blanco cocido sin sal,1/3 taza,80.0,110.0,7.2,1.2,17.8
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Leguminosas secas cocidas,Menestra de fréjol negro cocido sin sal,1/3 taza,80.0,110.0,7.2,1.2,17.8
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Leguminosas secas cocidas,Menestra de fréjol rojo cocido sin sal,1/3 taza,80.0,110.0,7.2,1.2,17.8
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Leguminosas secas cocidas,Menestra de fréjol rosado cocido sin sal,1/3 taza,80.0,110.0,7.2,1.2,17.8
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Leguminosas secas cocidas,Menestra de garbanzo cocido sin sal,1/3 taza,80.0,110.0,7.2,1.2,17.8
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Leguminosas secas cocidas,Menestra de lenteja cocida sin sal,1/3 taza,80.0,110.0,7.2,1.2,17.8
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Lácteos bajos en grasa,Leche descremada pasteurizada,1 taza,240.0,75.0,7.2,2.6,5.6
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Lácteos bajos en grasa,Leche en polvo descremada,3 cucharadas,20.0,75.0,7.2,2.6,5.6
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Lácteos bajos en grasa,Queso cottage,2 onzas o 5 cucharadas,60.0,75.0,7.2,2.6,5.6
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Lácteos con grasa,Leche de cabra hervida,1 vaso de 7 onzas,210.0,148.0,8.0,8.0,11.1
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Lácteos con grasa,Leche en polvo entera,4 cucharadas,27.0,148.0,8.0,8.0,11.1
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Lácteos con grasa,Leche entera pasteurizada/hervida,1 taza,245.0,148.0,8.0,8.0,11.1
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Lácteos con grasa,Leche evaporada,1/2 taza,120.0,148.0,8.0,8.0,11.1
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Lácteos con grasa,Leche semidescremada pasteurizada,1 taza,240.0,148.0,8.0,8.0,11.1
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Lácteos con grasa,Yogurt natural sin azúcar,1 taza,245.0,148.0,8.0,8.0,11.1
+"Carnes, aves, pescados y mariscos, huevos, leguminosas secas y lácteos",Lácteos con grasa,Yogurt saborizado light,1 taza,245.0,148.0,8.0,8.0,11.1
+Grasas,Grasas de origen animal,Crema agria,1 cucharada,15.0,51.0,0.8,5.2,0.2
+Grasas,Grasas de origen animal,Crema de leche,1 cucharada,15.0,51.0,0.8,5.2,0.2
+Grasas,Grasas de origen animal,Manteca de cerdo,1 cucharadita,5.0,51.0,0.8,5.2,0.2
+Grasas,Grasas de origen animal,Mantequilla con sal,2 cucharaditas,7.0,51.0,0.8,5.2,0.2
+Grasas,Grasas de origen animal,Pepperoni,4 rodajas,10.0,51.0,0.8,5.2,0.2
+Grasas,Grasas de origen animal,Queso crema,1 cucharada,15.0,51.0,0.8,5.2,0.2
+Grasas,Grasas de origen animal,Tocino,1 lonja pequeña,12.0,51.0,0.8,5.2,0.2
+Grasas,Oleaginosas y frutos oleosos,Ajonjolí,1 cucharada,10.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Aceitunas,8 unidades medianas,60.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Aguacate (promedio),1/4 unidad mediana,45.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Almendra,1 cucharada,12.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Avellana,4 unidades,12.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Chía,5 cucharadas,20.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Coco deshidratado,1 cucharada,10.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Linaza,2 cucharadas,10.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Macadamia,3 unidades,7.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Maní tostado con aceite y sal,1 cucharada,12.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Mantequilla de maní con sal,1 cucharada,10.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Nuez,3 mitades,12.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Pistacho,4 cucharaditas,15.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Semillas de girasol,2 cucharadas,10.0,62.0,1.7,5.5,2.6
+Grasas,Oleaginosas y frutos oleosos,Seillas de sambo,2 cucharadas,10.0,62.0,1.7,5.5,2.6
+Grasas,Aceites y mantecas vegetales,Aceite de aguacate,1 cucharadita,5.0,45.0,0.0,5.1,0.0
+Grasas,Aceites y mantecas vegetales,Aceite de ajonjolí,1 cucharadita,5.0,45.0,0.0,5.1,0.0
+Grasas,Aceites y mantecas vegetales,Aceite de canola,1 cucharadita,5.0,45.0,0.0,5.1,0.0
+Grasas,Aceites y mantecas vegetales,Aceite de girasol,1 cucharadita,5.0,45.0,0.0,5.1,0.0
+Grasas,Aceites y mantecas vegetales,Aceite de maíz,1 cucharadita,5.0,45.0,0.0,5.1,0.0
+Grasas,Aceites y mantecas vegetales,Aceite de oliva,1 cucharadita,5.0,45.0,0.0,5.1,0.0
+Grasas,Aceites y mantecas vegetales,Aceite de palma,1 cucharadita,5.0,45.0,0.0,5.1,0.0
+Grasas,Aceites y mantecas vegetales,Aceite de soya,1 cucharadita,5.0,45.0,0.0,5.1,0.0
+Grasas,Aceites y mantecas vegetales,Margarina,2 cucharaditas,7.0,45.0,0.0,5.1,0.0
+Grasas,Aceites y mantecas vegetales,Mayonesa,2 cucharaditas,7.0,45.0,0.0,5.1,0.0
+Grasas,Aceites y mantecas vegetales,Mayonesa light,4 cucharaditas,15.0,45.0,0.0,5.1,0.0
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Azúcar blanca,,15.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Azúcar morena,,15.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Bebida de malta,,210.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Coctel de frutas en conserva,,60.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Dulce de leche,,15.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Duraznos en almíbar,,60.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Gelatina en polvo,,18.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Gelatina preparada,,120.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Higos con miel (conserva),,60.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Melaza,,20.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Merengue/suspiro,,25.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Mermelada,,20.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Miel de abeja,,20.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Néctar de frutas promedio,,125.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Panela,,15.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Piña en almíbar (conserva),,80.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Té helado,,180.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,"Azúcares, dulces en almíbar y bebidas dulces",Té helado en polvo,,15.0,62.0,0.3,0.1,15.4
+Azúcares y dulces,Dulces de pastelería y bollería,Caramelo blando de leche/ gomita,,20.0,,,,
+Azúcares y dulces,Dulces de pastelería y bollería,Chocolate en barra,,25.0,,,,
+Azúcares y dulces,Dulces de pastelería y bollería,Cocoa en polvo,,18.0,,,,
+Azúcares y dulces,Dulces de pastelería y bollería,Flan,,80.0,,,,
+Azúcares y dulces,Dulces de pastelería y bollería,Galleta waffer,,25.0,,,,
+Azúcares y dulces,Dulces de pastelería y bollería,Galletas dulces,,25.0,,,,
+Azúcares y dulces,Dulces de pastelería y bollería,Helado de vainilla,,75.0,,,,
+Azúcares y dulces,Dulces de pastelería y bollería,Leche con chocolate,,150.0,,,,
+Azúcares y dulces,Dulces de pastelería y bollería,Mousse de chocolate,,85.0,,,,
+Azúcares y dulces,Dulces de pastelería y bollería,Orejas,ad,25.0,,,,
+Azúcares y dulces,Dulces de pastelería y bollería,Pie de manzana promedio,,45.0,,,,
+Azúcares y dulces,Dulces de pastelería y bollería,Rollos de canela tipo (pan dulce),,25.0,,,,

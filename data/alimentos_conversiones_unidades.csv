@@ -1,0 +1,22 @@
+alimento,unidad,gramos_por_unidad,Fuente
+"Atún, blanco, albacora, crudo",unidad,300,
+"Cebolla, roja, paiteña, cruda",unidad,100,"USDA - 790577, 2020"
+"Coco, maduro, pulpa",unidad,500,
+"Dorado, fresco, crudo",unidad,600,
+"Huevo de gallina, clara, cruda",unidad,30,
+"Pimiento, verde, fresco, crudo",unidad,119,"USDA - 170427, 2019"
+"Plátano, verde, crudo",unidad,267,"USDA - 168215, 2019"
+"Queso, fresco, leche entera",unidad,500,"GABAS, 2018"
+"Huevo de gallina, entero, crudo",unidad,50.3,"USDA - 748967, 2019"
+"Zanahoria, blanca, cruda",unidad,60,"USDA - 2709660, 2024"
+"Cebollin, fresco, crudo",unidad,15,"USDA - 170005, 2019"
+"Naranjilla común, pelada, cruda",unidad,82.73,"Instituto Nacional de Estadística y Censos (INEC), 'Ficha técnica de agricultura: Naranjillas frescas variedad INIAP palora,' *Sistema Integrado de Consultas de Clasificaciones y Nomenclaturas*. Ecuador, 2013. [En línea]. Disponible en: https://aplicaciones2.ecuadorencifras.gob.ec/SIN/co_agricola.php?id=01319.04.07. [Accedido: May. 1, 2026]."
+"Limón, sin cáscara, fresco",unidad,58,"USDA - 167746, 2019"
+"Tomate, rojo, riñon, crudo, promedio",unidad,123,"USDA - 170457, 2019"
+"Cuy, cobayo, carne, cruda",unidad,350.87," Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO), Mejorando la nutrición a través de huertos y granjas familiares: manual de capacitación para trabajadores de campo en América Latina y el Caribe, Hoja de información 10: Cría de cuyes. Roma, Italia: FAO, 2000. [En línea]. Disponible en: https://www.fao.org/4/v5290s/v5290s21.htm. [Accedido: May. 1, 2026]."
+"Choclo,elote, mazorca, blanco, fresco, crudo",unidad,143,"USDA - 168538, 2019"
+"Col, repollo, blanco, común, cruda",unidad,908,"USDA - 169975, 2019"
+"Panela, raspadura, regular",unidad,434.86,"AGI 201 CAPITULO II MARCO TEORICO, probable tesis de grado, Universidad Técnica del Norte, Ibarra, Ecuador, 2007, p. 22."
+"Ajo, fresco, crudo",unidad,3,"USDA - 169230, 2019"
+"Pollo, pierna, con piel, cruda",unidad,800,
+
