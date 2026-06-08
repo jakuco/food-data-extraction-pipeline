@@ -1,0 +1,28 @@
+# Dependencias del pipeline de extracción y homologación de datos alimentarios
+#
+# Instalación:   pip install -r requirements.txt
+#
+# El pipeline tabular (extracción con pdfplumber + homologación con
+# RapidFuzz) no necesita clave de API. Las claves de Groq solo se
+# usan en la extracción semántica de recetarios (pipeline/cookbooks/).
+
+pandas==3.0.0
+numpy==2.4.2
+openpyxl==3.1.5
+pdfplumber==0.11.9
+pdfminer.six==20251230
+rapidfuzz==3.14.3
+matplotlib==3.10.8
+requests==2.33.1
+python-dotenv==1.2.2
+# scipy  (opcional / no usado por el pipeline principal)
+# tqdm  (opcional / no usado por el pipeline principal)
+pytesseract==0.3.13
+Pillow==12.1.0
+# PyMuPDF  (opcional / no usado por el pipeline principal)
+lxml==6.0.2
+# beautifulsoup4  (opcional / no usado por el pipeline principal)
+python-dateutil==2.9.0.post0
+# scikit-learn  (opcional / no usado por el pipeline principal)
+# openai  (opcional / no usado por el pipeline principal)
+groq==1.1.1
