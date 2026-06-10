@@ -144,7 +144,7 @@ Sodium does not receive the factor, by design: cooking neither removes nor
 adds sodium. The Δ of exactly 0.0 pp is therefore a correctness check on the
 implementation, not a coincidence.
 
-![Validación nutricional](../graficos/g6_mape_cruco_cocido.png)
+![Validación nutricional](../graficos/g6_mape_crudo_cocido.png)
 
 ### Known limitations, stated openly
 

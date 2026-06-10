@@ -105,7 +105,7 @@ for the raw scenario and for the cooked scenario (uniform retention factor
 | Carbohydrates (g) | 82.7 % | **60.8 %** | +21.9 pp | 27.71 | 20.06 | 36.70 | 26.16 |
 | Sodium (mg) | 225.3 % | 225.2 % | +0.0 pp | 310.13 | 310.13 | 527.04 | 527.04 |
 
-![Validación nutricional](graficos/g6_mape_cruco_cocido.png)
+![Validación nutricional](graficos/g6_mape_crudo_cocido.png)
 
 The error is **structural, not algorithmic**: every value in the USFQ table is
 expressed for the raw food, while the MSP recipes are cooked. The cooking
