@@ -37,9 +37,9 @@
         "max_percent_error": 624.45
       },
       "na_mg": {
-        "mean_percent_error": 543.61,
-        "std_percent_error": 1729.37,
-        "min_percent_error": 5.69,
+        "mean_percent_error": 527.33,
+        "std_percent_error": 1729.1,
+        "min_percent_error": 8.62,
         "max_percent_error": 8750.33
       }
     }
@@ -54,14 +54,14 @@
         "protein_g": 22.01,
         "fat_g": 17.42,
         "cho_g": 56.02,
-        "na_mg": 1260.9
+        "na_mg": 101.1
       },
       "predicted_nutrition_cocido": {
         "energy_kcal": 375.12,
         "protein_g": 17.6,
         "fat_g": 13.94,
         "cho_g": 44.82,
-        "na_mg": 1260.9
+        "na_mg": 101.1
       },
       "predicted_nutrition_lb": null,
       "ground_truth": {
@@ -76,14 +76,14 @@
         "protein_g": 6.667474551623844,
         "fat_g": 48.119267421083975,
         "cho_g": 30.283798449612387,
-        "na_mg": 95.18550051599587
+        "na_mg": 84.3501031991744
       },
       "errors_cocido": {
         "energy_kcal": 32.62,
         "protein_g": 14.69,
         "fat_g": 58.49,
         "cho_g": 4.23,
-        "na_mg": 95.19
+        "na_mg": 84.35
       },
       "errors_lb": null,
       "ingredients_breakdown": [
@@ -189,7 +189,7 @@
             "protein_g": 0.0,
             "fat_g": 0.0,
             "cho_g": 0.0,
-            "na_mg": 3483.0
+            "na_mg": 3.6
           }
         },
         {
@@ -239,14 +239,14 @@
         "protein_g": 17.41,
         "fat_g": 49.37,
         "cho_g": 82.38,
-        "na_mg": 348.76
+        "na_mg": 116.8
       },
       "predicted_nutrition_cocido": {
         "energy_kcal": 674.77,
         "protein_g": 13.93,
         "fat_g": 39.49,
         "cho_g": 65.9,
-        "na_mg": 348.76
+        "na_mg": 116.8
       },
       "predicted_nutrition_lb": null,
       "ground_truth": {
@@ -261,14 +261,14 @@
         "protein_g": 1.5695449241540114,
         "fat_g": 60.28162337662339,
         "cho_g": 15.120486305198403,
-        "na_mg": 5.686060606060609
+        "na_mg": 64.60484848484849
       },
       "errors_cocido": {
         "energy_kcal": 6.77,
         "protein_g": 18.73,
         "fat_g": 28.21,
         "cho_g": 7.91,
-        "na_mg": 5.68
+        "na_mg": 64.61
       },
       "errors_lb": null,
       "ingredients_breakdown": [
@@ -389,7 +389,7 @@
             "protein_g": 0.0,
             "fat_g": 0.0,
             "cho_g": 0.0,
-            "na_mg": 1161.0
+            "na_mg": 1.2
           }
         },
         {
@@ -469,14 +469,14 @@
         "protein_g": 36.42,
         "fat_g": 17.27,
         "cho_g": 134.24,
-        "na_mg": 1180.25
+        "na_mg": 20.45
       },
       "predicted_nutrition_cocido": {
         "energy_kcal": 670.46,
         "protein_g": 29.13,
         "fat_g": 13.82,
         "cho_g": 107.4,
-        "na_mg": 1180.25
+        "na_mg": 20.45
       },
       "predicted_nutrition_lb": null,
       "ground_truth": {
@@ -491,14 +491,14 @@
         "protein_g": 60.42734360088103,
         "fat_g": 83.9238383596024,
         "cho_g": 57.93397156580391,
-        "na_mg": 81.85625058089369
+        "na_mg": 96.84945049768875
       },
       "errors_cocido": {
         "energy_kcal": 30.11,
         "protein_g": 28.33,
         "fat_g": 47.18,
         "cho_g": 26.35,
-        "na_mg": 81.86
+        "na_mg": 96.85
       },
       "errors_lb": null,
       "ingredients_breakdown": [
@@ -619,7 +619,7 @@
             "protein_g": 0.0,
             "fat_g": 0.0,
             "cho_g": 0.0,
-            "na_mg": 3483.0
+            "na_mg": 3.6
           }
         }
       ],
@@ -809,14 +809,14 @@
         "protein_g": 12.77,
         "fat_g": 4.93,
         "cho_g": 33.41,
-        "na_mg": 1772.1
+        "na_mg": 32.4
       },
       "predicted_nutrition_cocido": {
         "energy_kcal": 183.29,
         "protein_g": 10.22,
         "fat_g": 3.95,
         "cho_g": 26.72,
-        "na_mg": 1772.1
+        "na_mg": 32.4
       },
       "predicted_nutrition_lb": null,
       "ground_truth": {
@@ -831,14 +831,14 @@
         "protein_g": 29.635151515151502,
         "fat_g": 43.540760869565204,
         "cho_g": 38.906190563277256,
-        "na_mg": 29.04872414797553
+        "na_mg": 97.64076026798718
       },
       "errors_cocido": {
         "energy_kcal": 50.46,
         "protein_g": 43.69,
         "fat_g": 54.81,
         "cho_g": 51.13,
-        "na_mg": 29.05
+        "na_mg": 97.64
       },
       "errors_lb": null,
       "ingredients_breakdown": [
@@ -974,7 +974,7 @@
             "protein_g": 0.0,
             "fat_g": 0.0,
             "cho_g": 0.0,
-            "na_mg": 6966.0
+            "na_mg": 7.2
           }
         },
         {
@@ -1340,14 +1340,14 @@
         "protein_g": 25.07,
         "fat_g": 2.53,
         "cho_g": 48.53,
-        "na_mg": 1791.34
+        "na_mg": 51.64
       },
       "predicted_nutrition_cocido": {
         "energy_kcal": 253.75,
         "protein_g": 20.05,
         "fat_g": 2.03,
         "cho_g": 38.82,
-        "na_mg": 1791.34
+        "na_mg": 51.64
       },
       "predicted_nutrition_lb": null,
       "ground_truth": {
@@ -1362,14 +1362,14 @@
         "protein_g": 43.15996558956916,
         "fat_g": 71.20973323863636,
         "cho_g": 27.56807632462688,
-        "na_mg": 699.3472540160643
+        "na_mg": 76.95796686746988
       },
       "errors_cocido": {
         "energy_kcal": 51.54,
         "protein_g": 54.54,
         "fat_g": 76.93,
         "cho_g": 42.06,
-        "na_mg": 699.35
+        "na_mg": 76.96
       },
       "errors_lb": null,
       "ingredients_breakdown": [
@@ -1490,7 +1490,7 @@
             "protein_g": 0.0,
             "fat_g": 0.0,
             "cho_g": 0.0,
-            "na_mg": 6966.0
+            "na_mg": 7.2
           }
         }
       ],
@@ -3124,14 +3124,14 @@
         "protein_g": 1.39,
         "fat_g": 2.55,
         "cho_g": 1.57,
-        "na_mg": 48.62
+        "na_mg": 0.3
       },
       "predicted_nutrition_cocido": {
         "energy_kcal": 27.83,
         "protein_g": 1.11,
         "fat_g": 2.04,
         "cho_g": 1.26,
-        "na_mg": 48.62
+        "na_mg": 0.3
       },
       "predicted_nutrition_lb": null,
       "ground_truth": {
@@ -3146,14 +3146,14 @@
         "protein_g": 89.94264512156543,
         "fat_g": 75.88115881717566,
         "cho_g": 92.98281157698952,
-        "na_mg": 90.57169735848667
+        "na_mg": 99.94209214635606
       },
       "errors_cocido": {
         "energy_kcal": 88.41,
         "protein_g": 91.97,
         "fat_g": 80.68,
         "cho_g": 94.38,
-        "na_mg": 90.57
+        "na_mg": 99.94
       },
       "errors_lb": null,
       "ingredients_breakdown": [
@@ -3259,7 +3259,7 @@
             "protein_g": 0.0,
             "fat_g": 0.0,
             "cho_g": 0.0,
-            "na_mg": 193.5
+            "na_mg": 0.2
           }
         }
       ],
@@ -3279,14 +3279,14 @@
         "protein_g": 30.06,
         "fat_g": 15.13,
         "cho_g": 110.55,
-        "na_mg": 481.0
+        "na_mg": 17.08
       },
       "predicted_nutrition_cocido": {
         "energy_kcal": 558.84,
         "protein_g": 24.04,
         "fat_g": 12.1,
         "cho_g": 88.44,
-        "na_mg": 481.0
+        "na_mg": 17.08
       },
       "predicted_nutrition_lb": null,
       "ground_truth": {
@@ -3301,14 +3301,14 @@
         "protein_g": 92.5387347053171,
         "fat_g": 72.29208207574035,
         "cho_g": 72.67405620313964,
-        "na_mg": 21.39915898450317
+        "na_mg": 95.69026329156256
       },
       "errors_cocido": {
         "energy_kcal": 40.57,
         "protein_g": 54.0,
         "fat_g": 37.81,
         "cho_g": 38.14,
-        "na_mg": 21.4
+        "na_mg": 95.69
       },
       "errors_lb": null,
       "ingredients_breakdown": [
@@ -3384,7 +3384,7 @@
             "protein_g": 0.0,
             "fat_g": 0.0,
             "cho_g": 0.0,
-            "na_mg": 2322.0
+            "na_mg": 2.4
           }
         },
         {
