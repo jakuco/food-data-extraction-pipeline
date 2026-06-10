@@ -1284,8 +1284,10 @@ for ing_orig in set(df_recetas["ingredient"].dropna().tolist()):
             if variante:
                 mapa_robusto[variante] = hom
 
+# Se ordenan las claves para que el fichero sea idéntico entre ejecuciones
+# (el orden de inserción depende del recorrido de las colecciones de origen).
 with open(DATA_DIR / "mapa_ingredient_homologado.json", "w", encoding="utf-8") as f:
-    json.dump(mapa_robusto, f, ensure_ascii=False, indent=2)
+    json.dump(dict(sorted(mapa_robusto.items())), f, ensure_ascii=False, indent=2)
 
 # ── [FIX-3] Enriquecer JSON de recetas directamente ──────────────────────
 recetas_enriquecidas = []

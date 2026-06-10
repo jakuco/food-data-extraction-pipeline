@@ -27,8 +27,8 @@ PATRONES = [
     (r"-----BEGIN [A-Z ]*PRIVATE KEY-----", "clave privada"),
     (r"/home/[a-z]+/", "ruta absoluta personal"),
     (r"\b192\.168\.\d{1,3}\.\d{1,3}\b", "IP privada"),
-    (r"@ucuenca\.edu\.ec", "email institucional"),
-    (r"@gmail\.com", "email personal"),
+    (r"[A-Za-z0-9._%+-]+@ucuenca\.edu\.ec", "email institucional"),
+    (r"[A-Za-z0-9._%+-]+@gmail\.com", "email personal"),
     (r"dbms-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}",
      "identificador de instancia Neo4j"),
 ]
